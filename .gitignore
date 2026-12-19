@@ -1,0 +1,16 @@
+# Mods
+/mods/
+
+# Arquivos temporários e registros
+/crash-reports/
+/downloads/
+/logs/
+
+# Mundos locais
+/saves/
+
+# Arquivos locais do CurseForge
+.curseclient
+
+# Configurações pessoais do jogador
+options.txt
