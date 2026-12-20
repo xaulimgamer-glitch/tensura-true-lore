@@ -1,0 +1,9 @@
+{
+  "type": "quark:stoneling",
+  "abilities": [
+    "tensura:earth_attack_resistance"
+  ],
+  "min_magicule": 425,
+  "max_magicule": 575,
+  "spiritualHealth": 40
+}

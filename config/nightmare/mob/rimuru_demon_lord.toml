@@ -1,0 +1,150 @@
+#Max health of each phase's bar. He refills to full at every phase change, and each phase needs more of it taken off than the last.
+health = 20000.0
+#Base attack damage of his own hits.
+attack = 120.0
+#Base armor.
+armor = 70.0
+#Share of max health at which phase two begins.
+phaseTwoHealth = 0.75
+#Share of max health at which phase three begins.
+phaseThreeHealth = 0.5
+#Share of max health at which phase four begins.
+phaseFourHealth = 0.25
+#Multiplier on his technique cooldowns in phase four.
+phaseFourCooldownMultiplier = 0.7
+#Multiplier on all his technique damage in phase four.
+phaseFourDamageMultiplier = 1.25
+#Health he regenerates every second while no player is within range of him.
+idleRegenPerSecond = 200.0
+#Damage of the burst that ends each phase change.
+ascendDamage = 400.0
+#Radius of the burst that ends each phase change, in blocks.
+ascendRadius = 8.0
+#Predation charges he can hold. Each non-piercing projectile that hits him is eaten and stored as one.
+maxCharges = 6
+#Damage of each stored charge when he fires them back.
+chargeBarrageDamage = 80.0
+#Ticks Digestion lasts when he is fed past his limit. He cannot act and takes extra damage.
+digestionTicks = 60
+#Multiplier on damage he takes during Digestion.
+digestionDamageTaken = 1.5
+#Ticks between each time a projectile can feed him.
+eatCooldown = 4
+#Share of a damage type's strength Analysis adds with each hit of that type.
+analysisGain = 0.06
+#Most damage Analysis can remove from one damage type.
+analysisMaxResistance = 0.6
+#Ticks without being hit by a damage type before Analysis of it starts to fade.
+analysisDecayDelay = 200
+#How much of Analysis of one damage type fades every second once it starts to fade.
+analysisDecayPerSecond = 0.05
+#Different damage types inside the window that cause a Calculation Error.
+calculationErrorTypes = 4
+#Ticks the window for Calculation Error spans.
+calculationErrorWindow = 200
+#Ticks a Calculation Error stuns him for.
+calculationErrorStun = 50
+#Ticks before another Calculation Error can happen.
+calculationErrorCooldown = 300
+#Chance (0..1) that a physical hit misses and he blinks next to the attacker.
+dodgeChance = 0.2
+#Ticks before he can dodge again.
+dodgeCooldown = 120
+#Water Blade volley: damage of each blade.
+waterBladeDamage = 240.0
+#Water Blade volley: ticks between volleys.
+waterBladeCooldown = 100
+#Icicle Lance ring: damage of each lance.
+icicleDamage = 150.0
+#Icicle Lance ring: lances in the ring.
+icicleCount = 8
+#Icicle Lance ring: ticks between rings.
+icicleCooldown = 160
+#Sticky Steel web: ticks between shots.
+webCooldown = 220
+#Black Lightning: damage of the strike.
+lightningDamage = 500.0
+#Black Lightning: radius of the strike in blocks.
+lightningRadius = 4.0
+#Black Lightning: ticks the ground mark shows before it strikes.
+lightningWarning = 30
+#Black Lightning: ticks between strikes.
+lightningCooldown = 140
+#Coercion pulse: damage of the ring.
+coercionDamage = 200.0
+#Coercion pulse: radius of the ring in blocks.
+coercionRadius = 14.0
+#Coercion pulse: ticks of wind-up before the ring goes out.
+coercionWindup = 30
+#Coercion pulse: ticks between pulses.
+coercionCooldown = 400
+#Coercion pulse: highest Fear level it can inflict.
+coercionMaxFear = 3
+#Coercion pulse: ticks Fear lasts.
+coercionFearTicks = 200
+#Gluttonous Darkness: ticks the channel lasts. He cannot move or act during it.
+darknessTicks = 80
+#Gluttonous Darkness: how far the pull reaches in blocks.
+darknessRadius = 20.0
+#Gluttonous Darkness: strength of the pull each tick.
+darknessPull = 0.09
+#Gluttonous Darkness: damage dealt every second to anything within his reach while he channels.
+darknessDamage = 220.0
+#Gluttonous Darkness: reach of the maw in blocks.
+darknessMawRadius = 4.0
+#Gluttonous Darkness: damage the core must take during the channel to cancel it, as a share of max health.
+darknessBreakShare = 0.04
+#Gluttonous Darkness: ticks between channels.
+darknessCooldown = 500
+#Hell Flare: damage of the flare.
+hellFlareDamage = 700.0
+#Hell Flare: radius of the burst in blocks.
+hellFlareRadius = 3.5
+#Hell Flare: ticks the ground mark shows before it lands.
+hellFlareWarning = 40
+#Hell Flare: ticks between flares.
+hellFlareCooldown = 180
+#Hell Flare Storm: flares in the storm.
+stormFlares = 7
+#Hell Flare Storm: ticks between flares inside the storm.
+stormInterval = 14
+#Hell Flare Storm: ticks between storms.
+stormCooldown = 700
+#Demon Lord Haki pulse: damage of the ring.
+hakiDamage = 450.0
+#Demon Lord Haki pulse: radius of the ring in blocks.
+hakiRadius = 18.0
+#Demon Lord Haki pulse: ticks of wind-up before the ring expands.
+hakiWindup = 40
+#Demon Lord Haki pulse: ticks between pulses.
+hakiCooldown = 600
+#Tempest Overload: ticks of charge before the beam.
+overloadCharge = 80
+#Tempest Overload: base damage of the beam.
+overloadDamage = 1500.0
+#Tempest Overload: extra damage per stored Predation charge.
+overloadChargeDamage = 150.0
+#Tempest Overload: length of the beam in blocks.
+overloadRange = 40.0
+#Tempest Overload: ticks between uses.
+overloadCooldown = 900
+#Slime Avatars: avatars summoned at the start of phase two, before scaling for players.
+avatarCount = 4
+#Slime Avatars: extra avatars for each additional player within range.
+avatarPerPlayer = 1
+#Slime Avatars: most avatars alive at once.
+avatarMax = 10
+#Slime Avatars: health of each avatar.
+avatarHealth = 900.0
+#Slime Avatars: melee damage of each avatar.
+avatarDamage = 90.0
+#Slime Avatars: ticks before an avatar bursts on its own.
+avatarLifetime = 600
+#Slime Avatars: damage of the burst.
+avatarBurstDamage = 260.0
+#Slime Avatars: radius of the burst in blocks.
+avatarBurstRadius = 4.5
+#Slime Avatars: ticks before a fresh set can be summoned again in phase three and four. 0 summons only at the start of phase two.
+avatarResummon = 0
+#Radius in which players count as being in the fight.
+engageRadius = 48.0

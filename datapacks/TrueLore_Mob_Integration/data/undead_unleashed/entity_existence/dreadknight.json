@@ -1,0 +1,13 @@
+{
+  "type": "undead_unleashed:dreadknight",
+  "abilities": [
+    "tensura:physical_attack_resistance",
+    "tensura:darkness_attack_resistance",
+    "tensura:pain_resistance"
+  ],
+  "min_magicule": 2295,
+  "max_magicule": 3105,
+  "min_aura": 5355,
+  "max_aura": 7245,
+  "spiritualHealth": 200
+}

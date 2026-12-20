@@ -1,0 +1,9 @@
+{
+  "type": "quark:shiba",
+  "abilities": [],
+  "min_magicule": 9,
+  "max_magicule": 13,
+  "min_aura": 926,
+  "max_aura": 1252,
+  "spiritualHealth": 50
+}

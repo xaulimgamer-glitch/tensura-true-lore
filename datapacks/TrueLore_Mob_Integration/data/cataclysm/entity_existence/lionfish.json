@@ -1,0 +1,10 @@
+{
+  "type": "cataclysm:lionfish",
+  "abilities": [
+    "tensura:water_breathing",
+    "tensura:poison"
+  ],
+  "min_magicule": 1020,
+  "max_magicule": 1380,
+  "spiritualHealth": 30
+}

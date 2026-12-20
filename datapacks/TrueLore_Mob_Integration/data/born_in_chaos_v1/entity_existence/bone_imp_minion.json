@@ -1,0 +1,11 @@
+{
+  "type": "born_in_chaos_v1:bone_imp_minion",
+  "abilities": [
+    "tensura:pain_resistance"
+  ],
+  "min_magicule": 382,
+  "max_magicule": 517,
+  "min_aura": 893,
+  "max_aura": 1207,
+  "spiritualHealth": 60
+}

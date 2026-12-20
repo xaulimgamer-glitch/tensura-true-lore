@@ -1,0 +1,9 @@
+{
+  "type": "netherexp:warphopper",
+  "abilities": [],
+  "min_magicule": 595,
+  "max_magicule": 805,
+  "min_aura": 255,
+  "max_aura": 345,
+  "spiritualHealth": 30
+}

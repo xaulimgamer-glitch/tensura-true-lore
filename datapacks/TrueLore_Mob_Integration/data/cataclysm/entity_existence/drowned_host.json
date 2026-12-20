@@ -1,0 +1,9 @@
+{
+  "type": "cataclysm:drowned_host",
+  "abilities": [
+    "tensura:water_breathing"
+  ],
+  "min_magicule": 2125,
+  "max_magicule": 2875,
+  "spiritualHealth": 60
+}

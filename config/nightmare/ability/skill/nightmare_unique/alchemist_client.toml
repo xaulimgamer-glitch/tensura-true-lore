@@ -1,0 +1,2 @@
+#Show the ghost outline of a Build transmutation while one is armed and you look at a spot.
+buildPreview = true

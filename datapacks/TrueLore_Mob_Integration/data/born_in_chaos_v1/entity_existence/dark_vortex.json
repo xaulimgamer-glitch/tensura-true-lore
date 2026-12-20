@@ -1,0 +1,11 @@
+{
+  "type": "born_in_chaos_v1:dark_vortex",
+  "abilities": [
+    "tensura:darkness_attack_resistance"
+  ],
+  "min_magicule": 2082,
+  "max_magicule": 2816,
+  "min_aura": 893,
+  "max_aura": 1208,
+  "spiritualHealth": 100
+}

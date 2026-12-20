@@ -1,0 +1,42 @@
+{
+  "category": "trident",
+  "usable_in_offhand": false,
+  "hit_particle": "epicfight:hit_blade",
+  "hit_sound": "epicfight:entity.hit.blade",
+  "swing_sound": "epicfight:entity.weapon.whoosh",
+  "collider": {
+    "number": 3,
+    "size": [
+      0.4,
+      0.4,
+      0.7
+    ],
+    "center": [
+      0.0,
+      0.0,
+      -0.6
+    ]
+  },
+  "styles": {
+    "default": "one_hand",
+    "cases": []
+  },
+  "combos": {
+    "one_hand": [
+      "epicfight:biped/combat/sword_auto1",
+      "epicfight:biped/combat/sword_auto2",
+      "epicfight:biped/combat/sword_auto3",
+      "epicfight:biped/combat/sword_dash",
+      "epicfight:biped/combat/sword_airslash"
+    ],
+    "mount": [
+      "epicfight:biped/combat/sword_mount_attack"
+    ]
+  },
+  "innate_skills": {
+    "one_hand": "epicfight:sweeping_edge"
+  },
+  "custom_tags": [
+    "truelore:ability_sword"
+  ]
+}

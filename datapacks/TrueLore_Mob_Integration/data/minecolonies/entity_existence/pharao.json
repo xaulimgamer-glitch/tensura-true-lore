@@ -1,0 +1,11 @@
+{
+  "type": "minecolonies:pharao",
+  "abilities": [
+    "tensura:physical_attack_resistance",
+    "tensura:darkness_attack_resistance",
+    "tensura:magic_sense"
+  ],
+  "min_magicule": 6800,
+  "max_magicule": 9200,
+  "spiritualHealth": 150
+}

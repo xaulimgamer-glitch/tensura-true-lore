@@ -1,0 +1,9 @@
+{
+  "type": "darkerdepths:body_snatcher",
+  "abilities": [
+    "tensura:darkness_attack_resistance"
+  ],
+  "min_magicule": 1530,
+  "max_magicule": 2070,
+  "spiritualHealth": 50
+}

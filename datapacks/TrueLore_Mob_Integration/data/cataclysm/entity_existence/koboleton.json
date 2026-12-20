@@ -1,0 +1,11 @@
+{
+  "type": "cataclysm:koboleton",
+  "abilities": [
+    "tensura:earth_attack_resistance"
+  ],
+  "min_magicule": 1700,
+  "max_magicule": 2300,
+  "min_aura": 425,
+  "max_aura": 575,
+  "spiritualHealth": 50
+}

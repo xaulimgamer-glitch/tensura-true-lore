@@ -1,0 +1,12 @@
+{
+  "type": "born_in_chaos_v1:pumpkin_spirit",
+  "abilities": [
+    "tensura:spiritual_attack_resistance",
+    "tensura:flame_attack_resistance"
+  ],
+  "min_magicule": 3570,
+  "max_magicule": 4829,
+  "min_aura": 1530,
+  "max_aura": 2070,
+  "spiritualHealth": 100
+}

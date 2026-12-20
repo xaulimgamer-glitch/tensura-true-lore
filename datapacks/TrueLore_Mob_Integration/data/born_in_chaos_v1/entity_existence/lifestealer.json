@@ -1,0 +1,13 @@
+{
+  "type": "born_in_chaos_v1:lifestealer",
+  "abilities": [
+    "tensura:drain",
+    "tensura:self_regeneration",
+    "tensura:darkness_attack_resistance"
+  ],
+  "min_magicule": 8500,
+  "max_magicule": 11500,
+  "min_aura": 8500,
+  "max_aura": 11500,
+  "spiritualHealth": 400
+}

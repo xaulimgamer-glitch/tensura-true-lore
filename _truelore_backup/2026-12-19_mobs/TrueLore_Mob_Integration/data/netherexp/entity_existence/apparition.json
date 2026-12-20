@@ -1,0 +1,10 @@
+{
+  "type": "netherexp:apparition",
+  "abilities": [
+    "tensura:darkness_attack_resistance",
+    "tensura:flame_attack_resistance"
+  ],
+  "min_magicule": 2125,
+  "max_magicule": 2875,
+  "spiritualHealth": 80
+}

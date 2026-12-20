@@ -1,0 +1,16 @@
+{
+  "type": "bosses_of_mass_destruction:obsidilith",
+  "abilities": [
+    "tensura:earth_attack_nullification",
+    "tensura:flame_attack_nullification",
+    "tensura:heat_nullification",
+    "tensura:physical_attack_resistance",
+    "tensura:pain_nullification",
+    "tensura:magic_sense"
+  ],
+  "min_magicule": 208250,
+  "max_magicule": 281750,
+  "min_aura": 89250,
+  "max_aura": 120750,
+  "spiritualHealth": 4500
+}

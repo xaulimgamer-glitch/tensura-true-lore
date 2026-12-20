@@ -1,0 +1,9 @@
+{
+  "type": "wom:evil_tachi",
+  "attributes": {
+    "common": {
+      "impact": 1.6,
+      "max_strikes": 4
+    }
+  }
+}

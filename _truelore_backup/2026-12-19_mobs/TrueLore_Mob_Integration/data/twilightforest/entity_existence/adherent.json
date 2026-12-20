@@ -1,0 +1,11 @@
+{
+  "type": "twilightforest:adherent",
+  "abilities": [
+    "tensura:magic_sense"
+  ],
+  "min_magicule": 2295,
+  "max_magicule": 3105,
+  "min_aura": 255,
+  "max_aura": 345,
+  "spiritualHealth": 80
+}

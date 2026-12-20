@@ -1,0 +1,12 @@
+{
+  "type": "darkerdepths:void_soul_knight",
+  "abilities": [
+    "tensura:darkness_attack_resistance",
+    "tensura:physical_attack_resistance"
+  ],
+  "min_magicule": 4165,
+  "max_magicule": 5635,
+  "min_aura": 1785,
+  "max_aura": 2415,
+  "spiritualHealth": 180
+}

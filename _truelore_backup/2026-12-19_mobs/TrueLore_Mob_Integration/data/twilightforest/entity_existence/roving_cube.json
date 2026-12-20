@@ -1,0 +1,7 @@
+{
+  "type": "twilightforest:roving_cube",
+  "abilities": [],
+  "min_magicule": 850,
+  "max_magicule": 1150,
+  "spiritualHealth": 30
+}

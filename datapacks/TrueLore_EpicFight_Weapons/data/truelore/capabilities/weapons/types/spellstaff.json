@@ -1,0 +1,54 @@
+{
+  "category": "trident",
+  "usable_in_offhand": false,
+  "hit_particle": "epicfight:hit_blunt",
+  "hit_sound": "epicfight:entity.hit.blunt",
+  "swing_sound": "epicfight:entity.weapon.whoosh_rod",
+  "collider": {
+    "number": 3,
+    "size": [
+      0.4,
+      0.4,
+      1.0
+    ],
+    "center": [
+      0.0,
+      0.0,
+      -0.9
+    ]
+  },
+  "styles": {
+    "default": "two_hand",
+    "cases": []
+  },
+  "combos": {
+    "two_hand": [
+      "wom:biped/combat/staff_auto_1",
+      "wom:biped/combat/staff_auto_2",
+      "wom:biped/combat/staff_auto_3",
+      "wom:biped/combat/staff_dash",
+      "wom:biped/combat/staff_kingkong"
+    ],
+    "mount": [
+      "epicfight:biped/combat/spear_mount_attack"
+    ]
+  },
+  "livingmotion_modifier": {
+    "two_hand": {
+      "idle": "wom:biped/living/staff_idle",
+      "sneak": "wom:biped/living/staff_idle",
+      "kneel": "wom:biped/living/staff_idle",
+      "jump": "wom:biped/living/staff_idle",
+      "swim": "wom:biped/living/staff_idle",
+      "walk": "epicfight:biped/living/walk_twohand",
+      "chase": "epicfight:biped/living/walk_twohand",
+      "run": "wom:biped/living/staff_run"
+    }
+  },
+  "innate_skills": {
+    "two_hand": "wom:charybdis"
+  },
+  "custom_tags": [
+    "truelore:spellstaff"
+  ]
+}

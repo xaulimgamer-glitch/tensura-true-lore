@@ -1,0 +1,11 @@
+{
+  "type": "born_in_chaos_v1:corpse_fish",
+  "abilities": [
+    "tensura:water_breathing"
+  ],
+  "min_magicule": 178,
+  "max_magicule": 241,
+  "min_aura": 417,
+  "max_aura": 563,
+  "spiritualHealth": 30
+}

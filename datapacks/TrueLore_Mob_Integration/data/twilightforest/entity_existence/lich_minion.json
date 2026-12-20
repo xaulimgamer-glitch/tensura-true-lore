@@ -1,0 +1,7 @@
+{
+  "type": "twilightforest:lich_minion",
+  "abilities": [],
+  "min_magicule": 1275,
+  "max_magicule": 1725,
+  "spiritualHealth": 50
+}

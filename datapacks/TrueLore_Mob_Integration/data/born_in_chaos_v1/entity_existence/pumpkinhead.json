@@ -1,0 +1,11 @@
+{
+  "type": "born_in_chaos_v1:pumpkinhead",
+  "abilities": [
+    "tensura:physical_attack_resistance"
+  ],
+  "min_magicule": 1402,
+  "max_magicule": 1897,
+  "min_aura": 3273,
+  "max_aura": 4427,
+  "spiritualHealth": 100
+}

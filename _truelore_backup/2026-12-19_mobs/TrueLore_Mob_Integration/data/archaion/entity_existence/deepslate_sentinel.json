@@ -1,0 +1,13 @@
+{
+  "type": "archaion:deepslate_sentinel",
+  "abilities": [
+    "tensura:physical_attack_resistance",
+    "tensura:earth_attack_resistance",
+    "tensura:pain_resistance"
+  ],
+  "min_magicule": 8925,
+  "max_magicule": 12075,
+  "min_aura": 3825,
+  "max_aura": 5175,
+  "spiritualHealth": 400
+}

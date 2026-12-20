@@ -1,0 +1,9 @@
+{
+  "type": "bygonenether:pixlin",
+  "abilities": [
+    "tensura:flame_attack_resistance"
+  ],
+  "min_magicule": 680,
+  "max_magicule": 920,
+  "spiritualHealth": 30
+}

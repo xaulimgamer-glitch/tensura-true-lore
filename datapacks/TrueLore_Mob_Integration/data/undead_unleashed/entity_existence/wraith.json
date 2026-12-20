@@ -1,0 +1,12 @@
+{
+  "type": "undead_unleashed:wraith",
+  "abilities": [
+    "tensura:darkness_attack_resistance",
+    "tensura:spiritual_attack_resistance"
+  ],
+  "min_magicule": 2380,
+  "max_magicule": 3220,
+  "min_aura": 1020,
+  "max_aura": 1380,
+  "spiritualHealth": 100
+}

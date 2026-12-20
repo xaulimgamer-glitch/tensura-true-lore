@@ -1,0 +1,13 @@
+{
+  "type": "born_in_chaos_v1:infernal_spirit",
+  "abilities": [
+    "tensura:flame_attack_nullification",
+    "tensura:heat_resistance",
+    "tensura:spiritual_attack_resistance"
+  ],
+  "min_magicule": 5950,
+  "max_magicule": 8049,
+  "min_aura": 2550,
+  "max_aura": 3451,
+  "spiritualHealth": 200
+}

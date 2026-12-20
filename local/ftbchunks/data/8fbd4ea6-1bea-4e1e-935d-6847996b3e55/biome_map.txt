@@ -1,0 +1,7 @@
+#63B terralith:cave/thermal_caves
+#4CA minecraft:dripstone_caves
+#3A0 minecraft:frozen_river
+#6DE terralith:ice_marsh
+#498 minecraft:lush_caves
+#4E5 minecraft:snowy_plains
+#340 minecraft:snowy_taiga

@@ -1,0 +1,9 @@
+{
+  "type": "bygonenether:wex",
+  "abilities": [
+    "tensura:flame_attack_resistance"
+  ],
+  "min_magicule": 1615,
+  "max_magicule": 2185,
+  "spiritualHealth": 60
+}

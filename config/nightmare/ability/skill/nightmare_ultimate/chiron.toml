@@ -1,0 +1,130 @@
+#Magicules needed to evolve Royal Beast into Chiron.
+mpAcquirement = 500000.0
+#Base max aura spent to evolve into Chiron.
+auraAcquirement = 500000.0
+#Whether Chiron can be obtained naturally.
+enableUltimateEvolution = true
+#Animal subordinates required, players and mobs alike.
+beastSubordinatesRequired = 50
+#Orcs that must be defeated. Subordinates never count.
+orcKillsRequired = 25
+#Direwolves that must be defeated.
+direwolfKillsRequired = 25
+#Dragons that must be defeated.
+dragonKillsRequired = 25
+#Lizardmen that must be defeated.
+lizardmanKillsRequired = 25
+#Words in a mob or race id that make it one of Chiron's beasts, matched against whole underscore separated words.
+beastWords = ["direwolf", "wolf", "orc", "chimera", "dragon", "dragonewt", "fox", "axolotl", "beast", "beastfolk", "harpy", "lizardman"]
+#Entity ids that count as orcs.
+orcIds = ["tensura:orc", "tensura:orc_lord", "tensura:orc_disaster"]
+#Entity ids that count as direwolves.
+direwolfIds = ["tensura:direwolf"]
+#Entity ids that count as dragons.
+dragonIds = ["trnightmare:wild_dragon", "trnightmare:ice_dragon", "trnightmare:kaijinryu", "trnightmare:dragon_lord", "trnightmare:chaos_dragon", "minecraft:ender_dragon"]
+#Entity ids that count as lizardmen.
+lizardmanIds = ["tensura:lizardman"]
+#Lord's Presence: majin mobs below this share of your EP stay passive unless provoked or commanded.
+presenceEpShare = 0.7
+#Lord's Presence: seconds a mob stays provoked after you hurt it.
+presenceProvokedSeconds = 60
+#Healer's Resentment: the most health restored every half second.
+resentmentHealCap = 240.0
+#Healer's Resentment: magicules per point of health before the discount.
+resentmentCostPerHealth = 100.0
+#Healer's Resentment: magicules per point of health before the discount, once mastered.
+resentmentCostPerHealthMastered = 60.0
+#Healer's Resentment: share of the Ultraspeed Regeneration cost paid.
+resentmentCostShare = 0.75
+#Healer's Resentment: share of the Ultraspeed Regeneration cost paid in True Visage.
+resentmentCostShareVisage = 0.25
+#Primal Rage: magic damage multiplier.
+rageMagicMultiplier = 1.25
+#Primal Rage: battlewill damage multiplier.
+rageBattlewillMultiplier = 1.5
+#True Visage: attack damage added, the equivalent of Strength 15.
+visageAttack = 45.0
+#True Visage: armor added.
+visageArmor = 40.0
+#True Visage: movement speed added.
+visageSpeed = 0.08
+#True Visage: multiplier on max magicules and max aura.
+visageEnergyMultiplier = 2.0
+#True Visage: share of health, magicules and aura restored on transforming.
+visageRestore = 0.5
+#True Visage: battlewill damage multiplier, stacking with Primal Rage.
+visageBattlewillMultiplier = 1.5
+#True Visage: seconds the form lasts.
+visageSeconds = 150
+#True Visage: seconds the form lasts once mastered.
+visageSecondsMastered = 300
+#True Visage: seconds of the toll afterwards.
+visageTollSeconds = 600
+#True Visage: cooldown in seconds once the form ends.
+visageCooldownSeconds = 1200
+#True Visage: magicule cost.
+visageCost = 0.0
+#True Visage: seconds the tail strike poison lasts.
+tailPoisonSeconds = 8
+#True Visage: level of the tail strike poison.
+tailPoisonLevel = 1
+#Nemean's Visage: total damage of the barrage, attack damage is added on top.
+nemeanDamage = 100.0
+#Nemean's Visage: total barrage damage in True Visage.
+nemeanDamageVisage = 200.0
+#Nemean's Visage: lunge distance in blocks.
+nemeanLunge = 30.0
+#Nemean's Visage: lunge distance in True Visage.
+nemeanLungeVisage = 50.0
+#Nemean's Visage: strikes in the barrage.
+nemeanStrikes = 5
+#Nemean's Visage: strikes in the True Visage barrage.
+nemeanStrikesVisage = 10
+#Nemean's Visage: seconds the lunge can be held with invulnerability in True Visage.
+nemeanHoldSeconds = 5
+#Nemean's Visage: aura cost.
+nemeanAuraCost = 5000.0
+#Nemean's Visage: cooldown in seconds.
+nemeanCooldownSeconds = 15
+#Jormungandr's Visage: radius of the poison flood in blocks.
+serpentRadius = 12.0
+#Jormungandr's Visage: poison damage of each flood pulse, once a second.
+serpentPulseDamage = 10.0
+#Jormungandr's Visage: seconds between poison breaths.
+serpentBreathSeconds = 10
+#Jormungandr's Visage: poison breath damage.
+serpentBreathDamage = 50.0
+#Jormungandr's Visage: poison breath damage in True Visage.
+serpentBreathDamageVisage = 100.0
+#Jormungandr's Visage: breath range in blocks.
+serpentBreathRange = 16.0
+#Jormungandr's Visage: seconds the venom shuts off Infinite Regeneration.
+serpentVenomSeconds = 15
+#Jormungandr's Visage: poison level.
+serpentPoisonLevel = 1
+#Jormungandr's Visage: poison level in True Visage.
+serpentPoisonLevelVisage = 3
+#Jormungandr's Visage: multiplier on the Ultraspeed Regeneration cost of a victim of the True Visage venom.
+serpentRegenCostMultiplier = 1.5
+#Jormungandr's Visage: magicule cost each second.
+serpentCost = 500.0
+#Bennu's Visage: seconds the golden flames last.
+bennuSeconds = 30
+#Bennu's Visage: cooldown in seconds of the golden flames.
+bennuCooldownSeconds = 60
+#Bennu's Visage: fire damage added to each hit and to those nearby.
+bennuFireDamage = 30.0
+#Bennu's Visage: radius of the splash in blocks.
+bennuSplashRadius = 3.0
+#Bennu's Visage: damage of a sun dive.
+bennuDiveDamage = 300.0
+#Bennu's Visage: radius of a sun dive in blocks.
+bennuDiveRadius = 15.0
+#Bennu's Visage: sun dives before the ability ends.
+bennuDives = 3
+#Bennu's Visage: seconds allowed to dive again before the ability ends.
+bennuRecastSeconds = 20
+#Bennu's Visage: cooldown in seconds after the sun dives.
+bennuDiveCooldownSeconds = 120
+#Bennu's Visage: magicule cost.
+bennuCost = 5000.0

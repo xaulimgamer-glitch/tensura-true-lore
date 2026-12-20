@@ -1,0 +1,12 @@
+{
+  "type": "deeperdarker:shriek_worm",
+  "abilities": [
+    "tensura:sense_soundwave",
+    "tensura:physical_attack_resistance"
+  ],
+  "min_magicule": 6120,
+  "max_magicule": 8280,
+  "min_aura": 1530,
+  "max_aura": 2070,
+  "spiritualHealth": 250
+}

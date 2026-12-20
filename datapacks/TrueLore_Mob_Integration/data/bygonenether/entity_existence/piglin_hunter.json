@@ -1,0 +1,11 @@
+{
+  "type": "bygonenether:piglin_hunter",
+  "abilities": [
+    "tensura:flame_attack_resistance"
+  ],
+  "min_magicule": 638,
+  "max_magicule": 862,
+  "min_aura": 1912,
+  "max_aura": 2588,
+  "spiritualHealth": 60
+}

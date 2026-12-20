@@ -1,0 +1,11 @@
+{
+  "type": "born_in_chaos_v1:krampus_henchman",
+  "abilities": [
+    "tensura:cold_resistance"
+  ],
+  "min_magicule": 637,
+  "max_magicule": 862,
+  "min_aura": 1488,
+  "max_aura": 2013,
+  "spiritualHealth": 60
+}

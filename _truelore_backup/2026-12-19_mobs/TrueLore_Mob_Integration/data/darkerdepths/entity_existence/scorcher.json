@@ -1,0 +1,10 @@
+{
+  "type": "darkerdepths:scorcher",
+  "abilities": [
+    "tensura:flame_attack_nullification",
+    "tensura:heat_resistance"
+  ],
+  "min_magicule": 3400,
+  "max_magicule": 4600,
+  "spiritualHealth": 100
+}

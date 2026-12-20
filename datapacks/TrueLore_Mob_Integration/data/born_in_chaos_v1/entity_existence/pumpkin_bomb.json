@@ -1,0 +1,11 @@
+{
+  "type": "born_in_chaos_v1:pumpkin_bomb",
+  "abilities": [
+    "tensura:explosion"
+  ],
+  "min_magicule": 76,
+  "max_magicule": 103,
+  "min_aura": 179,
+  "max_aura": 242,
+  "spiritualHealth": 30
+}

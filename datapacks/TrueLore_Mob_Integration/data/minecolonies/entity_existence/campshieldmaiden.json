@@ -1,0 +1,9 @@
+{
+  "type": "minecolonies:campshieldmaiden",
+  "abilities": [],
+  "min_magicule": 425,
+  "max_magicule": 575,
+  "min_aura": 1700,
+  "max_aura": 2300,
+  "spiritualHealth": 50
+}

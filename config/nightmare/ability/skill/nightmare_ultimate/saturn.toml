@@ -1,0 +1,48 @@
+#The Cost for the Ultimate Skill: Saturn, Lord of Karma.
+mpAcquirement = 600000.0
+#Whether Saturn, Lord of Karma can be obtained naturally.
+enableUltimateEvolution = true
+#Lowest Y level the user must stand at to evolve Reflector into Saturn.
+evolutionHeight = 160
+#Echo Points: the most that can be stored.
+echoCap = 1000000.0
+#Karmatic Ring: echo points per step of reduction.
+ringStepEcho = 5000.0
+#Karmatic Ring: damage reduction in percent per step.
+ringPercentPerStep = 5.0
+#Karmatic Ring: the most damage reduction in percent.
+ringMaxPercent = 50.0
+#Karmatic Hammer: share of current echo points added as bonus damage per attack, in percent.
+hammerPercent = 10.0
+#Karmatic Hammer: whether the echo points used as bonus damage are spent.
+hammerSpendsEcho = true
+#Echo Counter: cooldown in seconds after a counter.
+counterCooldownSeconds = 5
+#Echo Counter: multiplier on damage reflected directly back at an attacker.
+counterDamageMultiplier = 2.5
+#Echo Counter: multiplier on the knockback of a reflected attack.
+counterForceMultiplier = 2.5
+#Echo Counter: speed multiplier of a reflected projectile.
+counterProjectileSpeed = 2.0
+#Echo Counter: damage multiplier of a reflected magic projectile.
+counterMagicProjectileDamage = 2.5
+#Karma Ball: damage per echo point spent.
+ballMultiplier = 3.0
+#Karma Ball: damage per echo point spent once Saturn is mastered.
+ballMasteredMultiplier = 5.0
+#Karma Ball: range in blocks.
+ballRange = 64.0
+#Karma Ball: radius in blocks of the blast.
+ballRadius = 3.0
+#Karma Ball: smallest power output in percent.
+ballMinPower = 10
+#Karmatic Tribulation: seconds between lightning strikes while held.
+tribulationSeconds = 8
+#Karmatic Tribulation: the most damage one strike deals.
+tribulationMaxDamage = 1250.0
+#Karmatic Tribulation: damage per echo point, before the cap.
+tribulationEchoShare = 0.05
+#Karmatic Tribulation: radius in blocks.
+tribulationRadius = 24.0
+#Karmatic Tribulation: whether other players are struck too.
+tribulationHitsPlayers = false

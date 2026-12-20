@@ -1,0 +1,85 @@
+lender cataclysm:amethyst_crab: spirit 200000->200
+lender cataclysm:ancient_remnant: spirit 200000->2500
+lender cataclysm:aptrgangr: spiritual_attack_nullification->res; abnormal_condition_nullification->res; spirit 200000->200
+lender cataclysm:clawdian: spirit 200000->200
+lender cataclysm:ender_golem: spirit 200000->400
+lender cataclysm:ender_guardian: spirit 200000->1500
+lender cataclysm:ignis: spirit 200000->3500
+lender cataclysm:ignited_revenant: spirit 200000->200
+lender cataclysm:kobolediator: spiritual_attack_nullification->res; abnormal_condition_nullification->res; spirit 200000->200
+lender cataclysm:maledictus: spirit 200000->3500
+lender cataclysm:netherite_monstrosity: spirit 200000->1500
+lender cataclysm:scylla: spirit 200000->3500
+lender cataclysm:the_harbinger: phys null->res; spirit 200000->2500
+lender cataclysm:the_leviathan: magic null->res; spirit 200000->3500
+lender cataclysm:the_prowler: spiritual_attack_nullification->res; abnormal_condition_nullification->res; spirit 200000->400
+lender cataclysm:wadjet: spiritual_attack_nullification->res; abnormal_condition_nullification->res; spirit 200000->200
+lender mowziesmobs:bluff: EP->3000; spirit 2000->100
+lender mowziesmobs:ferrous_wroughtnaut: EP->90000; spirit 200000->1500
+lender mowziesmobs:frostmaw: EP->280000; spirit 200000->2500
+lender mowziesmobs:naga: EP->60000; spirit 2000->800
+lender mowziesmobs:sculptor: EP->320000; spirit 200000->3500
+lender mowziesmobs:umvuthana: EP->6000; spirit 2000->200
+lender mowziesmobs:umvuthi: EP->180000; spirit 200000->2500
+tf twilightforest:alpha_yeti: EP->(340000, 440000); spirit 2500->3500
+tf twilightforest:armored_giant: spirit 300->800
+tf twilightforest:bighorn_sheep: EP->(20, 30); spirit 10->20
+tf twilightforest:blockchain_goblin: spirit 50->200
+tf twilightforest:boar: EP->(20, 30); spirit 10->20
+tf twilightforest:carminite_broodling: spirit 25->100
+tf twilightforest:carminite_ghastguard: spirit 100->400
+tf twilightforest:carminite_ghastling: spirit 50->200
+tf twilightforest:carminite_golem: phys null->res; spirit 100->400
+tf twilightforest:death_tome: EP->(4000, 5000); spirit 50->100
+tf twilightforest:deer: EP->(20, 30); spirit 10->20
+tf twilightforest:dwarf_rabbit: EP->(20, 20); spirit 10->20
+tf twilightforest:fire_beetle: EP->(3000, 4000); spirit 50->100
+tf twilightforest:giant_miner: spirit 300->800
+tf twilightforest:hedge_spider: spirit 25->100
+tf twilightforest:helmet_crab: EP->(1500, 2000); spirit 25->60
+tf twilightforest:hostile_wolf: spirit 25->100
+tf twilightforest:hydra: EP->(260000, 340000)
+tf twilightforest:ice_crystal: spirit 10->60
+tf twilightforest:king_spider: spirit 75->400
+tf twilightforest:knight_phantom: phys null->res; spirit 350->800
+tf twilightforest:kobold: EP->(800, 1200); spirit 10->60
+tf twilightforest:lich: EP->(130000, 170000); phys null->res; spirit 2000->2500
+tf twilightforest:lower_goblin_knight: phys null->res; spirit 100->400
+tf twilightforest:maze_slime: EP->(2000, 3000); spirit 50->60
+tf twilightforest:minoshroom: EP->(150000, 190000); phys null->res; spirit 2000->2500
+tf twilightforest:minotaur: spirit 100->400
+tf twilightforest:mist_wolf: EP->(5000, 6000); -magic_resistance; -physical_attack_resistance; -magic_sense
+tf twilightforest:mosquito_swarm: EP->(1000, 1500); spirit 50->60
+tf twilightforest:naga: EP->(60000, 80000); spirit 1500->800
+tf twilightforest:penguin: EP->(20, 20); spirit 10->20
+tf twilightforest:pinch_beetle: EP->(6000, 8000); spirit 75->200
+tf twilightforest:quest_ram: EP->(1000, 1500); -strength; -physical_attack_resistance; spirit 500->60
+tf twilightforest:raven: EP->(30, 30); spirit 10->20
+tf twilightforest:redcap: EP->(1500, 2500); spirit 50->60
+tf twilightforest:redcap_sapper: EP->(1500, 2500); spirit 50->60
+tf twilightforest:skeleton_druid: EP->(3000, 4000); abnormal null->res; spirit 50->100
+tf twilightforest:slime_beetle: EP->(3000, 4000); spirit 50->100
+tf twilightforest:snow_guardian: spirit 25->100
+tf twilightforest:snow_queen: EP->(450000, 600000)
+tf twilightforest:stable_ice_core: spirit 50->200
+tf twilightforest:tiny_bird: EP->(20, 20); spirit 10->20
+tf twilightforest:troll: spirit 75->400
+tf twilightforest:unstable_ice_core: spirit 50->200
+tf twilightforest:upper_goblin_knight: spirit 75->400
+tf twilightforest:ur_ghast: EP->(320000, 420000)
+tf twilightforest:winter_wolf: spirit 75->400
+tf twilightforest:wraith: spirit 50->200
+tf twilightforest:yeti: spirit 75->400
+compat mowziesmobs:ferrous_wroughtnaut: ep 250000->90000 rev 1->2
+compat mowziesmobs:frostmaw: ep 400000->280000 rev 1->2
+compat mowziesmobs:umvuthi: ep 350000->180000 rev 1->2
+compat mowziesmobs:sculptor: ep 500000->320000 rev 1->2
+compat mowziesmobs:naga: ep 75000->60000 rev 1->2
+compat mowziesmobs:bluff: ep 12000->3000 rev 1->2
+new entity_existence: 89
+structure_set valhelsia_structures:spawner_rooms (3, 2) -> (10, 4)
+structure_set valhelsia_structures:deep_spawner_rooms (3, 2) -> (10, 4)
+structure_set mowziesmobs:wrought_chambers (15, 5) -> (32, 12)
+structure_set mowziesmobs:frostmaw_spawns (25, 8) -> (40, 16)
+structure_set mowziesmobs:umvuthana_groves (25, 8) -> (32, 12)
+structure_set mowziesmobs:monasteries (25, 8) -> (40, 16)

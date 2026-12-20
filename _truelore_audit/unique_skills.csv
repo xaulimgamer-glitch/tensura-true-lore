@@ -1,0 +1,272 @@
+Mod,ID,Nome,Descrição (do mod),Modos,Conceito / duplicata,Balanceamento,Nota de balanceamento,Decisão,Motivo
+Tensura (base),tensura:absolute_severance,Absolute Severance,"Wield the power to cut through any who stand in your path, whether by coating your strikes or launching slashing projectiles that sever all in their path.",2,,OK,,Sim,
+Tensura (base),tensura:analyst,Analyst,"Enhance cognitive processing, analyze targets and phenomena, accelerate magic casting and deepen understanding of the laws of the world to optimize all actions.",2,,OK,,Sim,
+Tensura (base),tensura:anti_skill,Anti-Skill,"Become immune to damage from Magic, Skills and Battlewill, destroy barriers and block skill usage of other entities.",,,Alto risco,"Imune a dano de magia, skills e battlewill.",Sim,
+Tensura (base),tensura:berserk,Berserk,Massively empower your body and infuse it with a flame aura. Allows you to go into a risky but overwhelmingly powerful berserker mode.,2,,OK,,Sim,
+Tensura (base),tensura:berserker,Berserker,"Feed on your enemies' defeat. Gain EP from kills, destroy equipment faster, and boost your physical stats based on your power level.",,,OK,,Sim,
+Tensura (base),tensura:bewilder,Bewilder,"Manipulate friends and foes, compelling them to act according to your will.",4,,OK,,Sim,
+Tensura (base),tensura:chef,Chef,Purify and renew. Remove all negative effects and restore vitality to those under your care.,,,OK,,Sim,
+Tensura (base),tensura:chosen_one,Chosen One,"Radiate authority and charisma to force fear into the hearts of your enemies and to make them follow you instead, while empowering yourself and your allies.",2,,OK,,Sim,
+Tensura (base),tensura:commander,Commander,Lead the charge with your allies. Empower yourself and your allies to give yourself an overwhelming advantage.,3,,OK,,Sim,
+Tensura (base),tensura:cook,Cook,Bend reality to ensure your enemies meet their demise by ignoring their dodge and barriers.,1,,OK,,Sim,
+Tensura (base),tensura:creator,Creator,Create any Unique Skill and use it for a limited amount of time.,2,,Alto risco,Cria qualquer unique temporariamente.,Sim,
+Tensura (base),tensura:degenerate,Degenerate,"Craft, decraft, customize items and absorb strength from weakened enemies.",3,,OK,,Sim,
+Tensura (base),tensura:divine_berserker,Divine Berserker,Empower your body by a massive amount but beware the aftereffects.,,,OK,,Sim,
+Tensura (base),tensura:engorger,Engorger,Increase your size and boost your physical stats.,,,OK,,Sim,
+Tensura (base),tensura:envy,Envy,"Absorb strength from enemies, buff yourself and debilitate your enemies.",2,,OK,,Sim,
+Tensura (base),tensura:falsifier,Falsifier,"See through falsehoods and invisibility, conceal your presence from prying eyes and create illusions.",3,,OK,,Sim,
+Tensura (base),tensura:fighter,Fighter,"Achieve mastery through discipline. Learn combat and magic abilities instantly, gain more mastery points, and hit much harder.",,,Alto risco,Aprende habilidades instantaneamente.,Sim,
+Tensura (base),tensura:fusionist,Fusionist,"Turn the world into a weapon, absorb the environment to create powerful mines and grenades.",3,,OK,,Sim,
+Tensura (base),tensura:gluttony,Gluttony,"Absorb all in your path. None can win. Receive and provide skills, gain access to a spatial storage and mimic entities.",,Predação,OK,,Sim,Versão mantida do conceito.
+Tensura (base),tensura:godly_craftsman,Godly Craftsman,Utilize your years of experience to create masterpieces with ease and engrave your weapons for terrifying efficiency.,,,OK,,Sim,
+Tensura (base),tensura:gourmand,Gourmand,Feast on the energy of your opponents. Steal magicule with your attacks and become more powerful when killing others.,,,OK,,Sim,
+Tensura (base),tensura:gourmet,Gourmet,"Absorb your enemies, gain new powers, and break down anything that stands in your way.",,,OK,,Sim,
+Tensura (base),tensura:great_sage,Great Sage,"Improve your cognitive skills to learn and cast faster, become able to appraise targets and use analysis to copy skills and process materials to craft or clone items or equipment.",3,,OK,,Sim,
+Tensura (base),tensura:greed,Greed,Take everything. Conquer the world and your enemies with it. Kill anyone who stands in your path while strengthening yourself or your allies.,3,,OK,,Sim,
+Tensura (base),tensura:guardian,Guardian,Stand as a bastion against the force of your enemies. Absorb the damage from your allies and fortify their defenses.,2,,OK,,Sim,
+Tensura (base),tensura:healer,Healer,"Mend wounds with a touch or unleash devastating afflictions, capable of both salvation and suffering.",3,,OK,,Sim,
+Tensura (base),tensura:infinity_prison,Infinity Prison,Trap enemies in an unbreakable dimensional cage or shield yourself from any threat with your dimensional barrier. Gain access to spatial storage.,2,,OK,,Sim,
+Tensura (base),tensura:lust,Lust,Assert your control over life and death. Drain your enemies of their strength or invigorate those under your wing.,5,,OK,,Sim,
+Tensura (base),tensura:martial_master,Martial Master,"Empower your physical attacks, accelerate your thought process to react and dodge better while beating your enemies to submission.",,,OK,,Sim,
+Tensura (base),tensura:mathematician,Mathematician,"Use mathematics to improve your combat abilities, become able to use analytical appraisal to assess all.",,,OK,,Sim,
+Tensura (base),tensura:merciless,Merciless,Instantly kill weakened enemies or drain the life force of those who lack the will to fight or of those much weaker than you.,2,,OK,,Sim,
+Tensura (base),tensura:murderer,Murderer,"Disappear into the shadows and deal massive damage, also become undetectable by sound.",,,OK,,Sim,
+Tensura (base),tensura:musician,Musician,Turn beautiful music into an instrument of destruction. Use sound to create powerful blasts which ignore armor.,3,,OK,,Sim,
+Tensura (base),tensura:observer,Observer,"See all, evade all. Instinctively avoid attacks, detect concealed dangers, and identify hidden entities. Nothing escapes your watchful gaze.",2,,OK,,Sim,
+Tensura (base),tensura:oppressor,Oppressor,"Dominate gravity yourself, control attractive and repulsive forces or unleash devastating ranged attacks which will crush anyone unfortunate enough to be in your path.",5,,OK,,Sim,
+Tensura (base),tensura:predator,Predator,"Become the monster you were meant to be. Eat all. Analyze, craft and refine items, gain access to a spatial storage and mimic entities.",5,Predação,OK,,Sim,Versão mantida do conceito.
+Tensura (base),tensura:pride,Pride,"Turn the strength of your opponents into your own and turn the tides of battle. Copy abilities when you are struck by them, provided you meet the necessary conditions.",1,,Alto risco,Copia habilidades.,Sim,
+Tensura (base),tensura:reaper,Reaper,"Do recon by becoming smaller and more agile while seeing all enemies nearby. Spawn clones, or consume the essence of your enemies to obliterate them in a single strike.",2,,OK,,Sim,
+Tensura (base),tensura:reflector,Reflector,Turn back the tides of battle by reflecting all of the received damage. Unleash a devastating projectile attack or counter an attack directly.,2,Reflexão,OK,,Sim,Versão mantida do conceito.
+Tensura (base),tensura:researcher,Researcher,"Study ancient magic tomes, reverse engineer them, and create wonders beyond imagination.",,,OK,,Sim,
+Tensura (base),tensura:reverser,Reverser,"Flip the rules. Change alignments, invert buffs and debuffs while shifting strengths and weaknesses to your benefit.",3,,OK,,Sim,
+Tensura (base),tensura:royal_beast,Royal Beast,Unleash a primal fury and gain a massive physical boost to crush your enemies.,,,OK,,Sim,
+Tensura (base),tensura:seeker,Seeker,"Accelerate thought processing to extreme levels, mastery over magics and manipulate the fundamental laws governing the world to optimize actions and outcomes.",,,OK,,Sim,
+Tensura (base),tensura:seer,Seer,See everything. Foresee your opponent’s moves. Dodge or mitigate their attacks and predict their movement to score critical strikes.,,,OK,,Sim,
+Tensura (base),tensura:severer,Severer,Slice through reality and manifest spatial blades which cut through armor and unleash devastating blade storms.,3,,OK,,Sim,
+Tensura (base),tensura:shadow_striker,Shadow Striker,Become one with the shadows and deal massive spiritual damage and become immune to lesser presence detection.,3,,OK,,Sim,
+Tensura (base),tensura:sloth,Sloth,"Grind the world to a halt. Put your enemies into a deadly sleep, drain their power and rest to regain any lost vitality. May lethargy take over.",6,,OK,,Sim,
+Tensura (base),tensura:sniper,Sniper,Deal damage from afar while using different bullets to get past resistances and ensure a quick kill.,2,,OK,,Sim,
+Tensura (base),tensura:spearhead,Spearhead,"Empower and command your allies, and then collect their abilities once they pass on.",,,OK,,Sim,
+Tensura (base),tensura:starved,Starved,"Consume all in your path or have your rampaging subordinates do it. Corrode your enemies, devour their strength, and adding their abilities to your own.",4,,OK,,Sim,
+Tensura (base),tensura:suppressor,Suppressor,"Restrict teleportation, confuse enemies by swapping places, and use your blink as well as the spatial gate to cross large distances.",3,,OK,,Sim,
+Tensura (base),tensura:survivor,Survivor,"Endure and outheal anything, resist physical and natural damage and withstand overwhelming odds.",,,OK,,Sim,
+Tensura (base),tensura:thrower,Thrower,Use your skill and your precision to throw anything and deal massive damage. You can even shove air or push back your foes.,,,OK,,Sim,
+Tensura (base),tensura:traveler,Traveler,"Move freely through space, teleport large distances or create spatial gates. Manipulate stardust to immense damage.",4,,OK,,Sim,
+Tensura (base),tensura:tuner,Tuner,"Change your fate survive fatal blows, regenerate instantly and manipulate probability.",,,Alto risco,Sobrevive a golpes fatais.,Sim,
+Tensura (base),tensura:unyielding,Unyielding,Draw power from loyal allies. Fortify subordinates and seamlessly switch to a backup body to stay in the fight.,5,,OK,,Sim,
+Tensura (base),tensura:usurper,Usurper,"Seize your enemies' power or their summons. Steal their abilities and take control of their skills, draining their strength for your own.",3,,Alto risco,Rouba skills.,Sim,
+Tensura (base),tensura:villain,Villain,"Embody malice and fight on the side of evil. Gain increased power from killing your foes, manipulate your enemies into joining your side and empower your allies.",2,,OK,,Sim,
+Tensura (base),tensura:wrath,Wrath,Unleash pure rage and use it to get infinitely stronger the longer your anger persists. Beware of the devastating drawback.,2,,Alto risco,Fica infinitamente mais forte.,Sim,
+Ascension,ascension:big_bird,Big Bird,"Toggle, All-Seeing Eyes: see every creature within 100 blocks outlined in yellow, even invisible ones. Guiding Lantern: 200 MP a second; everything within 20 blocks glows and is Mesmerized, taking double damage. Devourin",2,,OK,,Sim,
+Ascension,ascension:bubble_majin,Bubble Majin,"Passive: faster magicule refill. Toggle: bounce projectiles back at whoever fired them. Modes: pocket storage, turn a much weaker mob into candy that passes on its power, or heal to full.",3,,OK,,Sim,
+Ascension,ascension:deus_sanguis,Deus Sanguis,"Toggle: far stronger at night, and your melee causes bleeding. Modes: a crippling bite, shrink down for flight at half HP, or drain the life out of everything near you.",3,,OK,,Sim,
+Ascension,ascension:dragon_slayer,Dragon Slayer,"Toggle: dragons ignore you and your breath pierces resistances. Comes with the dragon breath and body skills. Eating dragon essence permanently raises your HP. Modes: eat a Dragon Heart for EP, or rage for big damage.",2,,OK,,Sim,
+Ascension,ascension:eye_of_mind,Eye of Mind,"Toggle: learn and master everything much faster. Modes: read the battlefield, steal a skill, cripple a target, or fire a draining black beam.",4,,Alto risco,Rouba skill.,Sim,
+Ascension,ascension:great_mage,Great Mage,"Toggle: learn and master everything far faster, and skip chant times. Modes: buy new magic with XP, copy magic off any spell circle, or bind a magic into a tome.",3,,OK,,Sim,
+Ascension,ascension:imprisoned_jester,Imprisoned Jester,"Equipped: more damage and crit. Toggle: reflect part of the damage you take. Forces Chaos alignment. Modes: a soul-burning white breath, or blow yourself up to devastate everyone nearby.",2,,OK,,Sim,
+Ascension,ascension:judgement_bird,Judgement Bird,"Toggle, Scales of Sin: analyze whatever you look at. Absolute Justice: your attacks treat nullifications as resistances, weaken resistances and inflict Guilt. Final Verdict: a 10-block shockwave of 40 HP and SHP damage (",2,,OK,,Sim,
+Ascension,ascension:king_of_curses,King of Curses,"Toggle: hit harder and slowly heal, paying aura. Modes: a ranged slash, a slash ring around you, a huge flame blast, or a domain that shreds everything inside.",4,,OK,,Sim,
+Ascension,ascension:punishing_bird,Punishing Bird,"Toggle, Retribution: reflect 5% of all damage taken (10% mastered). Peck: dash 10 blocks, 20 damage (40 mastered), doubled if you were hurt in the last second. Punishment!: 5 seconds of rage where all damage is nullified",2,,OK,,Sim,
+Ascension,ascension:sealer,Sealer,"Toggle: bonus spiritual HP. Modes: trap a weaker mob in a stone, bank some of your EP in a stone, or stack a permanent attack bonus.",3,,OK,,Sim,
+Ascension,ascension:shadow_necromancer,Shadow Necromancer,"What The System becomes at level 40. Creatures you kill leave a blue soul flame. Right-click one to absorb 5% of its Max EP, or use Arise on it for a chance to raise it as your shadow. Shadows are named subordinates that",3,,OK,,Sim,
+Ascension,ascension:trash_gamer,Trash Gamer,"Equipped: everything masters faster. Modes: duplicate a held item, roll a random buff, or go Prodigy: nearly untouchable and hitting like a truck, then completely worn out afterward.",3,,OK,,Sim,
+Great Sage,greatsage:venuzdonoa,"Reason-Destroying Sword, Venuzdonoa",The demon sword that severs order itself. Summoning it drives the blade up through the ground before you.,,,OK,,Sim,
+Mysticism,mysticism:butcher,Butcher,"Slice, dice, and feel your hunger. Your thirst for the hunt is unquenching, so grab a plate and have a taste.",3,,OK,,Sim,
+Mysticism,mysticism:captivator,Captivator,"Your previous life, you were the brightest, shining star. Your ability to turn lies into truths… Perhaps it’s the other way around? Whatever it may be, your eyes shine brilliantly in response to being on the biggest stag",4,,OK,,Sim,
+Mysticism,mysticism:coalescence,Coalescence,"Freeze, stop and stagnate. Prevent hindering effects from applying to you and cause others to halt and solidify.",3,,OK,,Sim,
+Mysticism,mysticism:constant,Constant,Use magicules to force differing stats to remain the same. Become nigh invincible for a short period of time while,5,,Alto risco,Quase invencível por um tempo.,Sim,
+Mysticism,mysticism:corroder,Corroder,Apply powerful Corrosion to your physical attacks. Turn into Corrosion and sear your enemies. Deal massive armor-ignoring damage with a Corrosion slash.,2,,OK,,Sim,
+Mysticism,mysticism:crasher,Crasher,"The essence of ""deletion"". Completely and utterly erase your foes from the plane of existence with the power of your sheer will alone.",2,,Alto risco,Apaga inimigos da existência.,Sim,
+Mysticism,mysticism:cultivator,Cultivator,"Embody the relentless pursuit of ascension, gathering and refining energy to reach unparalleled heights. A Cultivator walks the path of self-perfection and dominion over all.",1,,OK,,Sim,
+Mysticism,mysticism:dreamer,Dreamer,"Dream a dream so grand it becomes a nightmare... Gain control over the forces of life and death, allowing you to cheat death and restore yourself back to a ""save point"".",3,,OK,,Sim,
+Mysticism,mysticism:engineer,Engineer,"Tinkering and tinkering. No one understood the machines as much as you did. In fact, no one understood you either. Perhaps it was always meant to be.",2,,OK,,Sim,
+Mysticism,mysticism:fourth_wall,(sem nome),(sem descrição),,,OK,,Não,Incompleta: sem nome nem descrição.
+Mysticism,mysticism:gardener,Gardener,"The crops, the wild, everything was there for you. You sow the seeds and wish only for a bountiful harvest. And in turn, the crops bless you.",3,,OK,,Sim,
+Mysticism,mysticism:gatekeeper,Gatekeeper,"Wield the authority of kings and command treasures beyond mortal reach. Summon divine armaments from the vault, binding foes in chains of judgment while asserting dominion over all.",3,Gilgamesh,OK,,Não,"Mesmo Gate of Babylon do Babylon do Nightmare, que leva à linha Gilgamesh."
+Mysticism,mysticism:hidden_ruler,Hidden Ruler,Inspire your allies. Conscript allies in the dark. Copy abilities from your foes and Paste them onto allies.,5,,OK,,Sim,
+Mysticism,mysticism:jinchuriki,Jinchuriki,"That voice... It's familiar, yet something so distant. Another side of you, perhaps. But it's something that can be controlled. Provided you have the right tenacity to do it.",2,,OK,,Sim,
+Mysticism,mysticism:kyurem,Kyurem,"A husk of what you formally were. The leftovers, discarded without a second thought when the split happened. Coldness seeps through your skin as you freeze everything to reclaim your other parts.",4,,OK,,Sim,
+Mysticism,mysticism:malleable,Malleable,"Malleable like clay, the tides of fate are yours to mold to your desire. Your body seems to work like the metal of a forge, hardening and relaxing under pressure, as you merge yourself with the elements around you.",3,,OK,,Sim,
+Mysticism,mysticism:melancholy,Melancholy,"Summon an aura of sorrow that slows and weakens nearby enemies, filling them with despair. The skill also throws objects or air, amplifying the feeling of hopelessness around you.",3,Melancholy,OK,,Não,"Mesmo nome do Melancholy do Nightmare, que evolui para Qeteb."
+Mysticism,mysticism:phaser,Phaser,Your eyes shift. They become able to see things you normally weren't able to see before... And you become able to do things you weren't able to do before.,4,,OK,,Sim,
+Mysticism,mysticism:provider,Provider,"The more you give away, the more you feel closer to yourself. Perhaps it even strengthens you along the way.",2,,OK,,Sim,
+Mysticism,mysticism:reducer,Reducer,"Manipulate and wield the power of energy itself, being able to channel the power of the holy element into super strong attacks.",3,,OK,,Sim,
+Mysticism,mysticism:repeater,Repeater,"Through the lens, you trap light. You do something special, and you feel like you’ve already done it in millions of realities. Like the things you’ve done and led up to this moment were predestined. Maybe you can change ",2,,OK,,Sim,
+Mysticism,mysticism:reshiram,Reshiram,You seek to build a world of truths. Are you prepared to scorch and burn everything in your path to make the truthful world you seek so badly?,4,,OK,,Sim,
+Mysticism,mysticism:restricted,Restricted,"You were cursed from birth. Your raw, unfiltered potential, blocked by a curse gifted by the heavens. Your skill... It's stopping you from learning other skills. But why...?",2,,OK,,Sim,
+Mysticism,mysticism:scholar,Scholar,Learn and master skills quicker. Study your targets when they attack. Learn enchantments and apply them to weaponry.,,,OK,,Sim,
+Mysticism,mysticism:schrodinger,Schrödinger,"Is it alive, or is it dead? The only way to find out is to open the box. But since it's a cat, maybe it'll grant you some of its properties.",,,OK,,Sim,
+Mysticism,mysticism:spiritualist,Spiritualist,"The souls of the world flock to you, the one who can both see and commune with the dead. Through your knowledge of the occult, harvest souls and use them to empower your attacks.",3,,OK,,Sim,
+Mysticism,mysticism:stagnator,Stagnator,"Cease all change. The times call for it. Prevent targets from moving or regenerating, and stop all things from harming you.",4,,OK,,Sim,
+Mysticism,mysticism:subjugator,Subjugator,"You've always been a powerful manipulator. Capable of bringing anyone and anything under your control. ...But, something is strange...",6,,OK,,Sim,
+Mysticism,mysticism:victorious_harbinger,Victorious Harbinger,"You are the forerunner of victory, your presence declares near fated victory, shatter the morale of your enemies and have no doubt in your abilities.",2,,OK,,Sim,
+Mysticism,mysticism:zekrom,Zekrom,You seek to build a world of ideals. Be warned as not everyone shares the same ideals. Raze anything in your path with a clap of lightning.,4,,OK,,Sim,
+SlimeThrone Extras,stextras:imitator,Imitator,It allows the user to use the unique skills of bosses and otherworlders they have killed.,,Imitator,OK,,Não,"Duplicata do Imitator do Nightmare, que evolui para Artist e é bem mais completo."
+SlimeThrone Extras,stextras:lord_of_magewolves,Lord of Magewolves,"We are many, yet we are one. The strength of the tribe is the strength of its lord. Toggle Ultra Instinct and Tribe Regeneration. Sneak to recall the tribe or end Possession Fusion. Scroll to select Follow, Stay, Wander,",3,Lord of Magewolves,OK,,Sim,Versão mantida do conceito.
+SlimeThrone Extras,stextras:tempter,Tempter,Diablo's unique skill of temptation.,4,Tempter,OK,,Não,"Duplicata do Tempter do Nightmare, que evolui para Azazel."
+TR Addon,traddon:devastator,Devastator,A unique skill that allows the user to unleash devastating attacks.,2,,OK,,Sim,
+TR Addon,traddon:deviator,Deviator,A unique skill that allows the user to deviate from their normal abilities.,,,OK,,Não,Não existe no jogo (classe não registrada nesta versão).
+TR Addon,traddon:resonant_core,Resonant Core,"The golem's core is a unique crystalline structure that resonates with the world's magic. By attuning to this core, the golem can temporarily enhance its abilities, gaining increased strength, speed, and magical resistan",2,,OK,,Sim,
+TR Addon,traddon:total_reflection,Total Reflection,"A unique skill that allows the user to reflect and absorb incoming attacks, converting them into stored energy for future use.",2,Reflexão,OK,,Não,Mesma reflexão do Reflector do Tensura base (que leva ao Saturn).
+TR Arcane,trarcane:disintegration,Disintegration,"It is the strongest offensive spell among the holy magic. The attack causes spiritrons to fall apart and disperse, erasing everything, both physical and spiritual.",,,OK,,Sim,
+TR Arcane,trarcane:excavation,Excavation,Allows the user to dig up increasingly rare rewards.,,,OK,,Sim,
+TR Arcane,trarcane:holy,Holy,A divine blessing that shifts the user's soul alignment to Holy. This skill purges the wicked by infusing strikes with holy power and grants ultimate authority over Holy Magic.,,,OK,,Sim,
+TR Arcane,trarcane:investigator,Investigator,"Allows the user to read the surface thoughts of others, and provides excellent information analysis and processing.",,Investigator,OK,,Não,"Duplicata do Investigator do Nightmare, que evolui para Faust."
+TR Arcane,trarcane:milim_eye,Milim Eye,It greatly enhances the user's eyesight and allows them to see through anything; nothing can hide from their dragon eyes.,,,OK,,Sim,
+TR Arcane,trarcane:necro_lord,Necro Lord,"A forbidden necromantic Unique Skill that grants dominion over death, soul-binding artifacts, and partial transcendence beyond mortality.",,,OK,,Sim,
+TR: Nightmare,trnightmare:acceleration,Acceleration,"Compress and amplify flame into devastating heat, until even fire learns to fear the one who holds it.",4,,OK,,Sim,
+TR: Nightmare,trnightmare:accelerator,Accelerator,"""Every arrow, every blow, every breath of wind has a direction. Directions can be changed.""",4,,OK,,Sim,
+TR: Nightmare,trnightmare:alchemist,Alchemist,"""To obtain, something of equal value must be lost.""",1,,OK,,Sim,
+TR: Nightmare,trnightmare:arelkos,Arelkos,"Earthbound giant art: earth spell inheritance, bare-hand multi-tool progression, clone call, cowardice step, and mineral shifting.",3,,OK,,Sim,
+TR: Nightmare,trnightmare:babylon,Babylon,"Golden Rule in your slot. Enkidu power rises against divine, awakened, and higher-EP foes. King's Storehouse (2×5 weapons) feeds the Gate of Babylon, with Surround Attack unlocked at mastery.",,Gilgamesh,OK,,Sim,Versão mantida do conceito.
+TR: Nightmare,trnightmare:basquias,Spirit Spear Basquias,"Bearing the qualities of the Sacred Tree, Basquias is the spirit spear of Gloxinia, an immensely powerful weapon perhaps greater even than Chastiefol.",8,,OK,,Não,Regra: nada de Nanatsu.
+TR: Nightmare,trnightmare:bestia_lustitia,Bestia Lustitia,The Beast's Justice will fall upon you!,4,,OK,,Sim,
+TR: Nightmare,trnightmare:boundless,Boundless,What... You cryin'?,4,,OK,,Sim,
+TR: Nightmare,trnightmare:breaker,Breaker,"A unique skill focused on shattering enemy techniques, barriers, and resistances.",4,,OK,,Sim,
+TR: Nightmare,trnightmare:cadence,Cadence,"The perfected evolution of Stasis. Anchor magicule and aura with Fixed State, bend localized time through Time Control and Time Freeze, bind a single foe with White Lock, and cross the battlefield on Block Acceleration g",6,,OK,,Sim,
+TR: Nightmare,trnightmare:carnation,Carnation,"After taking in the power of those around you to the point of gluttonous overconsumption. You absorb energy just as you did before, with your limits on uniques refreshed. Your growth fuels everyone.",3,,OK,,Sim,
+TR: Nightmare,trnightmare:cessation,Cessation,"True stillness made manifest. Where it reaches, motion forgets itself and the world holds its breath.",3,,OK,,Sim,
+TR: Nightmare,trnightmare:changing_star,(sem nome),(sem descrição),,,OK,,Não,Incompleta: sem nome nem descrição.
+TR: Nightmare,trnightmare:chaos,Chaos,The primordial power from before the world had a shape. It answers only to the one it has chosen as King of Chaos.,4,,OK,,Sim,
+TR: Nightmare,trnightmare:chastiefol,Spirit Spear Chastiefol,"The gift of the Sacred Tree, Chastiefol is wielded by the King of the Forest.",10,,OK,,Não,Regra: nada de Nanatsu.
+TR: Nightmare,trnightmare:chromas,Chromas,"""Dark, darker, yet darker...""",5,,OK,,Sim,
+TR: Nightmare,trnightmare:chrono_leech,Chrono Leech,So hungry.....,3,,OK,,Não,Não existe no jogo (classe não registrada nesta versão).
+TR: Nightmare,trnightmare:coffin_of_darkness,Coffin of Darkness,Coffin of Darkness is a terrifyingly powerful Enchantment-Type Unique Skill that draws from the darkest knowledge of the Demon Clan. Its abilities are so dangerous and overwhelming that even high-ranking Goddess-Clan and,,,OK,,Não,Regra: nada de Nanatsu.
+TR: Nightmare,trnightmare:concerto,Concerto,The song's ability to bring one's soul to the stillness of harmony!,4,,OK,,Sim,
+TR: Nightmare,trnightmare:creation,Creation,Creation is the birthright of the Giant clan: the earth answers the one who carries it as a child answers its mother. It belonged first to a serpent who envied every power greater than her own.,4,,OK,,Sim,
+TR: Nightmare,trnightmare:crown,Crown Of Dichotomy,"The skill hangs itself on the very threads of good and evil, unable to bend, break or cease this balance without causing a total disruption within all that you love... What do you do§",,,OK,,Sim,
+TR: Nightmare,trnightmare:cultist,Cultist,"A devotional Unique Skill that turns pain, madness, and sacrifice into power for the greater good.",3,,OK,,Sim,
+TR: Nightmare,trnightmare:curse_gatherer,Curse Gatherer,"Dragon, angel and daemon all left something behind in her blood. It is slowly eating her, and it will not let her die.",3,,OK,,Sim,
+TR: Nightmare,trnightmare:dark_passenger,Dark Passenger,Let's go for a walk...,5,,OK,,Não,Não existe no jogo (classe não registrada nesta versão).
+TR: Nightmare,trnightmare:darrenheart,Spirit Spear Darrenheart,"Crafted from the Sacred Tree, Darrenheart is the spirit spear of Dahlia. Unlike the other Fairy Kings, its wielder grips its first form in his own hands and hurls it with sheer strength.",6,,OK,,Não,Regra: nada de Nanatsu.
+TR: Nightmare,trnightmare:deadly_poison,Deadly Poison,"A unique poison art: stack Lethal Dose, refine toxins, and unleash domain-wide devastation.",6,,OK,,Sim,
+TR: Nightmare,trnightmare:deal_maker,Deal Maker,"Forge binding contracts with other entities to exchange attributes, skills, items, and more.",5,,OK,,Sim,
+TR: Nightmare,trnightmare:decipherer,Decipherer,Decipherer &6is a unique-skill capable of seeing ones circulation of Magicules.,,,OK,,Não,Não existe no jogo (classe não registrada nesta versão).
+TR: Nightmare,trnightmare:deliverer,Deliverer,"He who bears the world must burn, so that it might see morning.",9,,OK,,Sim,
+TR: Nightmare,trnightmare:deluge,Deluge,"A unique skill of overwhelming water control. You are the mist, you are the rain, and you are the flood that follows.",3,,OK,,Sim,
+TR: Nightmare,trnightmare:designer,Designer,The greatest gift to ever be formed.,7,,OK,,Sim,
+TR: Nightmare,trnightmare:devil_host,Devil Host,A placeholder skill for tracking and managing deals as a devil.,4,,OK,,Sim,
+TR: Nightmare,trnightmare:dice_dice_dice,Dice Dice Dice,You love to gamble. Dice Dice Dice. Roll the Dice. Surrender your life to the rush,2,,OK,,Não,Não existe no jogo (classe não registrada nesta versão).
+TR: Nightmare,trnightmare:disaster,Disaster,Disaster is a Shifting-Type Unique Skill tied to the Fairy Kings' powercapable of manipulating the balance of life and death. This skill allows the user to drastically alter the natural course of things. Minor injuries t,7,,OK,,Não,Regra: nada de Nanatsu.
+TR: Nightmare,trnightmare:divide,Divide,"These claws can sever anything space, matter, or even concepts leaving nothing behind.",3,,OK,,Sim,
+TR: Nightmare,trnightmare:divine_lightning,Divine Lightning,"""Lend me your wrath, Baal, Djinn of Wrath and Heroes!""",4,,OK,,Sim,
+TR: Nightmare,trnightmare:divine_wisdom_core,Divine Wisdom Core,"A Manas core that can unite with weaker bodies, manage its host, loan skills, and still awaken deeper ego routes.",,,OK,,Sim,
+TR: Nightmare,trnightmare:domicile,Domicile,Domicile is a unique Space-Type Skill that allows the user to create and manage their own personal pocket dimensions. With two modes — Homestead and Shopkeeper — the user can build a safe home or establish a trading post,2,,OK,,Sim,
+TR: Nightmare,trnightmare:dominator,Dominator,"Command Heaven itself. Take the throne, seize control, and claim their skills as your own.",7,,OK,,Sim,
+TR: Nightmare,trnightmare:draco,Draco,"""Seven heads, seven crowns; the Beast takes the stage.""",3,,OK,,Sim,
+TR: Nightmare,trnightmare:electromaster,Electromaster,"""AC/DC call me thunderstruck!""",6,,OK,,Sim,
+TR: Nightmare,trnightmare:elegy,Elegy,Elegy is a Space-Time Manipulation power with such fine control that one could move an individual's soul.,3,,OK,,Sim,
+TR: Nightmare,trnightmare:elementalist,Elementalist,"You are one with the elements, harnessing the power of each as you so choose.",,,OK,,Sim,
+TR: Nightmare,trnightmare:ending,Ending,"All things have an end, and after mastering the power granted to you by your loneliness, you know exactly what those endings look like.",2,,OK,,Sim,
+TR: Nightmare,trnightmare:endorse,Endorse,A unique skill that amplifies your cause. Encore bolsters barriers and battle poise; Stockpile charges your next strike with flame and lightning.,2,,OK,,Sim,
+TR: Nightmare,trnightmare:faith,Faith,"Faith is an Enchantment and Destruction Hybrid Type Unique Skill, which was unifed with the Demon King's power in order to produce the Commandment Of Faith. In which, all who display faithlessness shall be set ablaze.",3,,OK,,Não,Regra: nada de Nanatsu (Mandamento do Rei Demônio).
+TR: Nightmare,trnightmare:fallen_one,Fallen One,"Fallen One is a fearsome Unique Skill that exerts spiritual domination through despair. Its user is permanently empowered and can enslave the dead, harvest the living, and crush subordinates to unleash overwhelming power",5,,OK,,Não,Não existe no jogo (classe não registrada nesta versão).
+TR: Nightmare,trnightmare:flame_alchemist,Flame Alchemist,"""Useless? Only when it rains.""",1,,OK,,Sim,
+TR: Nightmare,trnightmare:flame_dragon,Flame Dragon,Unleash the wrath of the fire dragon! with searing claws and wings forged in a living blaze.,4,,OK,,Sim,
+TR: Nightmare,trnightmare:food_chain,Food Chain,"Transfer skills between you and your subordinates, or teach a subordinate one of your skills.",,,OK,,Sim,
+TR: Nightmare,trnightmare:forest_guardian,Forest Guardian,"""Root and bough, leaf and light; the forest stands with me.""",3,,OK,,Sim,
+TR: Nightmare,trnightmare:freezing_flame,Freezing Flame,"Unique flame skill: pyromaniac aspectuals, paradox white fire, After World, and white-flame coating.",2,,OK,,Sim,
+TR: Nightmare,trnightmare:gift,Gift,Forge Divine Protections and equip them as passive blessings.,,,OK,,Sim,
+TR: Nightmare,trnightmare:glitcher,Chromatic Hands,Yet Darker,8,,OK,,Não,Não existe no jogo (classe não registrada nesta versão).
+TR: Nightmare,trnightmare:glorious,Glorious,"You shan't take severing damage, and forever will you heal.",,,Alto risco,"Cura eterna, imune a corte.",Sim,
+TR: Nightmare,trnightmare:handler,Handler,"You seem to have awakened a tinker skill for your efforts in engineering and technology, handler hmmI wonder what you can optimize.",2,,OK,,Sim,
+TR: Nightmare,trnightmare:host,Host,"""A perfect, brilliant family""",5,,OK,,Sim,
+TR: Nightmare,trnightmare:huntress,Huntress,"A Huntress in training, with a weapon she built herself and a Semblance of pure speed.",2,,OK,,Sim,
+TR: Nightmare,trnightmare:imaginator,Imaginator,"Curiosity turns every advancement and every newly analyzed kind of creature into Knowledge Points, and Vast Imagination makes every ability stronger the more you know. Steel Body, Clone Creation, Skill Control, and Envir",5,,OK,,Sim,
+TR: Nightmare,trnightmare:imitator,Imitator,"Learn others through observation, then wear their face, stats, and skills. Imprint your disguise onto loyal clones as sentient stage crew.",2,Imitator,OK,,Sim,Versão mantida do conceito.
+TR: Nightmare,trnightmare:infinity,Infinity,"Infinity is a unique and incredibly powerful Enchantment-Type Unique Skill. Its effects are so outside the norm of most magic, that it's been called unfair and cheating.",6,,OK,,Não,Regra: nada de Nanatsu.
+TR: Nightmare,trnightmare:invasion,Invasion,"Invasion belongs to a doll that was given a heart it could not feel with. It walks through other minds as through open doors, borrowing the warmth it was never granted, and when kindness asks it, it quietly carries painf",10,,OK,,Sim,
+TR: Nightmare,trnightmare:investigator,Investigator,"In pursuit of all that interests you, there are many things to find, be it danger, treasure, students, or more.",4,Investigator,OK,,Sim,Versão mantida do conceito.
+TR: Nightmare,trnightmare:judicator,Judicator,I AM THE STORM THAT IS APPROACHING,7,,OK,,Não,Não existe no jogo (classe não registrada nesta versão).
+TR: Nightmare,trnightmare:kami,Kami,"You lord over the Spirits as their highest authority, using them as you see fit.",,,OK,,Não,Não existe no jogo (classe não registrada nesta versão).
+TR: Nightmare,trnightmare:karma,Karma,"""You're in for a baaad time"" - Sans.... I think?",4,,OK,,Sim,
+TR: Nightmare,trnightmare:lemegeton,Lemegeton,"The Book of Solomon, also called the Ars Goetia or Lesser Key Grimoire. I am sure you will succeed, now, STUDY.",3,,OK,,Sim,
+TR: Nightmare,trnightmare:lord_of_magewolves,Lord of Magewolves,Command a growing magewolf pack and enhance your abilities with their own.,4,Lord of Magewolves,OK,,Não,Duplicata; mantido o do SlimeThrone Extras (código ~3x maior).
+TR: Nightmare,trnightmare:lost,Lost From Light,"When faith falters and the gods go silent, power must be taken by hand",2,,OK,,Sim,
+TR: Nightmare,trnightmare:love,Love,"Love is an Enchantment Type Unique Skill, which was unifed with the Demon King's power in order to produce the Commandment Of Love. In which, those with hatred in their hearts, are rendered unable to cause harm.",4,,OK,,Não,Regra: nada de Nanatsu (Mandamento do Rei Demônio).
+TR: Nightmare,trnightmare:lunatic,Lunatic,"A fractured Unique Skill that turns Insanity into strength, clarity, and contagious madness.",4,,OK,,Sim,
+TR: Nightmare,trnightmare:mad_knight,Mad Knight,A knight who's rage is potent and deadly,,,OK,,Não,Não existe no jogo (classe não registrada nesta versão).
+TR: Nightmare,trnightmare:manufacturer,Manufacturer,"Separate, transmute, and rebuild known spells into named modified submodes.",3,,OK,,Sim,
+TR: Nightmare,trnightmare:melancholy,Melancholy,"Melancholy is less an evolution of Woe than what it always was, shown only at the edge of death. It no longer wants nothing. It wants everything to stop.",,Melancholy,OK,,Sim,Versão mantida do conceito.
+TR: Nightmare,trnightmare:meltdowner,Meltdowner,"""Neither particle nor wave. Whatever it touches simply stops being there.""",4,,OK,,Sim,
+TR: Nightmare,trnightmare:nemesis,Nemesis,"""Bound by name, bound by blood; my Covenant answers only to me.""",5,,OK,,Sim,
+TR: Nightmare,trnightmare:pacifism,Pacifism,"Pacifism is a Unique Skill unified with the Demon King's power to produce the Commandment of Pacifism, which steals the time of anyone who takes a life. Domain of Pacifism (Toggle): anyone who kills something within 32 b",1,,OK,,Não,Regra: nada de Nanatsu (Mandamento do Rei Demônio).
+TR: Nightmare,trnightmare:patience,Patience,"Patience is a Unique Skill unified with the Demon King's power to produce the Commandment of Patience, which punishes those who cannot bear their pain. Domain of Patience (Toggle): any heal larger than 2%% of the healer'",1,,OK,,Não,Regra: nada de Nanatsu (Mandamento do Rei Demônio).
+TR: Nightmare,trnightmare:piety,Piety,"Piety is an Enchantment and Destruction Hybrid Type Unique Skill, which was unifed with the Demon King's power in order to produce the Commandment Of Piety. In which, all who turn their backs are less than dirt.",1,,OK,,Não,Regra: nada de Nanatsu (Mandamento do Rei Demônio).
+TR: Nightmare,trnightmare:plant,Plant,"Howdy! In this world, it's kill or be killed.",2,,OK,,Sim,
+TR: Nightmare,trnightmare:processor,Processor,"Layer multiple tasks together for either greater power or True Parallel Processing, Burn yourself out to go even farther.",2,,OK,,Sim,
+TR: Nightmare,trnightmare:projection_sorcery,Projection Sorcery,"Manipulate projected frames, afterimages, and glassed strikes.",3,,OK,,Sim,
+TR: Nightmare,trnightmare:pure_heart,Pure Heart,"Your body is a temple. Pure in mind, heart and soul",3,,OK,,Não,Não existe no jogo (classe não registrada nesta versão).
+TR: Nightmare,trnightmare:purity,Purity,"Purity is an EnchantmentType Unique Skill, which was unifed with the Demon King's power in order to produce the Commandment Of Purity. In which, all who commits impure deeds in her presence will be inflicted with illness",1,,OK,,Não,Regra: nada de Nanatsu (Mandamento do Rei Demônio).
+TR: Nightmare,trnightmare:repose,Repose,"""Why do you rush? Be still, and rest a while.""",1,,OK,,Sim,
+TR: Nightmare,trnightmare:reprisal,Reprisal,"""Embody the spirit of Retribution, Turn every defeat into a lesson, grow stronger with each loss, adapt to your adversaries' movements, and strike back with the very abilities used to bring you down.""",3,,OK,,Sim,
+TR: Nightmare,trnightmare:respira,Respira,"Breath of death, breath in as the world itself will age till it rots.",3,,OK,,Não,Não existe no jogo (classe não registrada nesta versão).
+TR: Nightmare,trnightmare:reticence,Reticence,"Reticence is an Enchantment and Destruction Hybrid Type Unique Skill, which was unifed with the Demon King's power in order to produce the Commandment Of Reticence. hose who expressed hidden feelings or emotions would ha",5,,OK,,Não,Regra: nada de Nanatsu (Mandamento do Rei Demônio).
+TR: Nightmare,trnightmare:rigor,Rigor,"Rigor is a Unique Skill which controls the flow of energy into the body, every impact is power waiting to be used",,,OK,,Sim,
+TR: Nightmare,trnightmare:robotnic,Robotnic,A skill specializing in reverse engineering and robotics. It seems an ego is budding.,2,,OK,,Sim,
+TR: Nightmare,trnightmare:ruler,Ruler,"Sixteen seals, sixteen chains. Those who bow are bound, and those who are bound obey the one who holds the crystal.",5,,OK,,Sim,
+TR: Nightmare,trnightmare:saint,Saint,"As a young hero, you fancy yourself holier and more pure than others, in fact, you could be considered rather Chaste compared to a nun, and your attacks leave others feeling no better.",2,,OK,,Sim,
+TR: Nightmare,trnightmare:scavenger,Scavenger,"This Unique Skill is a Predation ability with further developed capabilities, allowing one to even predate items, armor and gear.",3,Predação,OK,,Não,Mesma predação do Predator/Gluttony do Tensura base.
+TR: Nightmare,trnightmare:sculk_greed,Sculk Greed,I am so hungry....,5,,OK,,Não,Não existe no jogo (classe não registrada nesta versão).
+TR: Nightmare,trnightmare:selflessness,Selflessness,"Seflessness is an Enchantment and Curse Type Unique Skill, which was unifed with the Demon King's power in order to produce the Commandment Of Selflessness. r that would happen.... But you're worthless.",2,,OK,,Não,Regra: nada de Nanatsu (Mandamento do Rei Demônio).
+TR: Nightmare,trnightmare:sentient_being,Sentient Being,"Born from the magicules of your peers, your growth depends on them and theirs depends on you. You are naturally more attuned to the absorption of energy from the environment.",3,,OK,,Sim,
+TR: Nightmare,trnightmare:sermon_of_swords,Sermon of Swords,"""I have been raised a warrior. My weapons are my God, protecting me from those who seek to harm me. Thus this sermon shall reach my enemies, and defend me from them that raise up against me.""",4,,OK,,Sim,
+TR: Nightmare,trnightmare:sleigh_beggy,Sleigh Beggy,"A child the night itself reaches for. Spirits gather close to her, and her body drinks in more power than it can ever safely hold.",2,,OK,,Sim,
+TR: Nightmare,trnightmare:snatch,Snatch,"""I'm the Fox's Sin of Greed, the bandit who takes anything. If I want it, it's already mine.""",8,,OK,,Não,Regra: nada de Nanatsu.
+TR: Nightmare,trnightmare:soul_shrine,Soul Shrine,"Having devoured the energy of a powerful majin, you now take on some of its characteristics... Your punches hurt the soul...",2,,OK,,Sim,
+TR: Nightmare,trnightmare:spatial_anomaly,Spatial Anomaly,Wield space and break it. Being able to surpass the limits of physics,3,,OK,,Não,Não existe no jogo (classe não registrada nesta versão).
+TR: Nightmare,trnightmare:stasis,Stasis,Im boutta stasis rn bro,2,,Incompleta,,Sim,
+TR: Nightmare,trnightmare:stealer,Stealer,What is yours was only ever borrowed. The thief takes energy with every blow and skills with every fallen foe.,,,Alto risco,Rouba energia e skills.,Sim,
+TR: Nightmare,trnightmare:stripes,Stripes,Your body can move or stop moving. Never both.,2,,OK,,Sim,
+TR: Nightmare,trnightmare:summoner,Summoner,"Every servant answers the call, and every intruder is shown the door home, whether that door leads to Hell, the Nether or the End.",,,OK,,Sim,
+TR: Nightmare,trnightmare:sun_wheel,Sun Wheel,The Flames of one's will.,3,,OK,,Sim,
+TR: Nightmare,trnightmare:sunshine,Sunshine,"Sunshine is a Unique Skill of the Destruction and Enchantment Types. It radiates overwhelming heat and light, empowering the user as the sun rises, reaching its peak at noon. During this time, the user's destructive powe",5,,OK,,Não,Regra: nada de Nanatsu.
+TR: Nightmare,trnightmare:tempter,Tempter,"Unique temptation — Charm, Temptation World, Reality Exchange, Solicitation, and End of World.",5,Tempter,OK,,Sim,Versão mantida do conceito.
+TR: Nightmare,trnightmare:thoth,"Thoth, Scribe of Eternity",(sem descrição),4,,Incompleta,,Sim,
+TR: Nightmare,trnightmare:time_traveler,Time Traveler,"Bend causality — auto-save your state, cheat death, and rewind the battlefield.",,,Alto risco,Engana a morte e rebobina.,Sim,
+TR: Nightmare,trnightmare:trace,Trace,"Trace belongs to one whose body is made of swords. Every blade it has truly seen is kept somewhere behind the eyes, in a hill of rusting steel under a burning sky.",6,,OK,,Sim,
+TR: Nightmare,trnightmare:triskelion,Triskelion,"The goddess's mark rests in her eye: three spirals bound into one, turning without end. It has watched a hundred lives begin and close, and in every one it opened again on the same promise.",4,,OK,,Sim,
+TR: Nightmare,trnightmare:truth,Truth,"Truth is an Enchantment Type Unique Skill, which was unifed with the Demon King's power in order to produce the Commandment Of Truth. In which, liars are turned to stone. Domain of Truth (Toggle): anyone who changes thei",1,,OK,,Não,Regra: nada de Nanatsu (Mandamento do Rei Demônio).
+TR: Nightmare,trnightmare:tusk,Tusk,"""Spin. The answer was always Spin.""",3,,OK,,Sim,
+TR: Nightmare,trnightmare:tyrant,Tyrant,"Tyrant &6is a unique-skill capable of invading peoples minds, and ensuring your success in combat through mental invasion and the breaking of one's will.",,,OK,,Sim,
+TR: Nightmare,trnightmare:ultimate_eye,Ultimate Eye,"Ultimate Eye grants its user perfect insight, the ability to analyze, predict, and execute critical blows with divine precision.",3,,OK,,Não,Não existe no jogo (classe não registrada nesta versão).
+TR: Nightmare,trnightmare:ultimate_shield,Ultimate Shield,"Ultimate Shield provides absolute defense, rendering its bearer nearly invulnerable through adaptive resistance and unbreakable form.",,,Alto risco,Quase invulnerável.,Sim,
+TR: Nightmare,trnightmare:umbra,Umbra,A void birth skill,3,,OK,,Sim,
+TR: Nightmare,trnightmare:vainglory,Vainglory,Vainglory is less an evolution of Vanity than the revelation of its true state: a lifeform of its own.,,,OK,,Sim,
+TR: Nightmare,trnightmare:vanity,Vanity,"Vanity is a formless mass of corrupted skill data left behind by the World's Restart, theorised to be the original data of Pride and Creator. It carries a complex Ego of its own that speaks to its host.",7,,OK,,Sim,
+TR: Nightmare,trnightmare:ventriloquist,Ventriloquist,"""Every body is a vessel; every vessel, a puppet on my strings.""",3,,OK,,Sim,
+TR: Nightmare,trnightmare:witches_envy,Witch's Envy,"Sin Factor of envy — return by death, witch's curse, and envious plunder.",3,Inveja (Re:Zero),OK,,Não,"Mesmo Fator Bruxa da Inveja (Re:Zero) do Satella do TensuraMoreSkills, que tem evolução para ultimate."
+TR: Nightmare,trnightmare:witches_greed,Witch's Greed,"Sin Factor of greed — seat Lion's Heart in a vessel, freeze attacks with time-stopped steel, and turn every blow spatial.",2,Ganância (Re:Zero),OK,,Não,"Mesma Autoridade da Ganância (Re:Zero) do TensuraMoreSkills, que tem evolução para ultimate."
+TR: Nightmare,trnightmare:woe,Woe,"Woe is a formless, purposeless mass of corrupted skill data left behind by the World's Restart, theorised by Carmilla Symphonica to be the original data of Sloth, Wrath and Suppressor. It asks only for stillness.",5,,OK,,Sim,
+TR: Nightmare,trnightmare:zinthos,Zinthos,"""Azarath. Metrion. Zinthos.""",5,,OK,,Sim,
+Tensura Barriers,tensurabarriers:barrier_master,Barrier Master,Mastery over barriers. Every barrier you create is stronger and more efficient. Barriers come off cooldown twice as fast and obtain certain modifiers without the need for the skill,,,OK,,Sim,
+Tensura Horizons,tensurahorizons:edict,Edict,Aim at an enemy and choose a rule: Halt stops horizontal movement and upward flight; Silence blocks new skill activations; Submit reduces outgoing damage by 25% and movement speed by 30%. Mastery extends durations and ra,3,,OK,,Sim,
+Tensura Horizons,tensurahorizons:fortune,Fortune,"Activate to roll an eligible random skill. If you already own the rolled skill, Fortune masters it instead. Mastery improves rare-skill odds and lowers the magicule cost. Blacklisted skills cannot be rolled.",1,,Alto risco,Sorteia skills.,Sim,
+Tensura Horizons,tensurahorizons:horizon_walker,Horizon Walker,"Use First and Second Horizon modes to place two linked portals on aimed surfaces in the same dimension. Entities entering either portal exit the other. Portals last 30 seconds, or 60 when mastered.",2,,OK,,Sim,
+Tensura Horizons,tensurahorizons:indomitable,Indomitable,"Toggle on to gain attack damage, damage reduction, movement speed, and knockback resistance for every 20% of health missing. Bonuses increase as your health falls and disappear as you recover.",1,,OK,,Sim,
+Tensura Horizons,tensurahorizons:inheritor,Inheritor,"Defeat enemies to record their eligible skills, then activate to choose one from your Inheritance Archive. Each attempt has a 25% success chance, or 50% when mastered. Blacklisted skills cannot be inherited.",,,Alto risco,Grava e usa skills de inimigos.,Sim,
+Tensura Horizons,tensurahorizons:last_word,Last Word,Activate to arm a mark for the next hostile creature that hurts you. Personally kill the marked enemy within 30 seconds to restore 20% health and magicules. Mastery: 45 seconds and 30% restoration.,,,OK,,Sim,
+Tensura Horizons,tensurahorizons:singularity,Singularity,"Place a gravity core at the aimed location to pull enemies inward. Use Collapse to detonate it early, or let the field expire into an implosion that damages and launches nearby enemies.",,,OK,,Sim,
+Tensura Horizons,tensurahorizons:sovereign_exchange,Sovereign Exchange,"Activate to choose a source stat, destination stat, and exchange amount. Lower one stat to increase another while the exchange is configured. Reopen the menu to change or remove the exchange.",,,Alto risco,Troca stats livremente.,Sim,
+Tensura Horizons,tensurahorizons:storyteller,Storyteller,"Complete combat and exploration feats to unlock Story Parts. Activate to equip them in your Story Book, then toggle Storyteller on to apply their listed bonuses. Unequipped pages give no benefits.",1,,OK,,Sim,
+TensuraMoreSkills,tensuramoreskills:adaptability,Adaptability,A unique skill that evolves through punishment.,1,,OK,,Sim,
+TensuraMoreSkills,tensuramoreskills:albis_vina,Albis Vina,"I'm waiting for you, Will.",4,,OK,,Sim,
+TensuraMoreSkills,tensuramoreskills:aquilar,Aquilar,idk what do put here,4,,OK,,Não,"Incompleta (""idk what to put here""); a ultimate dela também foi removida."
+TensuraMoreSkills,tensuramoreskills:authority_of_greed,Authority of Greed,"A heart once claimed cannot escape desire. The king hoards his own fate, and greed denies even death its payment.",2,Ganância (Re:Zero),OK,,Sim,Versão mantida do conceito.
+TensuraMoreSkills,tensuramoreskills:boogie_woogie,Boogie Woogie,Aoi Todo's technique. Swap positions with marked targets and manipulate the battlefield through instant exchange.,2,,OK,,Sim,
+TensuraMoreSkills,tensuramoreskills:chosen_king,Chosen King,"Master of All: +1% physical and Battlewill damage per mastered Battlewill. Weapon Master: +3 Battlewill learning and x1.5 Battlewill damage. Sword: Strength II/III and Haste I/II; shield: Resistance I offhand, II mainhan",3,,OK,,Sim,
+TensuraMoreSkills,tensuramoreskills:domain_of_negation,Domain of Negation,A negation sphere that seals hostile abilities.,2,,OK,,Sim,
+TensuraMoreSkills,tensuramoreskills:exploiter,Exploiter,A Unique Skill that abuses loopholes in the world's rules.,2,,OK,,Sim,
+TensuraMoreSkills,tensuramoreskills:fungus_infection,Fungus Infection,"A unique skill that studies, stores and weaponizes hostile status effects.",4,,OK,,Sim,
+TensuraMoreSkills,tensuramoreskills:gene_editor,Gene Editor,"Copies genes into syringes, stores extracted skills and stats, and injects mobs with artificial combat data.",2,,Alto risco,Extrai skills e stats.,Sim,
+TensuraMoreSkills,tensuramoreskills:godly_scientist,Godly Scientist,A unique skill of absolute research.,2,,OK,,Sim,
+TensuraMoreSkills,tensuramoreskills:godly_smithery,Godly Smithery,A unique skill of absolute forging.,2,,OK,,Sim,
+TensuraMoreSkills,tensuramoreskills:green_thumb,Green Thumb,"A unique skill blessed by harvest spirits. Plants ripen beneath your hand, blessing you with gifts.",3,,OK,,Sim,
+TensuraMoreSkills,tensuramoreskills:hellfire,Hellfire,"The simple burning dream to burn down everything standing against you, taken form to create Hell",10,,OK,,Sim,
+TensuraMoreSkills,tensuramoreskills:i_want_to_be_just_like_you,I Want to Be Just Like You!,A unique skill that drags the dying soul into limbo.,1,,OK,,Sim,
+TensuraMoreSkills,tensuramoreskills:mitama_faith,Mitama Faith,Will you make a contract with me?,5,,OK,,Sim,
+TensuraMoreSkills,tensuramoreskills:nirvana,Nirvana,"Within the endless wheel of Saṃsāra, each fallen life becomes a karmic echo, waiting to awaken under Nirvana’s violet grace.",2,,OK,,Sim,
+TensuraMoreSkills,tensuramoreskills:parasite,Parasite,A unique skill that turns the user into a fragile parasite.,3,,OK,,Sim,
+TensuraMoreSkills,tensuramoreskills:pendragon,Pendragon,"God's Favourite: Holy and Light damage x1.5 (x2 mastered), Blessed and Heavenly Eye. Chosen One: Inspiration I while holding Excalibur. Summon Excalibur for 500,000 MP, hold Holy Order or Light Ray, or cycle Holy Aura th",4,,OK,,Sim,
+TensuraMoreSkills,tensuramoreskills:satella,Satella,Aishteru.,2,Inveja (Re:Zero),OK,,Sim,Versão mantida do conceito.

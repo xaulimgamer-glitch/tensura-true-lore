@@ -1,0 +1,16 @@
+{
+  "type": "archaion:last_of_deepslate",
+  "abilities": [
+    "tensura:earth_attack_nullification",
+    "tensura:physical_attack_resistance",
+    "tensura:pain_nullification",
+    "tensura:earth_manipulation",
+    "tensura:magic_sense",
+    "tensura:sense_soundwave"
+  ],
+  "min_magicule": 106250,
+  "max_magicule": 143750,
+  "min_aura": 106250,
+  "max_aura": 143750,
+  "spiritualHealth": 3000
+}

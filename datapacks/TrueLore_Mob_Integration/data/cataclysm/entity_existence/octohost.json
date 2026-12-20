@@ -1,0 +1,10 @@
+{
+  "type": "cataclysm:octohost",
+  "abilities": [
+    "tensura:water_breathing",
+    "tensura:water_attack_resistance"
+  ],
+  "min_magicule": 3400,
+  "max_magicule": 4600,
+  "spiritualHealth": 80
+}

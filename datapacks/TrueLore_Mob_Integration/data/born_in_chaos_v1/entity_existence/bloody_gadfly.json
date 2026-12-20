@@ -1,0 +1,11 @@
+{
+  "type": "born_in_chaos_v1:bloody_gadfly",
+  "abilities": [
+    "tensura:drain"
+  ],
+  "min_magicule": 255,
+  "max_magicule": 345,
+  "min_aura": 595,
+  "max_aura": 805,
+  "spiritualHealth": 60
+}

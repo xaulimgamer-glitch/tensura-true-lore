@@ -1,0 +1,17 @@
+{
+  "type": "bosses_of_mass_destruction:lich",
+  "abilities": [
+    "tensura:cold_nullification",
+    "tensura:darkness_attack_resistance",
+    "tensura:magic_resistance",
+    "tensura:pain_nullification",
+    "tensura:magic_sense",
+    "tensura:create_lesser_undead",
+    "tensura:ice_breath"
+  ],
+  "min_magicule": 204000,
+  "max_magicule": 276000,
+  "min_aura": 51000,
+  "max_aura": 69000,
+  "spiritualHealth": 4000
+}

@@ -1,0 +1,13 @@
+{
+  "type": "born_in_chaos_v1:lord_the_headless",
+  "abilities": [
+    "tensura:physical_attack_resistance",
+    "tensura:pain_nullification",
+    "tensura:darkness_attack_resistance"
+  ],
+  "min_magicule": 12750,
+  "max_magicule": 17249,
+  "min_aura": 29750,
+  "max_aura": 40250,
+  "spiritualHealth": 800
+}

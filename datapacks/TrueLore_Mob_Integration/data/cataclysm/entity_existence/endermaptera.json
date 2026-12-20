@@ -1,0 +1,9 @@
+{
+  "type": "cataclysm:endermaptera",
+  "abilities": [
+    "tensura:spatial_attack_resistance"
+  ],
+  "min_magicule": 1700,
+  "max_magicule": 2300,
+  "spiritualHealth": 40
+}

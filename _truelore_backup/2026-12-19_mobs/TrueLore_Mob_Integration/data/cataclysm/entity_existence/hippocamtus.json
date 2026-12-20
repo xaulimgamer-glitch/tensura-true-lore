@@ -1,0 +1,13 @@
+{
+  "type": "cataclysm:hippocamtus",
+  "abilities": [
+    "tensura:water_breathing",
+    "tensura:water_attack_resistance",
+    "tensura:water_manipulation"
+  ],
+  "min_magicule": 5355,
+  "max_magicule": 7245,
+  "min_aura": 2295,
+  "max_aura": 3105,
+  "spiritualHealth": 250
+}

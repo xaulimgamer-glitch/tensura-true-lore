@@ -1,0 +1,9 @@
+{
+  "type": "deeperdarker:sludge",
+  "abilities": [
+    "tensura:sense_soundwave"
+  ],
+  "min_magicule": 1020,
+  "max_magicule": 1380,
+  "spiritualHealth": 40
+}

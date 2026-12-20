@@ -1,0 +1,23 @@
+[startingRaces]
+	#Values STExtras has already injected into Tensura at least once.
+	applied = ["stextras:wispfolk", "stextras:mystic_fox", "stextras:pixie", "stextras:insect", "stextras:kobold"]
+	#Values that were auto-added once, then manually removed from Tensura's config and should stay out until manually re-added.
+	optOut = ["stextras:wispfolk", "stextras:mystic_fox", "stextras:pixie", "stextras:insect"]
+
+[randomRaces]
+	#Values STExtras has already injected into Tensura at least once.
+	applied = ["stextras:wispfolk", "stextras:mystic_fox", "stextras:pixie", "stextras:insect", "stextras:kobold"]
+	#Values that were auto-added once, then manually removed from Tensura's config and should stay out until manually re-added.
+	optOut = ["stextras:wispfolk", "stextras:mystic_fox", "stextras:pixie", "stextras:insect"]
+
+[startingSkills]
+	#Values STExtras has already injected into Tensura at least once.
+	applied = ["stextras:imitator", "stextras:tempter"]
+	#Values that were auto-added once, then manually removed from Tensura's config and should stay out until manually re-added.
+	optOut = ["stextras:imitator", "stextras:tempter"]
+
+[creatorUniqueSkills]
+	#Values STExtras has already injected into Tensura at least once.
+	applied = ["stextras:imitator", "stextras:tempter"]
+	#Values that were auto-added once, then manually removed from Tensura's config and should stay out until manually re-added.
+	optOut = ["stextras:imitator", "stextras:tempter"]

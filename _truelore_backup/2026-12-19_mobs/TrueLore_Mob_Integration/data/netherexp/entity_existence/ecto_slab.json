@@ -1,0 +1,9 @@
+{
+  "type": "netherexp:ecto_slab",
+  "abilities": [
+    "tensura:flame_attack_resistance"
+  ],
+  "min_magicule": 1275,
+  "max_magicule": 1725,
+  "spiritualHealth": 50
+}

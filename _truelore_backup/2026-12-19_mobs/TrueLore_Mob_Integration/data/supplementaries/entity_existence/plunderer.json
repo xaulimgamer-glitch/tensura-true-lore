@@ -1,0 +1,9 @@
+{
+  "type": "supplementaries:plunderer",
+  "abilities": [],
+  "min_magicule": 48,
+  "max_magicule": 64,
+  "min_aura": 2332,
+  "max_aura": 3156,
+  "spiritualHealth": 40
+}

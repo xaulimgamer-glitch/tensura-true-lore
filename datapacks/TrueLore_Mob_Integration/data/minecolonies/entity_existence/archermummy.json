@@ -1,0 +1,9 @@
+{
+  "type": "minecolonies:archermummy",
+  "abilities": [
+    "tensura:darkness_attack_resistance"
+  ],
+  "min_magicule": 1700,
+  "max_magicule": 2300,
+  "spiritualHealth": 50
+}

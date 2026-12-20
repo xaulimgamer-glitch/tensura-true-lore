@@ -1,0 +1,12 @@
+{
+  "type": "the_bumblezone:sentry_watcher",
+  "abilities": [
+    "tensura:physical_attack_resistance",
+    "tensura:pain_nullification"
+  ],
+  "min_magicule": 11900,
+  "max_magicule": 16100,
+  "min_aura": 5100,
+  "max_aura": 6900,
+  "spiritualHealth": 500
+}

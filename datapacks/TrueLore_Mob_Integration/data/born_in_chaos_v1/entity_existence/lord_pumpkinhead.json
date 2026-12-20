@@ -1,0 +1,15 @@
+{
+  "type": "born_in_chaos_v1:lord_pumpkinhead",
+  "abilities": [
+    "tensura:physical_attack_resistance",
+    "tensura:darkness_attack_resistance",
+    "tensura:flame_attack_resistance",
+    "tensura:pain_nullification",
+    "tensura:magic_sense"
+  ],
+  "min_magicule": 36125,
+  "max_magicule": 48874,
+  "min_aura": 36125,
+  "max_aura": 48875,
+  "spiritualHealth": 1500
+}

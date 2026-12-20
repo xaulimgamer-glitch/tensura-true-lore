@@ -1,0 +1,10 @@
+{
+  "type": "wom:moonless",
+  "attributes": {
+    "common": {
+      "impact": 1.42,
+      "max_strikes": 3,
+      "armor_negation": 18.0
+    }
+  }
+}

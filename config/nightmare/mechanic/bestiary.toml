@@ -1,0 +1,8 @@
+#Whether the Monster Codex records creatures, bosses and skills as they are met.
+enabled = true
+#Radius in blocks within which a creature in line of sight is recorded.
+seenRadius = 24.0
+#Radius in blocks within which a skill used by another creature is recorded.
+skillRadius = 32.0
+#Milestone rewards as category:threshold:item:count. Categories: mobs (creatures recorded), kills (total kills), bosses (bosses recorded), boss_kills (bosses defeated), skills (skills recorded). Each is given once.
+milestones = ["mobs:10:minecraft:experience_bottle:16", "mobs:25:minecraft:emerald:16", "mobs:50:minecraft:diamond:8", "mobs:100:minecraft:netherite_ingot:2", "kills:100:minecraft:experience_bottle:64", "kills:1000:minecraft:diamond_block:2", "bosses:3:minecraft:golden_apple:4", "bosses:10:minecraft:enchanted_golden_apple:2", "boss_kills:5:minecraft:diamond:16", "boss_kills:15:minecraft:netherite_ingot:4", "skills:10:minecraft:experience_bottle:32", "skills:50:minecraft:diamond:8", "skills:150:minecraft:nether_star:1"]

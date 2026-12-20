@@ -1,0 +1,9 @@
+{
+  "type": "the_bumblezone:rootmin",
+  "abilities": [
+    "tensura:earth_attack_resistance"
+  ],
+  "min_magicule": 850,
+  "max_magicule": 1150,
+  "spiritualHealth": 40
+}

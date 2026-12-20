@@ -1,0 +1,31 @@
+[Excavation]
+	#The cooldown in second after activation.
+	cooldown = 300
+
+[Holy]
+	#Damage dealt by Holy Blessing.
+	holyBlessing = 50.0
+	#Damage dealt by Disintegration.
+	disintegrationDamage = 300.0
+	#Total magicule cost for a full Disintegration hold, distributed across the hold time.
+	magiculeCost = 200000.0
+	#Maximum Disintegration hold time in ticks.
+	holdTime = 215
+	#The cooldown in second after activation.
+	cooldown = 900
+
+[Investigator]
+	#Thought acceleration chant speed bonus.
+	chantSpeed = 2.0
+	#Movement speed bonus before mastery.
+	movementSpeed = 0.01
+	#Movement speed bonus after mastery.
+	movementSpeedMastered = 0.02
+	#Attack speed bonus before mastery.
+	attackSpeed = 0.2
+	#Attack speed bonus after mastery.
+	attackSpeedMastered = 0.4
+	#Dodge invulnerability bonus after mastery.
+	dodgeInvulnerability = 1
+	#Presence sense level while Investigator is toggled on.
+	presenceSense = 6.0

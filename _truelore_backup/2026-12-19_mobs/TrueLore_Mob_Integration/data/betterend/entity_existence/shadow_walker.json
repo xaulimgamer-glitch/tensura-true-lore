@@ -1,0 +1,12 @@
+{
+  "type": "betterend:shadow_walker",
+  "abilities": [
+    "tensura:darkness_attack_resistance",
+    "tensura:shadow_motion"
+  ],
+  "min_magicule": 2678,
+  "max_magicule": 3622,
+  "min_aura": 298,
+  "max_aura": 402,
+  "spiritualHealth": 80
+}

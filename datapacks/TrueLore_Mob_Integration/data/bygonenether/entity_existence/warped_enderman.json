@@ -1,0 +1,12 @@
+{
+  "type": "bygonenether:warped_enderman",
+  "abilities": [
+    "tensura:spatial_attack_resistance",
+    "tensura:teleport"
+  ],
+  "min_magicule": 1806,
+  "max_magicule": 2444,
+  "min_aura": 319,
+  "max_aura": 431,
+  "spiritualHealth": 80
+}

@@ -1,0 +1,9 @@
+{
+  "type": "cataclysm:symbiocto",
+  "abilities": [
+    "tensura:water_breathing"
+  ],
+  "min_magicule": 2550,
+  "max_magicule": 3450,
+  "spiritualHealth": 60
+}

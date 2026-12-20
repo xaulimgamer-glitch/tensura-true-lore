@@ -1,0 +1,12 @@
+{
+  "type": "cataclysm:ignited_berserker",
+  "abilities": [
+    "tensura:flame_attack_nullification",
+    "tensura:heat_resistance"
+  ],
+  "min_magicule": 3060,
+  "max_magicule": 4140,
+  "min_aura": 2040,
+  "max_aura": 2760,
+  "spiritualHealth": 150
+}

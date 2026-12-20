@@ -1,0 +1,242 @@
+{
+  "_readme": "Profiles owned by mowziesmobs only. Increment revision to migrate existing mobs without refilling health/resources.",
+  "mobs": {
+    "mowziesmobs:foliaath": {
+      "revision": 1,
+      "ep": 5000,
+      "auraFraction": 0.4,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [
+        "tensura:poison_resistance"
+      ],
+      "rationale": "Carnivorous plant; juveniles have a small reward budget."
+    },
+    "mowziesmobs:baby_foliaath": {
+      "revision": 1,
+      "ep": 500,
+      "auraFraction": 0.4,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [
+        "tensura:poison_resistance"
+      ],
+      "rationale": "Carnivorous plant; juveniles have a small reward budget."
+    },
+    "mowziesmobs:ferrous_wroughtnaut": {
+      "revision": 2,
+      "ep": 90000,
+      "auraFraction": 0.8,
+      "healthMultiplier": 1.5,
+      "attackMultiplier": 1.3,
+      "noRewards": false,
+      "skills": [
+        "tensura:physical_attack_resistance",
+        "tensura:pierce_resistance",
+        "tensura:pain_nullification",
+        "tensura:poison_nullification"
+      ],
+      "rationale": "Armoured construct; retains native rear weak point. No physical nullification that would invalidate it.",
+      "regenerationPercentPerSecond": 0.1
+    },
+    "mowziesmobs:frostmaw": {
+      "revision": 2,
+      "ep": 280000,
+      "auraFraction": 0.55,
+      "healthMultiplier": 1.5,
+      "attackMultiplier": 1.3,
+      "noRewards": false,
+      "skills": [
+        "tensura:cold_nullification",
+        "tensura:water_attack_resistance",
+        "tensura:physical_attack_resistance",
+        "tensura:pain_resistance"
+      ],
+      "rationale": "Ancient ice predator; fire remains a useful counter.",
+      "regenerationPercentPerSecond": 0.1
+    },
+    "mowziesmobs:umvuthi": {
+      "revision": 2,
+      "ep": 180000,
+      "auraFraction": 0.25,
+      "healthMultiplier": 1.5,
+      "attackMultiplier": 1.25,
+      "noRewards": false,
+      "skills": [
+        "tensura:flame_attack_nullification",
+        "tensura:heat_nullification",
+        "tensura:light_attack_resistance",
+        "tensura:magic_resistance"
+      ],
+      "rationale": "Sun priest; solar and heat protection, vulnerable to opposing elements.",
+      "regenerationPercentPerSecond": 0.1
+    },
+    "mowziesmobs:sculptor": {
+      "revision": 2,
+      "ep": 320000,
+      "auraFraction": 0.3,
+      "healthMultiplier": 1.5,
+      "attackMultiplier": 1.3,
+      "noRewards": false,
+      "skills": [
+        "tensura:earth_attack_nullification",
+        "tensura:gravity_attack_resistance",
+        "tensura:physical_attack_resistance",
+        "tensura:magic_resistance"
+      ],
+      "rationale": "Geomancer challenge boss; retain trial and platforms.",
+      "regenerationPercentPerSecond": 0.1
+    },
+    "mowziesmobs:naga": {
+      "revision": 2,
+      "ep": 60000,
+      "auraFraction": 0.45,
+      "healthMultiplier": 1.25,
+      "attackMultiplier": 1.15,
+      "noRewards": false,
+      "skills": [
+        "tensura:poison_nullification",
+        "tensura:wind_attack_resistance"
+      ],
+      "rationale": "Venomous flying miniboss.",
+      "regenerationPercentPerSecond": 0.1
+    },
+    "mowziesmobs:grottol": {
+      "revision": 1,
+      "ep": 1500,
+      "auraFraction": 0.8,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [
+        "tensura:pierce_resistance"
+      ],
+      "rationale": "Small mineral creature, not a boss reward."
+    },
+    "mowziesmobs:lantern": {
+      "revision": 1,
+      "ep": 500,
+      "auraFraction": 0.2,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": false,
+      "skills": [],
+      "rationale": "Ambient magical life."
+    },
+    "mowziesmobs:bluff": {
+      "revision": 2,
+      "ep": 3000,
+      "auraFraction": 0.75,
+      "healthMultiplier": 1.1,
+      "attackMultiplier": 1.1,
+      "noRewards": false,
+      "skills": [
+        "tensura:earth_attack_resistance",
+        "tensura:pain_resistance"
+      ],
+      "rationale": "Mobile stone creature."
+    },
+    "mowziesmobs:umvuthana": {
+      "revision": 1,
+      "ep": 6000,
+      "auraFraction": 0.7,
+      "healthMultiplier": 1.1,
+      "attackMultiplier": 1.1,
+      "noRewards": false,
+      "skills": [
+        "tensura:heat_resistance"
+      ],
+      "rationale": "Tribal combat/support role."
+    },
+    "mowziesmobs:umvuthana_raptor": {
+      "revision": 1,
+      "ep": 18000,
+      "auraFraction": 0.7,
+      "healthMultiplier": 1.1,
+      "attackMultiplier": 1.1,
+      "noRewards": false,
+      "skills": [
+        "tensura:heat_resistance",
+        "tensura:physical_attack_resistance"
+      ],
+      "rationale": "Tribal combat/support role."
+    },
+    "mowziesmobs:umvuthana_crane": {
+      "revision": 1,
+      "ep": 12000,
+      "auraFraction": 0.3,
+      "healthMultiplier": 1.1,
+      "attackMultiplier": 1.1,
+      "noRewards": false,
+      "skills": [
+        "tensura:heat_resistance",
+        "tensura:magic_resistance"
+      ],
+      "rationale": "Tribal combat/support role."
+    },
+    "mowziesmobs:umvuthana_follower_raptor": {
+      "revision": 1,
+      "ep": 6000,
+      "auraFraction": 0.7,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": true,
+      "skills": [
+        "tensura:heat_resistance"
+      ],
+      "rationale": "Tribal combat/support role; summoned followers are excluded from EP rewards."
+    },
+    "mowziesmobs:umvuthana_follower_player": {
+      "revision": 1,
+      "ep": 6000,
+      "auraFraction": 0.7,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": true,
+      "skills": [
+        "tensura:heat_resistance"
+      ],
+      "rationale": "Tribal combat/support role; summoned followers are excluded from EP rewards."
+    },
+    "mowziesmobs:umvuthana_crane_player": {
+      "revision": 1,
+      "ep": 12000,
+      "auraFraction": 0.3,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": true,
+      "skills": [
+        "tensura:heat_resistance",
+        "tensura:magic_resistance"
+      ],
+      "rationale": "Tribal combat/support role; summoned followers are excluded from EP rewards."
+    },
+    "mowziesmobs:elokosa_follower_howler": {
+      "revision": 1,
+      "ep": 8000,
+      "auraFraction": 0.6,
+      "healthMultiplier": 1,
+      "attackMultiplier": 1,
+      "noRewards": true,
+      "skills": [
+        "tensura:cold_resistance"
+      ],
+      "rationale": "Summoned pack follower; native day/night form retained; no EP reward."
+    },
+    "mowziesmobs:elokosa_howler": {
+      "revision": 1,
+      "ep": 25000,
+      "auraFraction": 0.5,
+      "healthMultiplier": 1.1,
+      "attackMultiplier": 1.1,
+      "noRewards": false,
+      "skills": [
+        "tensura:cold_resistance",
+        "tensura:physical_attack_resistance"
+      ],
+      "rationale": "Day/night transforming pack leader; native fragile day form and transformations retained."
+    }
+  }
+}

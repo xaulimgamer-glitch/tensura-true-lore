@@ -1,0 +1,11 @@
+[Coin]
+	#Magicules restored when using the coin.
+	magiculesRestored = 250000.0
+
+[CalamityStaff]
+	#Cooldown for the Calamity Staff.
+	cooldown = 5
+	#Number of magic slots provided by the Calamity Staff.
+	magicSlots = 8
+	#Chant speed multiplier for the Calamity Staff.
+	chantSpeed = 1.5

@@ -1,0 +1,12 @@
+{
+  "type": "born_in_chaos_v1:riding_lords_felsteed",
+  "abilities": [
+    "tensura:flame_attack_resistance",
+    "tensura:heat_resistance"
+  ],
+  "min_magicule": 2550,
+  "max_magicule": 3450,
+  "min_aura": 5950,
+  "max_aura": 8050,
+  "spiritualHealth": 200
+}

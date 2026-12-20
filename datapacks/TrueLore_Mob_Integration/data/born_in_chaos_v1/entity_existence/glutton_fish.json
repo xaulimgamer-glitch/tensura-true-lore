@@ -1,0 +1,12 @@
+{
+  "type": "born_in_chaos_v1:glutton_fish",
+  "abilities": [
+    "tensura:water_breathing",
+    "tensura:water_attack_resistance"
+  ],
+  "min_magicule": 1530,
+  "max_magicule": 2069,
+  "min_aura": 3570,
+  "max_aura": 4830,
+  "spiritualHealth": 100
+}

@@ -1,0 +1,10 @@
+{
+  "type": "truelore:scythe",
+  "attributes": {
+    "common": {
+      "armor_negation": 23.0,
+      "impact": 2.83,
+      "max_strikes": 3
+    }
+  }
+}

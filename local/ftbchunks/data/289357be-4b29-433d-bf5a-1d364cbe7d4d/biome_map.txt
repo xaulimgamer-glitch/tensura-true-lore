@@ -1,0 +1,10 @@
+#572 terralith:arid_highlands
+#556 minecraft:beach
+#79D terralith:cave/andesite_caves
+#4DB terralith:cave/fungal_caves
+#1A6 terralith:cave/granite_caves
+#4E2 terralith:hot_shrubland
+#79A minecraft:lukewarm_ocean
+#5FF minecraft:river
+#67B minecraft:savanna
+#706 minecraft:savanna_plateau

@@ -1,0 +1,12 @@
+{
+  "type": "cataclysm:netherite_ministrosity",
+  "abilities": [
+    "tensura:flame_attack_nullification",
+    "tensura:physical_attack_resistance"
+  ],
+  "min_magicule": 5950,
+  "max_magicule": 8050,
+  "min_aura": 2550,
+  "max_aura": 3450,
+  "spiritualHealth": 250
+}

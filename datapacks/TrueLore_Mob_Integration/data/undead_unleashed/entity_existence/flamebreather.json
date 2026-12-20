@@ -1,0 +1,13 @@
+{
+  "type": "undead_unleashed:flamebreather",
+  "abilities": [
+    "tensura:flame_attack_nullification",
+    "tensura:heat_resistance",
+    "tensura:fire_breath"
+  ],
+  "min_magicule": 2975,
+  "max_magicule": 4024,
+  "min_aura": 2975,
+  "max_aura": 4025,
+  "spiritualHealth": 200
+}

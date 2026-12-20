@@ -1,0 +1,12 @@
+{
+  "type": "born_in_chaos_v1:zombie_bruiser",
+  "abilities": [
+    "tensura:pain_resistance",
+    "tensura:strength"
+  ],
+  "min_magicule": 1275,
+  "max_magicule": 1725,
+  "min_aura": 2975,
+  "max_aura": 4025,
+  "spiritualHealth": 100
+}

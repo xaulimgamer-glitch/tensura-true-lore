@@ -1,0 +1,12 @@
+{
+  "type": "bygonenether:corpor",
+  "abilities": [
+    "tensura:physical_attack_resistance",
+    "tensura:flame_attack_resistance"
+  ],
+  "min_magicule": 2975,
+  "max_magicule": 4025,
+  "min_aura": 1275,
+  "max_aura": 1725,
+  "spiritualHealth": 120
+}

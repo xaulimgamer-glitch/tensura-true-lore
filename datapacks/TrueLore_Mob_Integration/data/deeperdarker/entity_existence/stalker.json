@@ -1,0 +1,14 @@
+{
+  "type": "deeperdarker:stalker",
+  "abilities": [
+    "tensura:sense_soundwave",
+    "tensura:darkness_attack_resistance",
+    "tensura:physical_attack_resistance",
+    "tensura:pain_resistance"
+  ],
+  "min_magicule": 14875,
+  "max_magicule": 20125,
+  "min_aura": 6375,
+  "max_aura": 8625,
+  "spiritualHealth": 600
+}

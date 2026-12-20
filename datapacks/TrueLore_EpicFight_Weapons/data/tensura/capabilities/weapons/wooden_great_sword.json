@@ -1,0 +1,10 @@
+{
+  "type": "epicfight:greatsword",
+  "attributes": {
+    "common": {
+      "impact": 3.24,
+      "max_strikes": 4,
+      "armor_negation": 0.0
+    }
+  }
+}

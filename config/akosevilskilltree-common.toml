@@ -1,0 +1,4 @@
+#Progress curves per currency, one per line: "namespace:path = formula".
+#The formula is in n (points already earned), same language as a tree's progress_formula,
+#e.g. "akosevilskilltree:coins = 100 * 1.15^n". These override tree formulas.
+progressCurves = []

@@ -1,0 +1,10 @@
+{
+  "type": "truelore:warhammer",
+  "attributes": {
+    "common": {
+      "armor_negation": 15.0,
+      "impact": 4.0,
+      "max_strikes": 3
+    }
+  }
+}

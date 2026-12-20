@@ -1,0 +1,9 @@
+{
+  "type": "netherexp:vessel",
+  "abilities": [
+    "tensura:flame_attack_resistance"
+  ],
+  "min_magicule": 2125,
+  "max_magicule": 2875,
+  "spiritualHealth": 70
+}

@@ -1,0 +1,9 @@
+{
+  "type": "netherexp:carcass",
+  "abilities": [
+    "tensura:flame_attack_resistance"
+  ],
+  "min_magicule": 2550,
+  "max_magicule": 3450,
+  "spiritualHealth": 80
+}

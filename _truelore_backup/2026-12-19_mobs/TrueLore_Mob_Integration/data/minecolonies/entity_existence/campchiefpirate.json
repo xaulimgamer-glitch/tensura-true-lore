@@ -1,0 +1,11 @@
+{
+  "type": "minecolonies:campchiefpirate",
+  "abilities": [
+    "tensura:physical_attack_resistance"
+  ],
+  "min_magicule": 1020,
+  "max_magicule": 1380,
+  "min_aura": 4080,
+  "max_aura": 5520,
+  "spiritualHealth": 150
+}

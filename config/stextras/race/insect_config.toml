@@ -1,0 +1,109 @@
+[Insect]
+	#Minimal aura.
+	minAura = 300.0
+	#Maximum aura.
+	maxAura = 500.0
+	#Minimal magicule.
+	minMagicule = 1500.0
+	#Maximum magicule.
+	maxMagicule = 3000.0
+	#Bonus Size.
+	size = -0.725
+	#Bonus Max Health.
+	maxHealth = -10.0
+	#Bonus Max Spiritual Health.
+	maxSpiritualHealth = 15.0
+	#Bonus Attack Damage.
+	attack = -0.7
+	#Bonus Attack Speed.
+	attackSpeed = 0.0
+	#Bonus Knockback Resistance.
+	knockbackResistance = 0.1
+	#Bonus Movement Speed.
+	movementSpeed = 0.0
+	#Bonus Swimming Speed Multiplier.
+	swimSpeed = -0.1
+
+[Insectar]
+	#EP requirement to evolve into Insectar.
+	epRequirement = 100000.0
+	#Minimal aura.
+	minAura = 20000.0
+	#Maximum aura.
+	maxAura = 20000.0
+	#Minimal magicule.
+	minMagicule = 80000.0
+	#Maximum magicule.
+	maxMagicule = 80000.0
+	#Bonus Size.
+	size = 0.0
+	#Bonus Max Health.
+	maxHealth = 80.0
+	#Bonus Max Spiritual Health.
+	maxSpiritualHealth = 300.0
+	#Bonus Attack Damage.
+	attack = 2.0
+	#Bonus Attack Speed.
+	attackSpeed = 0.3
+	#Bonus Knockback Resistance.
+	knockbackResistance = 0.4
+	#Bonus Movement Speed.
+	movementSpeed = 0.02
+	#Bonus Swimming Speed Multiplier.
+	swimSpeed = 0.1
+
+[SoulInsect]
+	#EP requirement to evolve into Soul Insect.
+	epRequirement = 400000.0
+	#Minimal aura.
+	minAura = 300000.0
+	#Maximum aura.
+	maxAura = 300000.0
+	#Minimal magicule.
+	minMagicule = 700000.0
+	#Maximum magicule.
+	maxMagicule = 700000.0
+	#Bonus Size.
+	size = 0.0
+	#Bonus Max Health.
+	maxHealth = 500.0
+	#Bonus Max Spiritual Health.
+	maxSpiritualHealth = 3440.0
+	#Bonus Attack Damage.
+	attack = 3.0
+	#Bonus Attack Speed.
+	attackSpeed = 0.5
+	#Bonus Knockback Resistance.
+	knockbackResistance = 0.6
+	#Bonus Movement Speed.
+	movementSpeed = 0.04
+	#Bonus Swimming Speed Multiplier.
+	swimSpeed = 0.4
+
+[DivineInsect]
+	#EP requirement to evolve into Divine Insect.
+	epRequirement = 2000000.0
+	#Minimal aura.
+	minAura = 1000000.0
+	#Maximum aura.
+	maxAura = 1000000.0
+	#Minimal magicule.
+	minMagicule = 1000000.0
+	#Maximum magicule.
+	maxMagicule = 1000000.0
+	#Bonus Size.
+	size = 0.0
+	#Bonus Max Health.
+	maxHealth = 1080.0
+	#Bonus Max Spiritual Health.
+	maxSpiritualHealth = 6040.0
+	#Bonus Attack Damage.
+	attack = 4.0
+	#Bonus Attack Speed.
+	attackSpeed = 0.7
+	#Bonus Knockback Resistance.
+	knockbackResistance = 0.8
+	#Bonus Movement Speed.
+	movementSpeed = 0.08
+	#Bonus Swimming Speed Multiplier.
+	swimSpeed = 0.7

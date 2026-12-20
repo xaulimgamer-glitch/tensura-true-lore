@@ -1,0 +1,15 @@
+{
+  "type": "legionary:unbreakable",
+  "abilities": [
+    "tensura:physical_attack_resistance",
+    "tensura:flame_attack_nullification",
+    "tensura:heat_resistance",
+    "tensura:pain_nullification",
+    "tensura:magic_sense"
+  ],
+  "min_magicule": 76500,
+  "max_magicule": 103500,
+  "min_aura": 51000,
+  "max_aura": 69000,
+  "spiritualHealth": 2500
+}

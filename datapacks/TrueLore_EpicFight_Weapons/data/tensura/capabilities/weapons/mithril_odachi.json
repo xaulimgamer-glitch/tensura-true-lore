@@ -1,0 +1,10 @@
+{
+  "type": "wom:evil_tachi",
+  "attributes": {
+    "common": {
+      "impact": 1.79,
+      "max_strikes": 4,
+      "armor_negation": 12.0
+    }
+  }
+}

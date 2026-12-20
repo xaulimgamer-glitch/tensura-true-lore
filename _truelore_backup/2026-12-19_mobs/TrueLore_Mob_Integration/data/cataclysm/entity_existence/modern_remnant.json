@@ -1,0 +1,12 @@
+{
+  "type": "cataclysm:modern_remnant",
+  "abilities": [
+    "tensura:earth_attack_resistance",
+    "tensura:physical_attack_resistance"
+  ],
+  "min_magicule": 7140,
+  "max_magicule": 9660,
+  "min_aura": 3060,
+  "max_aura": 4140,
+  "spiritualHealth": 300
+}

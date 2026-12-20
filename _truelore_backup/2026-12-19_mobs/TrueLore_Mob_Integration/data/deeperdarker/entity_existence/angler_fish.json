@@ -1,0 +1,10 @@
+{
+  "type": "deeperdarker:angler_fish",
+  "abilities": [
+    "tensura:water_breathing",
+    "tensura:sense_soundwave"
+  ],
+  "min_magicule": 1275,
+  "max_magicule": 1725,
+  "spiritualHealth": 40
+}

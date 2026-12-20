@@ -1,0 +1,9 @@
+{
+  "type": "supplementaries:red_merchant",
+  "abilities": [],
+  "min_magicule": 42,
+  "max_magicule": 57,
+  "min_aura": 1020,
+  "max_aura": 1380,
+  "spiritualHealth": 50
+}

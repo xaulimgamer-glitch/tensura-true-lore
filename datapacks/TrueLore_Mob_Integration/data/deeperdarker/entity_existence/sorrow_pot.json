@@ -1,0 +1,9 @@
+{
+  "type": "deeperdarker:sorrow_pot",
+  "abilities": [
+    "tensura:sense_soundwave"
+  ],
+  "min_magicule": 850,
+  "max_magicule": 1150,
+  "spiritualHealth": 40
+}

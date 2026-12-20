@@ -1,0 +1,14 @@
+{
+  "type": "cataclysm:deepling_priest",
+  "abilities": [
+    "tensura:water_breathing",
+    "tensura:water_attack_resistance",
+    "tensura:water_manipulation",
+    "tensura:magic_sense"
+  ],
+  "min_magicule": 4208,
+  "max_magicule": 5692,
+  "min_aura": 468,
+  "max_aura": 632,
+  "spiritualHealth": 120
+}

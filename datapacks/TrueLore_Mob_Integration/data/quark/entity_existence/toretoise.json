@@ -1,0 +1,12 @@
+{
+  "type": "quark:toretoise",
+  "abilities": [
+    "tensura:physical_attack_resistance",
+    "tensura:earth_attack_resistance"
+  ],
+  "min_magicule": 892,
+  "max_magicule": 1208,
+  "min_aura": 382,
+  "max_aura": 518,
+  "spiritualHealth": 80
+}

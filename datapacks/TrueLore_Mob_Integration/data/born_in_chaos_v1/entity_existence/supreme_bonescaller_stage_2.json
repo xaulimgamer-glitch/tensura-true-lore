@@ -1,0 +1,14 @@
+{
+  "type": "born_in_chaos_v1:supreme_bonescaller_stage_2",
+  "abilities": [
+    "tensura:darkness_attack_resistance",
+    "tensura:create_lesser_undead",
+    "tensura:magic_sense",
+    "tensura:pain_resistance"
+  ],
+  "min_magicule": 10710,
+  "max_magicule": 14489,
+  "min_aura": 4590,
+  "max_aura": 6211,
+  "spiritualHealth": 400
+}

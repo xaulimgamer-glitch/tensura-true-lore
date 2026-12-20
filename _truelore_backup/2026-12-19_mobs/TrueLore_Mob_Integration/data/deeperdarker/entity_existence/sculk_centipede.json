@@ -1,0 +1,11 @@
+{
+  "type": "deeperdarker:sculk_centipede",
+  "abilities": [
+    "tensura:sense_soundwave"
+  ],
+  "min_magicule": 1912,
+  "max_magicule": 2588,
+  "min_aura": 212,
+  "max_aura": 288,
+  "spiritualHealth": 60
+}

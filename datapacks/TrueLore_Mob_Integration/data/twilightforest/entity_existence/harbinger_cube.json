@@ -1,0 +1,11 @@
+{
+  "type": "twilightforest:harbinger_cube",
+  "abilities": [
+    "tensura:magic_sense"
+  ],
+  "min_magicule": 4590,
+  "max_magicule": 6210,
+  "min_aura": 510,
+  "max_aura": 690,
+  "spiritualHealth": 150
+}

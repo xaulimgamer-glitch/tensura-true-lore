@@ -1,0 +1,15 @@
+{
+  "type": "bosses_of_mass_destruction:gauntlet",
+  "abilities": [
+    "tensura:physical_attack_resistance",
+    "tensura:magic_resistance",
+    "tensura:electricity_resistance",
+    "tensura:pain_nullification",
+    "tensura:magic_sense"
+  ],
+  "min_magicule": 153000,
+  "max_magicule": 207000,
+  "min_aura": 102000,
+  "max_aura": 138000,
+  "spiritualHealth": 4000
+}

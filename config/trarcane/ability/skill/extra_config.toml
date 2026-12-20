@@ -1,0 +1,23 @@
+[Rest]
+	#EP requirement for learning Rest.
+	epAcquirement = 200000.0
+	#The cooldown in second after activation.
+	cooldown = 1800
+
+[Replenish]
+	#EP requirement for learning Replenish.
+	epAcquirement = 400000.0
+	#The cooldown in second after activation.
+	cooldown = 1800
+
+[CelestialEye]
+	#The presence sense level.
+	presenceSense = 5
+
+[Measure]
+	#EP requirement for learning Measure.
+	epAcquirement = 50000.0
+
+[Clairvoyance]
+	#EP requirement for learning Clairvoyance.
+	epAcquirement = 200000.0

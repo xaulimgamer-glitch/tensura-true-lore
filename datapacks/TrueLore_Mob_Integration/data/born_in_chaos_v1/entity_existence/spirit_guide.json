@@ -1,0 +1,12 @@
+{
+  "type": "born_in_chaos_v1:spirit_guide",
+  "abilities": [
+    "tensura:spiritual_attack_resistance",
+    "tensura:magic_sense"
+  ],
+  "min_magicule": 1785,
+  "max_magicule": 2414,
+  "min_aura": 765,
+  "max_aura": 1035,
+  "spiritualHealth": 60
+}

@@ -1,0 +1,66 @@
+#Magicules needed to acquire Host.
+mpAcquirement = 120000.0
+#Mastery points needed to master Host.
+maxMastery = 1000
+#Players that can be linked.
+linkLimit = 2
+#Players that can be linked once mastered.
+linkLimitMastered = 4
+#Seconds an offered connection stays open.
+offerSeconds = 60
+#Range in blocks to offer a connection.
+offerRange = 8.0
+#Collective Knowledge: mastery and learning gain added for each linked player online.
+knowledgePerMember = 2.0
+#Evolution: biomass gained each second for each linked player online.
+biomassPerMember = 50.0
+#Evolution: biomass gained each second for each linked player online, once mastered.
+biomassPerMemberMastered = 100.0
+#Evolution: magicules spent for each point of biomass.
+magiculePerBiomass = 2.0
+#The most biomass that can be stored.
+biomassCap = 1000000.0
+#Synchronize: mastery and learning gain added to the synchronized player.
+syncBoost = 2.0
+#Synchronize: mastery and learning gain added once mastered.
+syncBoostMastered = 6.0
+#Synchronize: magicules drained from the synchronized player each second.
+syncDrain = 100.0
+#Synchronize: magicules drained each second once mastered.
+syncDrainMastered = 200.0
+#Synchronize: aura restored to the synchronized player each second once mastered.
+syncAuraMastered = 100.0
+#Conversion: magicules and biomass each drained per second.
+conversionDrain = 500.0
+#Conversion: magicules and biomass each drained per second once mastered.
+conversionDrainMastered = 750.0
+#Conversion: EP each of the two players gains per second.
+conversionGain = 125.0
+#Conversion: EP each of the two players gains per second once mastered.
+conversionGainMastered = 250.0
+#Siphon: magicules drained from the selected player each second.
+siphonDrain = 500.0
+#Siphon: magicules spent for each point of biomass.
+siphonRatio = 4.0
+#Siphon: magicules spent for each point of biomass once mastered.
+siphonRatioMastered = 2.0
+#Invigorate: health restored each second.
+invigorateHeal = 20.0
+#Invigorate: health restored each second once mastered.
+invigorateHealMastered = 50.0
+#Invigorate: biomass spent each second.
+invigorateCost = 50.0
+#Invigorate: biomass spent each second once mastered.
+invigorateCostMastered = 100.0
+#Symbiosis: share of your own stats lent to the player, rounded up.
+symbiosisShare = 0.5
+#Symbiosis: biomass spent each second.
+symbiosisCost = 500.0
+#Symbiosis: the longest it can last in seconds.
+symbiosisSeconds = 900
+#Symbiosis: cooldown in seconds.
+symbiosisCooldownSeconds = 1200
+#Symbiosis: whether the player is asked to agree each time, on top of accepting the connection.
+symbiosisAsksEachTime = false
+#View, Synchronize and Symbiosis cannot be started within this many seconds of taking damage.
+combatLockSeconds = 10

@@ -1,0 +1,9 @@
+{
+  "type": "betterend:dragonfly",
+  "abilities": [],
+  "min_magicule": 8,
+  "max_magicule": 12,
+  "min_aura": 8,
+  "max_aura": 12,
+  "spiritualHealth": 20
+}

@@ -1,0 +1,11 @@
+[spawner]
+	#Distance in blocks at which a living, non-spectator player activates Leon's spawner.
+	# Default: 100
+	# Range: 1 ~ 256
+	activationRange = 100
+	#Restore the spawner at its original position after the Leon it spawned dies.
+	recoveryEnabled = true
+	#Minutes of server game time from Leon's death until the spawner returns.
+	# Default: 60
+	# Range: 1 ~ 1440
+	recoveryCooldownMinutes = 60

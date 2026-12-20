@@ -1,0 +1,13 @@
+{
+  "type": "cataclysm:nameless_sorcerer",
+  "abilities": [
+    "tensura:darkness_attack_resistance",
+    "tensura:magic_resistance",
+    "tensura:magic_sense"
+  ],
+  "min_magicule": 11475,
+  "max_magicule": 15525,
+  "min_aura": 1275,
+  "max_aura": 1725,
+  "spiritualHealth": 400
+}

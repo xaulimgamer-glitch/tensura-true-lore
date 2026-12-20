@@ -1,0 +1,33 @@
+[Blacksmith]
+	#The cooldown in seconds.
+	cooldown = 60
+	#The cooldown in seconds when the skill is mastered.
+	cooldownMastered = 30
+
+[Exoskeleton]
+	#Percentage of incoming physical damage prevented for players while toggled on (0 to 100).
+	physical_damage_reduction_percent = 5.0
+	#EP required for each armor milestone.
+	ep_per_milestone = 100000
+	#Maximum EP counted toward armor milestones.
+	max_ep = 2000000
+	#Armor gained per milestone.
+	armor_per_milestone = 2
+	#Maximum bonus armor.
+	max_armor = 20
+	#Armor gained per milestone when mastered.
+	mastered_armor_per_milestone = 4
+	#Maximum bonus armor when mastered.
+	mastered_max_armor = 40
+
+[PlantWhisper]
+	#Plant Perception radius in blocks (up to 128).
+	perception_range = 48
+	#Distance in blocks from the caster to the nearest suitable vegetation (0 to 16, inclusive).
+	vegetation_radius = 8
+	#Plant Transportation ray length in blocks (up to 64).
+	transportation_range = 64
+	#Extra Plant Transportation ray length in blocks when mastered (0 to 64).
+	mastered_transportation_range_bonus = 6
+	#Fixed at false. Both modes require already-loaded terrain.
+	allow_chunk_loading = false

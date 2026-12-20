@@ -1,0 +1,15 @@
+{
+  "type": "bosses_of_mass_destruction:void_blossom",
+  "abilities": [
+    "tensura:poison_nullification",
+    "tensura:darkness_attack_resistance",
+    "tensura:self_regeneration",
+    "tensura:magic_sense",
+    "tensura:corrosion_resistance"
+  ],
+  "min_magicule": 191250,
+  "max_magicule": 258750,
+  "min_aura": 21250,
+  "max_aura": 28750,
+  "spiritualHealth": 3500
+}

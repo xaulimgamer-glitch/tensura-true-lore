@@ -1,0 +1,9 @@
+{
+	"loader": "amendments:wall_lantern",
+	"support": {
+		"parent": "amendments:block/valhelsia_structures/wall_unlit_soul_lantern_4_template",
+		"textures": {
+			"1": "amendments:block/wall_lanterns/valhelsia_structures/unlit_soul_lantern"
+		}
+	}
+}

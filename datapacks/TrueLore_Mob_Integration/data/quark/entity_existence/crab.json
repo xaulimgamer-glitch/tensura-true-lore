@@ -1,0 +1,9 @@
+{
+  "type": "quark:crab",
+  "abilities": [],
+  "min_magicule": 128,
+  "max_magicule": 172,
+  "min_aura": 128,
+  "max_aura": 172,
+  "spiritualHealth": 20
+}

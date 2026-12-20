@@ -1,0 +1,9 @@
+{
+  "type": "quark:forgotten",
+  "abilities": [
+    "tensura:darkness_attack_resistance"
+  ],
+  "min_magicule": 4250,
+  "max_magicule": 5750,
+  "spiritualHealth": 120
+}

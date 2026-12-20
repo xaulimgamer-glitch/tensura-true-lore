@@ -1,0 +1,12 @@
+{
+  "type": "the_bumblezone:bee_queen",
+  "abilities": [
+    "tensura:poison_nullification",
+    "tensura:magic_sense"
+  ],
+  "min_magicule": 20400,
+  "max_magicule": 27600,
+  "min_aura": 5100,
+  "max_aura": 6900,
+  "spiritualHealth": 800
+}

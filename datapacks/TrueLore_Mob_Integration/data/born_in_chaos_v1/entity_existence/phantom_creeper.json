@@ -1,0 +1,12 @@
+{
+  "type": "born_in_chaos_v1:phantom_creeper",
+  "abilities": [
+    "tensura:explosion",
+    "tensura:darkness_attack_resistance"
+  ],
+  "min_magicule": 850,
+  "max_magicule": 1150,
+  "min_aura": 850,
+  "max_aura": 1150,
+  "spiritualHealth": 60
+}

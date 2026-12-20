@@ -1,0 +1,10 @@
+{
+  "type": "truelore:odachi",
+  "attributes": {
+    "common": {
+      "impact": 2.86,
+      "max_strikes": 3,
+      "armor_negation": 10.0
+    }
+  }
+}

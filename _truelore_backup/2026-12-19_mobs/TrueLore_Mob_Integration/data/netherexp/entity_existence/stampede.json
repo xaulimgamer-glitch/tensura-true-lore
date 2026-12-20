@@ -1,0 +1,12 @@
+{
+  "type": "netherexp:stampede",
+  "abilities": [
+    "tensura:flame_attack_resistance",
+    "tensura:physical_attack_resistance"
+  ],
+  "min_magicule": 2975,
+  "max_magicule": 4025,
+  "min_aura": 2975,
+  "max_aura": 4025,
+  "spiritualHealth": 180
+}

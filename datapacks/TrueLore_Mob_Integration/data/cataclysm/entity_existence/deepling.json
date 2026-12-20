@@ -1,0 +1,12 @@
+{
+  "type": "cataclysm:deepling",
+  "abilities": [
+    "tensura:water_breathing",
+    "tensura:water_attack_resistance"
+  ],
+  "min_magicule": 1488,
+  "max_magicule": 2012,
+  "min_aura": 638,
+  "max_aura": 862,
+  "spiritualHealth": 50
+}

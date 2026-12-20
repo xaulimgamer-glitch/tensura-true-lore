@@ -1,0 +1,9 @@
+{
+  "type": "twilightforest:swarm_spider",
+  "abilities": [],
+  "min_magicule": 340,
+  "max_magicule": 460,
+  "min_aura": 85,
+  "max_aura": 115,
+  "spiritualHealth": 20
+}

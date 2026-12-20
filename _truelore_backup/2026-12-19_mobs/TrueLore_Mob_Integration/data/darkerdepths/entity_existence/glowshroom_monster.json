@@ -1,0 +1,11 @@
+{
+  "type": "darkerdepths:glowshroom_monster",
+  "abilities": [
+    "tensura:poison_resistance"
+  ],
+  "min_magicule": 2380,
+  "max_magicule": 3220,
+  "min_aura": 595,
+  "max_aura": 805,
+  "spiritualHealth": 80
+}

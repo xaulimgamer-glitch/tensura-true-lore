@@ -1,0 +1,120 @@
+[Imitator]
+	#The cooldown in seconds for the Imitator skill.
+	cooldown = 1800
+	#List of entities. Format: 'entity_id|TYPE|Description|skill1,skill2'
+	entries = ["tensura:hinata_sakaguchi|BOSS|As the second highest authority in the western holy church, Hinata's only goal is to protect humanity with no room for compromise.|tensura:usurper,tensura:mathematician", "tensura:shogo_taguchi|OTHERWORLDER|Shogo was a human summoned from another world, one of three Otherworlders working for the Falmuth Kingdom. Consumed by power and arrogance, he died after colliding with Rimuru's forces.|tensura:berserker,tensura:survivor", "tensura:shizu|BOSS|Shizue, known as the Conqueror of Flames, was a human summoned from Japan and a former Hero. She possessed the spirit Ifrit and served as a teacher and inspiration to many, including Rimuru Tempest, who inherited her will and physical appearance.|tensura:degenerate", "tensura:folgen|OTHERWORLDER|Folgen was a loyal yet ruthless knight of Falmuth, devoted to his nation above all else. Cold and pragmatic, he saw others as tools and met his end facing Rimuru’s wrath.|tensura:spearhead", "tensura:kyoya_tachibana|OTHERWORLDER|Enjoying the fantasy of being summoned, Kyoya holds no hate for the cardinal world. His calm and curious demeanor hides his more violent tendencies.|tensura:severer", "tensura:mai_furuki|OTHERWORLDER|Serious and driven to repay her debts, Mai aims to master her ability so that she can return home and can care for her family.|tensura:traveler", "tensura:mark_lauren|OTHERWORLDER|Short tempered and with a strong dislike of being kept out of the loop, Mark strives to be successful in life and live luxuriously.|tensura:thrower", "tensura:shinji_tanimura|OTHERWORLDER|Shinji Tanimura is a Japanese Otherworlder who previously served as a military officer in the Eastern Empire. He was granted asylum in Tempest and now works as Ramiris's assistant.|tensura:healer", "tensura:shin_ryusei|OTHERWORLDER|Shin Ryusei is an Otherworlder and disciple of Gadra. After defecting to the Jura Tempest Federation, he now works as Ramiris' assistant, helping her with research and dungeon development.|tensura:observer", "tensura:orc_disaster|BOSS|The Orc Disaster, also known as Geld, was an Orc Lord who transformed into a Demon Lord Seed after devouring numerous foes.|tensura:starved", "tensura:kirara_mizutani|OTHERWORLDER|Only caring for her former world, Kirara views the cardinal world as nothing more than an illusion for her to play with. She is willing to cross almost any line to get her way.|tensura:bewilder", "tensura_neb:rimuru_ogre_fight|BOSS|Rimuru is a Demon Lord who founded and rules the Jura Tempest Federation. He is also one of the Octagram's Eight Demon Lords. Rimuru, once a human, was reincarnated as a Slime in another world and quickly rose to power.|tensura:predator,tensura:great_sage", "tensura_neb:carrion|BOSS|Carrion, also known as Beast Master, is the ruler of the Beast Kingdom of Eurazania and the lycanthropes. He is a former Demon Lord of the Ten Great Demon Lords and now works as Milim Nava's assistant alongside Frey.|tensura:royal_beast", "tensura_neb:luminous_valentine|BOSS|Luminous is a Demon Lord, the fifth seat of the Octagram, and the legitimate ruler of the Holy Empire of Lubelius. She is the leader of all vampires and one of the oldest Demon Lords.|tensura:lust"]
+
+[Tempter]
+	#Limit Solicitation to bosses
+	onlyPossessBosses = true
+	#Current EP needed for instant possession as a multiple of the target's EP.
+	solicitationEpMultiplier = 8.0
+	#Entity type IDs that Solicitation can never possess.
+	solicitationDeniedBosses = []
+	#Blocks from the caster to each side of the Temptation World capture area.
+	captureRadius = 8
+	#Maximum targets caught
+	maxTargets = 8
+	#Magicules needed to open Temptation World.
+	castMagicules = 500000.0
+	#Magicules needed to open Temptation World after mastery.
+	castMagiculesMastered = 300000.0
+	#Magicules used each second Temptation World stays open.
+	upkeepMagiculesPerSecond = 5000.0
+	#Magicules used each second Temptation World stays open after mastery.
+	upkeepMagiculesPerSecondMastered = 3500.0
+	#Seconds before Temptation World can reopen after it closes.
+	cooldownSeconds = 1200
+	#Three upper limits for target EP as a percent of caster EP, lowest first. Higher targets use the fourth tier.
+	epCutoffs = [25.0, 50.0, 75.0]
+
+	#Collapse damage against targets
+	[Tempter.unprotected]
+		#Percent of target maximum HP severed in each EP tier, lowest first. A value of -1 attempts lethal damage.
+		hpSeverancePercent = [-1.0, 50.0, 25.0, 5.0]
+		#Percent of target current magicules dealt as HP damage in each EP tier, lowest first.
+		magiculeDamagePercent = [0.0, 50.0, 25.0, 5.0]
+
+	#Collapse damage against targets with Spiritual Attack Resistance.
+	[Tempter.spiritualResistance]
+		#Percent of target maximum HP severed in each EP tier, lowest first. A value of -1 attempts lethal damage.
+		hpSeverancePercent = [-1.0, 30.0, 15.0, 2.5]
+		#Percent of target current magicules dealt as HP damage in each EP tier, lowest first.
+		magiculeDamagePercent = [0.0, 30.0, 15.0, 2.5]
+
+	#Collapse damage against targets with Spiritual Attack Nullification.
+	[Tempter.spiritualNullification]
+		#Percent of target maximum HP severed in each EP tier, lowest first. A value of -1 attempts lethal damage.
+		hpSeverancePercent = [50.0, 15.0, 7.5, 0.0]
+		#Percent of target current magicules dealt as HP damage in each EP tier, lowest first.
+		magiculeDamagePercent = [50.0, 15.0, 7.5, 0.0]
+
+[LordOfMagewolves]
+	#Base melee dodge chance while the skill is toggled on.
+	baseDodgePercent = 20.0
+	#Percentage points of melee dodge added by each nearby tribe wolf.
+	dodgePercentPerWolf = 2.0
+	#Range in blocks for nearby wolf healing and command targeting.
+	nearbyRadius = 24
+	#Magicules the owner spends per HP they recover.
+	regenerationMagiculesPerHp = 60.0
+	#Magicules the owner spends per HP they recover after mastery.
+	regenerationMagiculesPerHpMastered = 30.0
+	#Magicules the owner spends per HP restored to a nearby tribe wolf.
+	wolfRegenerationMagiculesPerHp = 40.0
+	#Magicules per HP restored to a nearby tribe wolf after mastery.
+	wolfRegenerationMagiculesPerHpMastered = 20.0
+	#Number of tribe slots before mastery. Limited to 1 through 6.
+	slots = 3
+	#Number of slots after mastery. At least the normal slot count and no more than 6.
+	slotsMastered = 6
+	#Magicules to create a wolf or replace a fallen one.
+	creationMagicules = 10000.0
+	#Magicules to create or replace a wolf after mastery.
+	creationMagiculesMastered = 7500.0
+	#Magicules to summon a stored wolf.
+	manifestationMagicules = 2000.0
+	#Magicules to summon a stored wolf after mastery.
+	manifestationMagiculesMastered = 1000.0
+	#Seconds before Summon can be used again after a successful summon.
+	summonCooldownSeconds = 20
+	#Summon cooldown in seconds after mastery.
+	summonCooldownSecondsMastered = 10
+	#Seconds before Summon can be used again after a manual recall.
+	recallCooldownSeconds = 5
+	#Recall eligible wolves on logout and bring them back on login.
+	autoRecallOnLogout = true
+	#Recall eligible wolves before a dimension change and bring them back on arrival.
+	autoRecallOnDimensionChange = true
+	#Dimension IDs where tribe wolves cannot manifest
+	deniedWorlds = []
+	#Seconds before a fallen wolf can be replaced.
+	fallenRecoverySeconds = 120
+	#Seconds before a fallen wolf can be replaced after mastery.
+	fallenRecoverySecondsMastered = 60
+	#Percent of the owner's permanent EP split across all tribe slots.
+	sharedEpPercent = 15.0
+	#Percent of the owner's permanent EP split across all tribe slots after mastery.
+	sharedEpPercentMastered = 30.0
+	#Owner's permanent EP needed for the Tempest Wolf stage after mastery.
+	tempestWolfEp = 200000.0
+	#Owner's permanent EP needed for the Tempest Star Wolf stage after mastery.
+	tempestStarWolfEp = 1000000.0
+	#Number of tribe wolves that can fuse at once after mastery, up to 3.
+	fusionTribeLimitMastered = 3
+	#Magicules spent to start Fusion.
+	fusionMagicules = 5000.0
+	#Magicules spent per second for each fused entity.
+	fusionMagiculesPerSecond = 100.0
+	#Seconds before Fusion can be used again after release.
+	fusionReleaseCooldownSeconds = 15
+	#Percent of an allied creature's eligible attributes added to the owner during Fusion.
+	allyFusionAttributePercent = 50.0
+	#Percent of each fused tribe wolf's eligible attributes added to the owner.
+	tribeFusionAttributePercent = 100.0
+	#Extra Hunt damage percent per other nearby tribe wolf attacking the same target.
+	huntBonusPercentPerWolf = 5.0
+	#Maximum Hunt damage bonus percent before mastery.
+	huntBonusCapPercent = 10.0
+	#Maximum Hunt damage bonus percent after mastery.
+	huntBonusCapPercentMastered = 25.0

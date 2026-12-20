@@ -1,0 +1,10 @@
+#Maximum number of Legendary Excavations a player the Unique Skill can complete
+LegendaryExcavations = 3
+#Common rewards: item|item id|min amount|max amount|relative weight, or skill|skill id|relative weight
+Common = ["item|minecraft:netherite_ingot|2|2|1", "item|tensura:low_magisteel_ingot|2|6|1", "item|tensura:dragon_essence|2|4|1", "item|tensura:monster_leather_a|4|6|1", "item|tensura:magic_stone|2|4|1"]
+#Rare rewards: item|item id|min amount|max amount|relative weight, or skill|skill id|relative weight
+Rare = ["item|tensura:magic_ore|8|16|1", "item|tensura:pure_magisteel_ingot|1|3|1", "item|tensura:grade_a_leather|8|16|1", "item|tensura:elemental_essence|2|4|1", "item|trarcane:the_coin|1|1|1"]
+#Epic rewards: item|item id|min amount|max amount|relative weight, or skill|skill id|relative weight
+Epic = ["item|tensura:pure_magisteel_block|2|4|1", "item|trarcane:magic_staff_schematic|1|1|1", "item|tensura:daemon_essence|2|4|1", "item|tensura:marionette_heart|1|2|1", "item|tensura:zane_blood|2|3|1", "skill|tensura:ultraspeed_regeneration|1", "skill|tensura:black_lightning|1", "skill|tensura:ultra_instinct|1", "skill|tensura:charm|1"]
+#Legendary rewards: item|item id|min amount|max amount|relative weight, or skill|skill id|relative weight
+Legendary = ["item|trarcane:light_dark_bundle|1|1|1", "item|trarcane:nature_bundle|1|1|1", "item|trarcane:spatial_bundle|1|1|1", "item|trarcane:elemental_bundle|1|1|1", "item|trarcane:otherworlder_relic|1|1|2"]

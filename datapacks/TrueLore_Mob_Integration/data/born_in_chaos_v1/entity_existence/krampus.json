@@ -1,0 +1,15 @@
+{
+  "type": "born_in_chaos_v1:krampus",
+  "abilities": [
+    "tensura:cold_nullification",
+    "tensura:physical_attack_resistance",
+    "tensura:pain_resistance",
+    "tensura:coercion",
+    "tensura:magic_sense"
+  ],
+  "min_magicule": 29750,
+  "max_magicule": 40250,
+  "min_aura": 29750,
+  "max_aura": 40250,
+  "spiritualHealth": 800
+}

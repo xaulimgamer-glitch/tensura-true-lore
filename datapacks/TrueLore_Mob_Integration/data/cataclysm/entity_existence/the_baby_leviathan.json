@@ -1,0 +1,13 @@
+{
+  "type": "cataclysm:the_baby_leviathan",
+  "abilities": [
+    "tensura:water_breathing",
+    "tensura:water_attack_resistance",
+    "tensura:darkness_attack_resistance"
+  ],
+  "min_magicule": 8160,
+  "max_magicule": 11040,
+  "min_aura": 2040,
+  "max_aura": 2760,
+  "spiritualHealth": 300
+}

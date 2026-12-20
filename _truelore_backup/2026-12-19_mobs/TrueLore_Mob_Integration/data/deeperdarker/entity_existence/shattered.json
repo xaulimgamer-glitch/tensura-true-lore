@@ -1,0 +1,12 @@
+{
+  "type": "deeperdarker:shattered",
+  "abilities": [
+    "tensura:sense_soundwave",
+    "tensura:darkness_attack_resistance"
+  ],
+  "min_magicule": 3825,
+  "max_magicule": 5175,
+  "min_aura": 425,
+  "max_aura": 575,
+  "spiritualHealth": 120
+}

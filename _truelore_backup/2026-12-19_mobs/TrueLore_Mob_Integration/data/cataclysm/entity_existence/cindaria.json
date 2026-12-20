@@ -1,0 +1,13 @@
+{
+  "type": "cataclysm:cindaria",
+  "abilities": [
+    "tensura:water_attack_resistance",
+    "tensura:water_breathing",
+    "tensura:paralysis"
+  ],
+  "min_magicule": 6120,
+  "max_magicule": 8280,
+  "min_aura": 680,
+  "max_aura": 920,
+  "spiritualHealth": 200
+}

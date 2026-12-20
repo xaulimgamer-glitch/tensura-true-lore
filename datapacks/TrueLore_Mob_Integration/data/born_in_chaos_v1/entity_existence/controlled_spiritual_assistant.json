@@ -1,0 +1,11 @@
+{
+  "type": "born_in_chaos_v1:controlled_spiritual_assistant",
+  "abilities": [
+    "tensura:spiritual_attack_resistance"
+  ],
+  "min_magicule": 595,
+  "max_magicule": 805,
+  "min_aura": 255,
+  "max_aura": 345,
+  "spiritualHealth": 60
+}

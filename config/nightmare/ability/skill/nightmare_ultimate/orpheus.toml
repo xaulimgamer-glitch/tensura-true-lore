@@ -1,0 +1,76 @@
+#Magicules needed to evolve into Orpheus, Lord of Music.
+mpAcquirement = 1330000.0
+#Whether Orpheus can be obtained naturally.
+enableUltimateEvolution = true
+#Mastered skills required to evolve.
+masteredSkillsRequired = 30
+#Mobs that must be killed with Mind Requiem.
+requiemKillsRequired = 250
+#Wardens that must be killed.
+wardenKillsRequired = 50
+#Sound Domination: total multiplier on sound damage. Replaces the Sound Domination multiplier instead of stacking with it.
+soundMultiplier = 4.0
+#Sense Sound Wave: total sensing range in blocks.
+senseRange = 40.0
+#Sense Sound Wave: sound stealth is bypassed for entities with less than this share of your EP.
+senseBypassEpShare = 0.5
+#Sound Shield: share of sound damage removed.
+shieldReduction = 0.25
+#Sound Shield: armor points granted.
+shieldArmor = 25.0
+#Sonic Blast: sound damage.
+blastDamage = 100.0
+#Sonic Blast: sound damage once mastered.
+blastDamageMastered = 175.0
+#Sonic Blast: range in blocks.
+blastRange = 20.0
+#Sonic Blast: magicule cost.
+blastCost = 100.0
+#Sonic Blast: cooldown in seconds.
+blastCooldownSeconds = 1
+#Mind Requiem: sound damage.
+requiemDamage = 175.0
+#Mind Requiem: sound damage once mastered.
+requiemDamageMastered = 200.0
+#Mind Requiem: spiritual damage.
+requiemSpiritualDamage = 125.0
+#Mind Requiem: spiritual damage once mastered.
+requiemSpiritualDamageMastered = 150.0
+#Mind Requiem: width of the area in blocks.
+requiemArea = 15.0
+#Mind Requiem: magicule cost.
+requiemCost = 500.0
+#Mind Requiem: cooldown in seconds.
+requiemCooldownSeconds = 5
+#Orchestra: sound damage each second while held.
+orchestraDamage = 25.0
+#Orchestra: width of the area in blocks.
+orchestraArea = 20.0
+#Orchestra: magicule cost each second.
+orchestraCost = 200.0
+#Orchestra: whether the damage and stun also reach other players.
+orchestraHitsPlayers = false
+#Orchestra: the most notes of an imported song played in one tick.
+orchestraNotesPerTick = 8
+#Orchestra: the most notes an imported song may hold.
+orchestraMaxNotes = 20000
+#Howling Sounds: notes summoned.
+howlingNotes = 10
+#Howling Sounds: spatial sound damage of each note.
+howlingDamage = 100.0
+#Howling Sounds: blast radius of each note in blocks.
+howlingRadius = 3.5
+#Howling Sounds: targeting range in blocks.
+howlingRange = 24.0
+#Howling Sounds: ticks the cast is held before the notes appear.
+howlingCastTicks = 30
+#Howling Sounds: ticks between explosions in a chain.
+howlingChainTicks = 4
+#Howling Sounds: seconds the notes wait before fading.
+howlingLifeSeconds = 60
+#Howling Sounds: resistance bypass level of the damage, high enough to ignore spatial resistance and nullification.
+howlingResistanceBypass = 3.0
+#Howling Sounds: magicule cost.
+howlingCost = 2000.0
+#Howling Sounds: cooldown in seconds.
+howlingCooldownSeconds = 20

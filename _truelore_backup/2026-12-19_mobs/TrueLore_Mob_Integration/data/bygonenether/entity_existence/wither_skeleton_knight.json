@@ -1,0 +1,13 @@
+{
+  "type": "bygonenether:wither_skeleton_knight",
+  "abilities": [
+    "tensura:physical_attack_resistance",
+    "tensura:flame_attack_resistance",
+    "tensura:pain_resistance"
+  ],
+  "min_magicule": 4080,
+  "max_magicule": 5520,
+  "min_aura": 1020,
+  "max_aura": 1380,
+  "spiritualHealth": 150
+}

@@ -1,0 +1,12 @@
+{
+  "type": "born_in_chaos_v1:sir_pumpkinhead_without_horse",
+  "abilities": [
+    "tensura:physical_attack_resistance",
+    "tensura:darkness_attack_resistance"
+  ],
+  "min_magicule": 3060,
+  "max_magicule": 4139,
+  "min_aura": 7140,
+  "max_aura": 9660,
+  "spiritualHealth": 200
+}

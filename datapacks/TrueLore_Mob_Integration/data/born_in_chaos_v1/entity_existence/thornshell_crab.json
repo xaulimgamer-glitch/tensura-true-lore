@@ -1,0 +1,11 @@
+{
+  "type": "born_in_chaos_v1:thornshell_crab",
+  "abilities": [
+    "tensura:physical_attack_resistance"
+  ],
+  "min_magicule": 561,
+  "max_magicule": 759,
+  "min_aura": 1309,
+  "max_aura": 1771,
+  "spiritualHealth": 60
+}

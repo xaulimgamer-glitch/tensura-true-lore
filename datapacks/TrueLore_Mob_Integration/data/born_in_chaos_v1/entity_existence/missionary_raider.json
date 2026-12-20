@@ -1,0 +1,12 @@
+{
+  "type": "born_in_chaos_v1:missionary_raider",
+  "abilities": [
+    "tensura:darkness_attack_resistance",
+    "tensura:magic_sense"
+  ],
+  "min_magicule": 11900,
+  "max_magicule": 16099,
+  "min_aura": 5100,
+  "max_aura": 6901,
+  "spiritualHealth": 400
+}

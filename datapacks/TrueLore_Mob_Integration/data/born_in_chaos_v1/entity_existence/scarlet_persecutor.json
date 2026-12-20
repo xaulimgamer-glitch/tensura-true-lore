@@ -1,0 +1,11 @@
+{
+  "type": "born_in_chaos_v1:scarlet_persecutor",
+  "abilities": [
+    "tensura:magic_sense"
+  ],
+  "min_magicule": 1700,
+  "max_magicule": 2300,
+  "min_aura": 1700,
+  "max_aura": 2300,
+  "spiritualHealth": 100
+}

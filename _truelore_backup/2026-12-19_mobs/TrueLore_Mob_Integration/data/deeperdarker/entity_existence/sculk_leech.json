@@ -1,0 +1,9 @@
+{
+  "type": "deeperdarker:sculk_leech",
+  "abilities": [
+    "tensura:sense_soundwave"
+  ],
+  "min_magicule": 680,
+  "max_magicule": 920,
+  "spiritualHealth": 20
+}

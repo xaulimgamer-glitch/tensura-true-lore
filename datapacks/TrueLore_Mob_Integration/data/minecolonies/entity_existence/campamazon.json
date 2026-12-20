@@ -1,0 +1,9 @@
+{
+  "type": "minecolonies:campamazon",
+  "abilities": [],
+  "min_magicule": 340,
+  "max_magicule": 460,
+  "min_aura": 1360,
+  "max_aura": 1840,
+  "spiritualHealth": 50
+}

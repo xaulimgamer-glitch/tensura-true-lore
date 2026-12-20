@@ -1,0 +1,12 @@
+{
+  "type": "minecolonies:campdrownedchiefpirate",
+  "abilities": [
+    "tensura:physical_attack_resistance",
+    "tensura:water_breathing"
+  ],
+  "min_magicule": 1105,
+  "max_magicule": 1495,
+  "min_aura": 4420,
+  "max_aura": 5980,
+  "spiritualHealth": 150
+}

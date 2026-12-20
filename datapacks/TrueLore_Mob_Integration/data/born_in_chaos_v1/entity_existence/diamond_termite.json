@@ -1,0 +1,11 @@
+{
+  "type": "born_in_chaos_v1:diamond_termite",
+  "abilities": [
+    "tensura:earth_attack_resistance"
+  ],
+  "min_magicule": 229,
+  "max_magicule": 310,
+  "min_aura": 536,
+  "max_aura": 725,
+  "spiritualHealth": 30
+}

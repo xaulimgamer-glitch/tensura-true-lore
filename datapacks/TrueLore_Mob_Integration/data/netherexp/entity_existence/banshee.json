@@ -1,0 +1,9 @@
+{
+  "type": "netherexp:banshee",
+  "abilities": [
+    "tensura:flame_attack_resistance"
+  ],
+  "min_magicule": 1700,
+  "max_magicule": 2300,
+  "spiritualHealth": 70
+}

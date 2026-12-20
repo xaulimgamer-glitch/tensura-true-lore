@@ -1,0 +1,11 @@
+{
+  "type": "cataclysm:onyx",
+  "abilities": [
+    "tensura:physical_attack_resistance"
+  ],
+  "min_magicule": 3400,
+  "max_magicule": 4600,
+  "min_aura": 850,
+  "max_aura": 1150,
+  "spiritualHealth": 100
+}

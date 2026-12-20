@@ -1,0 +1,14 @@
+{
+  "type": "cataclysm:royal_draugr",
+  "abilities": [
+    "tensura:cold_resistance",
+    "tensura:pain_resistance",
+    "tensura:physical_attack_resistance",
+    "tensura:magic_sense"
+  ],
+  "min_magicule": 4760,
+  "max_magicule": 6440,
+  "min_aura": 2040,
+  "max_aura": 2760,
+  "spiritualHealth": 200
+}

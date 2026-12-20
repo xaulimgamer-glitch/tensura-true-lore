@@ -1,0 +1,210 @@
+# True Lore - ParCool: stamina infinita; apenas Crawl, Hang On (segurar na borda) e Climb Up habilitados.
+
+[action.parcool.grapple]
+	available = false
+	cost_start = 0
+	cost_working = 0
+	cost_finish = 0
+	learn_cost = 0
+	need_learning = false
+
+[action.parcool.wall_jump]
+	available = false
+	cost_start = 0
+	cost_working = 0
+	cost_finish = 0
+	learn_cost = 0
+	need_learning = false
+
+[action.parcool.ride_zipline]
+	available = false
+	cost_start = 0
+	cost_working = 0
+	cost_finish = 0
+	learn_cost = 0
+	need_learning = false
+
+[action.parcool.wall_run]
+	available = false
+	cost_start = 0
+	cost_working = 0
+	cost_finish = 0
+	learn_cost = 0
+	need_learning = false
+
+[action.parcool.fast_run]
+	available = false
+	cost_start = 0
+	cost_working = 0
+	cost_finish = 0
+	learn_cost = 0
+	need_learning = false
+
+[action.parcool.super_sprint]
+	available = false
+	cost_start = 0
+	cost_working = 0
+	cost_finish = 0
+	learn_cost = 0
+	need_learning = false
+
+[action.parcool.vault]
+	available = false
+	cost_start = 0
+	cost_working = 0
+	cost_finish = 0
+	learn_cost = 0
+	need_learning = false
+
+[action.parcool.horizontal_wall_run]
+	available = false
+	cost_start = 0
+	cost_working = 0
+	cost_finish = 0
+	learn_cost = 0
+	need_learning = false
+
+[action.parcool.fast_swim]
+	available = false
+	cost_start = 0
+	cost_working = 0
+	cost_finish = 0
+	learn_cost = 0
+	need_learning = false
+
+[action.parcool.long_jump]
+	available = false
+	cost_start = 0
+	cost_working = 0
+	cost_finish = 0
+	learn_cost = 0
+	need_learning = false
+
+[action.parcool.dive]
+	available = false
+	cost_start = 0
+	cost_working = 0
+	cost_finish = 0
+	learn_cost = 0
+	need_learning = false
+
+[action.parcool.skydive]
+	available = false
+	cost_start = 0
+	cost_working = 0
+	cost_finish = 0
+	learn_cost = 0
+	need_learning = false
+
+[action.parcool.trick_jump]
+	available = false
+	cost_start = 0
+	cost_working = 0
+	cost_finish = 0
+	learn_cost = 0
+	need_learning = false
+
+[action.parcool.hide_in_block]
+	available = false
+	cost_start = 0
+	cost_working = 0
+	cost_finish = 0
+	learn_cost = 0
+	need_learning = false
+
+[action.parcool.crawl]
+	available = true
+	cost_start = 0
+	cost_working = 0
+	cost_finish = 0
+	learn_cost = 0
+	need_learning = false
+
+[action.parcool.slide]
+	available = false
+	cost_start = 0
+	cost_working = 0
+	cost_finish = 0
+	learn_cost = 0
+	need_learning = false
+
+[action.parcool.hang_on]
+	available = true
+	cost_start = 0
+	cost_working = 0
+	cost_finish = 0
+	learn_cost = 0
+	need_learning = false
+
+[action.parcool.climb_up]
+	available = true
+	cost_start = 0
+	cost_working = 0
+	cost_finish = 0
+	learn_cost = 0
+	need_learning = false
+
+[action.parcool.castaway]
+	available = false
+	cost_start = 0
+	cost_working = 0
+	cost_finish = 0
+	learn_cost = 0
+	need_learning = false
+
+[action.parcool.hang_down]
+	available = false
+	cost_start = 0
+	cost_working = 0
+	cost_finish = 0
+	learn_cost = 0
+	need_learning = false
+
+[action.parcool.pole_climb]
+	available = false
+	cost_start = 0
+	cost_working = 0
+	cost_finish = 0
+	learn_cost = 0
+	need_learning = false
+
+[action.parcool.slide_down]
+	available = false
+	cost_start = 0
+	cost_working = 0
+	cost_finish = 0
+	learn_cost = 0
+	need_learning = false
+
+[action.parcool.dodge]
+	available = false
+	cost_start = 0
+	cost_working = 0
+	cost_finish = 0
+	learn_cost = 0
+	need_learning = false
+
+[action.parcool.breakfall]
+	available = false
+	cost_start = 0
+	cost_working = 0
+	cost_finish = 0
+	learn_cost = 0
+	need_learning = false
+
+[action.parcool.charge_jump]
+	available = false
+	cost_start = 0
+	cost_working = 0
+	cost_finish = 0
+	learn_cost = 0
+	need_learning = false
+
+[game]
+	enable_skill_tree = false
+	enable_skill_tree_ui = false
+	damage_without_glove = false
+
+[stamina]
+	#Available Types : parcool:none (infinita), parcool:parcool, parcool:hunger
+	stamina_type = "parcool:none"

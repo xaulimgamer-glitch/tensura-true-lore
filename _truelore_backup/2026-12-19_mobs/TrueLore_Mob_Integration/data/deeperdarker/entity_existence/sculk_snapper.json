@@ -1,0 +1,11 @@
+{
+  "type": "deeperdarker:sculk_snapper",
+  "abilities": [
+    "tensura:sense_soundwave"
+  ],
+  "min_magicule": 1020,
+  "max_magicule": 1380,
+  "min_aura": 255,
+  "max_aura": 345,
+  "spiritualHealth": 40
+}

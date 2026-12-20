@@ -1,0 +1,11 @@
+{
+  "type": "archaion:brave",
+  "abilities": [
+    "tensura:physical_attack_resistance"
+  ],
+  "min_magicule": 2040,
+  "max_magicule": 2760,
+  "min_aura": 3060,
+  "max_aura": 4140,
+  "spiritualHealth": 150
+}

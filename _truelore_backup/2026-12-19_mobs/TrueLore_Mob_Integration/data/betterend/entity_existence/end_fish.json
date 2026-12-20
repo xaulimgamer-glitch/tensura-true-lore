@@ -1,0 +1,11 @@
+{
+  "type": "betterend:end_fish",
+  "abilities": [
+    "tensura:water_breathing"
+  ],
+  "min_magicule": 8,
+  "max_magicule": 12,
+  "min_aura": 8,
+  "max_aura": 12,
+  "spiritualHealth": 10
+}

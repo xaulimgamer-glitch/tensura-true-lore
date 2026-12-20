@@ -1,0 +1,9 @@
+{
+  "type": "bygonenether:piglin_prisoner",
+  "abilities": [],
+  "min_magicule": 319,
+  "max_magicule": 431,
+  "min_aura": 956,
+  "max_aura": 1294,
+  "spiritualHealth": 40
+}

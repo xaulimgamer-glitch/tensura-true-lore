@@ -1,0 +1,9 @@
+{
+  "type": "betterend:end_slime",
+  "abilities": [
+    "tensura:spatial_attack_resistance"
+  ],
+  "min_magicule": 1020,
+  "max_magicule": 1380,
+  "spiritualHealth": 60
+}

@@ -1,0 +1,52 @@
+#The Cost for the Ultimate Skill: Hachiman, Lord of Swordsmenship.
+mpAcquirement = 500000.0
+#Whether Hachiman, Lord of Swordsmenship can be obtained naturally.
+enableUltimateEvolution = true
+#Minimum EP to evolve Martial Master into Hachiman, Lord of Swordsmenship.
+minEp = 2000000.0
+#Mastered Battlewills needed to evolve.
+battlewillsMastered = 5
+#Whether Martial Master must be mastered to evolve.
+requireMartialMasterMastered = true
+#Sheathe: percent of each hit's damage that lands immediately; the rest is banked for the release.
+sheatheImmediatePercent = 35.0
+#Sheathe: seconds a target's bank survives without being struck again.
+sheatheBankSeconds = 15
+#Sheathe: range in blocks within which banked targets are cut on release.
+sheatheRange = 24.0
+#Sheathe: cooldown in seconds after a release.
+sheatheCooldownSeconds = 8
+#Sheathe: the most damage a single release can deal to one target.
+sheathePayoutCap = 250000.0
+#Sheathe: the most visible cuts drawn per target on release.
+sheatheMaxCuts = 48
+#Sheathe: ticks a shield must have been raised for a block to count as a perfect parry.
+parryWindowTicks = 8
+#Sheathe: share of a parried hit's damage that is banked as extra cuts.
+parryBankShare = 1.0
+#Sheathe: release damage bonus per Aura Amplification stack, as a fraction.
+sheatheAuraBonusPerStack = 0.05
+#Aura Amplification: seconds a Battlewill use stays counted.
+auraWindowSeconds = 30
+#Aura Amplification: damage bonus per stack, in percent, on all of the user's damage.
+auraDamagePercentPerStack = 6.0
+#Aura Amplification: extra damage bonus per stack, in percent, on Battlewill damage.
+auraBattlewillPercentPerStack = 8.0
+#Aura Amplification: the highest stack count.
+auraMaxStacks = 10
+#Aura Amplification: how many stacks a Battlewill of the active banner's family counts for.
+auraBannerWeight = 2.0
+#Eight Banners: extra Battlewill damage in percent for the active banner's family.
+bannerFamilyBonusPercent = 15.0
+#Duel Oath: range in blocks to challenge a target.
+duelRange = 24.0
+#Duel Oath: radius of the ring in blocks.
+duelRingRadius = 14.0
+#Duel Oath: longest a duel can last, in seconds.
+duelMaxSeconds = 180
+#Duel Oath: cooldown in seconds once a duel ends.
+duelCooldownSeconds = 90
+#Duel Oath: how far outside the ring a duelist may stray before forfeiting.
+duelForfeitMargin = 2.0
+#Duel Oath: multiplier on Sheathe releases against the duel opponent.
+duelBankMultiplier = 1.75

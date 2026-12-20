@@ -1,0 +1,111 @@
+[Pixie]
+	#Minimal aura.
+	minAura = 100.0
+	#Maximum aura.
+	maxAura = 200.0
+	#Minimal magicule.
+	minMagicule = 3000.0
+	#Maximum magicule.
+	maxMagicule = 3000.0
+	#Bonus Size.
+	size = -0.75
+	#Bonus Max Health.
+	maxHealth = -10.0
+	#Bonus Max Spiritual Health.
+	maxSpiritualHealth = 15.0
+	#Bonus Attack Damage.
+	attack = -0.7
+	#Bonus Attack Speed.
+	attackSpeed = 0.0
+	#Bonus Knockback Resistance.
+	knockbackResistance = 0.1
+	#Bonus Movement Speed.
+	movementSpeed = -0.01
+	#Bonus Swimming Speed Multiplier.
+	swimSpeed = -0.1
+
+[HighPixie]
+	#EP requirement to evolve into High Pixie.
+	epRequirement = 100000.0
+	#Minimal aura.
+	minAura = 20000.0
+	#Maximum aura.
+	maxAura = 20000.0
+	#Minimal magicule.
+	minMagicule = 80000.0
+	#Maximum magicule.
+	maxMagicule = 80000.0
+	#Bonus Size.
+	size = -0.5
+	#Bonus Max Health.
+	maxHealth = 80.0
+	#Bonus Max Spiritual Health.
+	maxSpiritualHealth = 260.0
+	#Bonus Attack Damage.
+	attack = -0.4
+	#Bonus Attack Speed.
+	attackSpeed = 0.05
+	#Bonus Knockback Resistance.
+	knockbackResistance = 0.15
+	#Bonus Movement Speed.
+	movementSpeed = 0.01
+	#Bonus Swimming Speed Multiplier.
+	swimSpeed = -0.05
+
+[Dryad]
+	#EP requirement to evolve into Dryad.
+	epRequirement = 400000.0
+	#Number of bosses defeated to evolve into Dryad.
+	bossRequirement = 4
+	#Minimal aura.
+	minAura = 400000.0
+	#Maximum aura.
+	maxAura = 400000.0
+	#Minimal magicule.
+	minMagicule = 400000.0
+	#Maximum magicule.
+	maxMagicule = 400000.0
+	#Bonus Size.
+	size = 0.0
+	#Bonus Max Health.
+	maxHealth = 500.0
+	#Bonus Max Spiritual Health.
+	maxSpiritualHealth = 3060.0
+	#Bonus Attack Damage.
+	attack = 1.0
+	#Bonus Attack Speed.
+	attackSpeed = 0.45
+	#Bonus Knockback Resistance.
+	knockbackResistance = 0.2
+	#Bonus Movement Speed.
+	movementSpeed = 0.05
+	#Bonus Swimming Speed Multiplier.
+	swimSpeed = 0.2
+
+[DivineDryad]
+	#EP requirement to evolve into Divine Dryad.
+	epRequirement = 2000000.0
+	#Minimal aura.
+	minAura = 1000000.0
+	#Maximum aura.
+	maxAura = 1000000.0
+	#Minimal magicule.
+	minMagicule = 1000000.0
+	#Maximum magicule.
+	maxMagicule = 1000000.0
+	#Bonus Size.
+	size = 0.0
+	#Bonus Max Health.
+	maxHealth = 980.0
+	#Bonus Max Spiritual Health.
+	maxSpiritualHealth = 6000.0
+	#Bonus Attack Damage.
+	attack = 2.5
+	#Bonus Attack Speed.
+	attackSpeed = 1.0
+	#Bonus Knockback Resistance.
+	knockbackResistance = 0.3
+	#Bonus Movement Speed.
+	movementSpeed = 0.12
+	#Bonus Swimming Speed Multiplier.
+	swimSpeed = 1.0

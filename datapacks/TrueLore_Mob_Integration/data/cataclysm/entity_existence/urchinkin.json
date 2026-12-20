@@ -1,0 +1,10 @@
+{
+  "type": "cataclysm:urchinkin",
+  "abilities": [
+    "tensura:water_breathing",
+    "tensura:pierce_resistance"
+  ],
+  "min_magicule": 1275,
+  "max_magicule": 1725,
+  "spiritualHealth": 40
+}

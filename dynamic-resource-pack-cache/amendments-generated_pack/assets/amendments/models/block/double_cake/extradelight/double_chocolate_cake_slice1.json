@@ -1,0 +1,14 @@
+{
+	"parent": "amendments:block/double_cake/slice1_template",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"side_up": "extradelight:block/chocolate_cake_side",
+		"top_up": "extradelight:block/chocolate_cake_top",
+		"inner": "extradelight:block/chocolate_cake_inner",
+		"bottom": "extradelight:block/chocolate_cake_bottom",
+		"top": "extradelight:block/chocolate_cake_top",
+		"particle": "extradelight:block/chocolate_cake_side",
+		"side": "extradelight:block/chocolate_cake_side"
+	}
+
+}

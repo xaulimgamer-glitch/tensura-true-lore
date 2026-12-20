@@ -1,0 +1,10 @@
+{
+  "type": "archaion:wight",
+  "abilities": [
+    "tensura:darkness_attack_resistance",
+    "tensura:cold_resistance"
+  ],
+  "min_magicule": 1870,
+  "max_magicule": 2530,
+  "spiritualHealth": 80
+}

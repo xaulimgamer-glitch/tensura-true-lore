@@ -1,0 +1,12 @@
+{
+  "type": "quark:foxhound",
+  "abilities": [
+    "tensura:flame_attack_resistance",
+    "tensura:heat_resistance"
+  ],
+  "min_magicule": 1275,
+  "max_magicule": 1725,
+  "min_aura": 850,
+  "max_aura": 1150,
+  "spiritualHealth": 60
+}

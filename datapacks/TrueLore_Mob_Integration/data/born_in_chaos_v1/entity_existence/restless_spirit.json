@@ -1,0 +1,12 @@
+{
+  "type": "born_in_chaos_v1:restless_spirit",
+  "abilities": [
+    "tensura:spiritual_attack_resistance",
+    "tensura:darkness_attack_resistance"
+  ],
+  "min_magicule": 1190,
+  "max_magicule": 1610,
+  "min_aura": 510,
+  "max_aura": 690,
+  "spiritualHealth": 60
+}

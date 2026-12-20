@@ -1,0 +1,270 @@
+item	tipo	tier	motivo
+archaion:echo_mace	epicfight:axe		nomeado
+betterend:aeternium_knife	epicfight:dagger		nomeado
+betterend:terminite_knife	epicfight:dagger		nomeado
+betterend:thallasium_knife	epicfight:dagger		nomeado
+block_factorys_bosses:dagger	epicfight:dagger		nomeado
+block_factorys_bosses:large_sword	epicfight:greatsword		nomeado
+block_factorys_bosses:pirate_saber	epicfight:sword		nomeado
+born_in_chaos_v1:frostbitten_blade	epicfight:sword		nomeado
+born_in_chaos_v1:nightmare_scythe	wom:moonless		nomeado
+born_in_chaos_v1:nut_hammer	epicfight:axe		nomeado
+born_in_chaos_v1:stop_hammer	wom:torment		nomeado
+bosses_of_mass_destruction:earthdive_spear	epicfight:trident		nomeado
+cataclysm:ancient_spear	epicfight:trident		nomeado
+cataclysm:astrape	epicfight:trident		nomeado
+cataclysm:ceraunus	epicfight:trident		nomeado
+hearthandharvest:diamond_cleaver	epicfight:axe		nomeado
+hearthandharvest:flint_cleaver	epicfight:axe		nomeado
+hearthandharvest:golden_cleaver	epicfight:axe		nomeado
+hearthandharvest:iron_cleaver	epicfight:axe		nomeado
+hearthandharvest:netherite_cleaver	epicfight:axe		nomeado
+irons_spellbooks:amethyst_rapier	epicfight:sword		nomeado
+irons_spellbooks:decrepit_scythe	wom:moonless		nomeado
+irons_spellbooks:twilight_gale	epicfight:trident		nomeado
+minecolonies:chiefsword	epicfight:sword		nomeado
+minecolonies:spear	epicfight:trident		nomeado
+mowziesmobs:spear	epicfight:spear		nomeado
+mysticism:ritual_scythe	wom:moonless		nomeado
+netherman:azazel_scythe	wom:antitheus		nomeado
+stextras:rimuru_katana	epicfight:uchigatana		nomeado
+tensura:adamantite_great_sword	epicfight:greatsword	adamantite	forma great_sword
+tensura:adamantite_katana	epicfight:uchigatana	adamantite	forma katana
+tensura:adamantite_kodachi	epicfight:sword	adamantite	forma kodachi
+tensura:adamantite_long_sword	epicfight:longsword	adamantite	forma long_sword
+tensura:adamantite_odachi	wom:evil_tachi	adamantite	forma odachi
+tensura:adamantite_scythe	wom:moonless	adamantite	forma scythe
+tensura:adamantite_short_sword	epicfight:sword	adamantite	forma short_sword
+tensura:adamantite_sickle	epicfight:dagger	adamantite	forma sickle
+tensura:adamantite_spear	epicfight:trident	adamantite	forma spear
+tensura:adamantite_sword	epicfight:sword	adamantite	forma sword
+tensura:adamantite_tachi	epicfight:tachi	adamantite	forma tachi
+tensura:ant_crossbow	epicfight:crossbow		nomeado
+tensura:armorsaurus_gauntlet	epicfight:fist		nomeado
+tensura:beast_horn_spear	epicfight:trident		nomeado
+tensura:blade_tiger_scythe	wom:moonless		nomeado
+tensura:centipede_dagger	epicfight:dagger		nomeado
+tensura:dead_end_rainbow	epicfight:sword		nomeado
+tensura:diamond_great_sword	epicfight:greatsword	diamond	forma great_sword
+tensura:diamond_katana	epicfight:uchigatana	diamond	forma katana
+tensura:diamond_kodachi	epicfight:sword	diamond	forma kodachi
+tensura:diamond_long_sword	epicfight:longsword	diamond	forma long_sword
+tensura:diamond_odachi	wom:evil_tachi	diamond	forma odachi
+tensura:diamond_scythe	wom:moonless	diamond	forma scythe
+tensura:diamond_short_sword	epicfight:sword	diamond	forma short_sword
+tensura:diamond_sickle	epicfight:dagger	diamond	forma sickle
+tensura:diamond_spear	epicfight:trident	diamond	forma spear
+tensura:diamond_tachi	epicfight:tachi	diamond	forma tachi
+tensura:dragon_knuckle	epicfight:fist		nomeado
+tensura:goblin_club	epicfight:axe		nomeado
+tensura:golden_great_sword	epicfight:greatsword	golden	forma great_sword
+tensura:golden_katana	epicfight:uchigatana	golden	forma katana
+tensura:golden_kodachi	epicfight:sword	golden	forma kodachi
+tensura:golden_long_sword	epicfight:longsword	golden	forma long_sword
+tensura:golden_odachi	wom:evil_tachi	golden	forma odachi
+tensura:golden_scythe	wom:moonless	golden	forma scythe
+tensura:golden_short_sword	epicfight:sword	golden	forma short_sword
+tensura:golden_sickle	epicfight:dagger	golden	forma sickle
+tensura:golden_spear	epicfight:trident	golden	forma spear
+tensura:golden_tachi	epicfight:tachi	golden	forma tachi
+tensura:high_magic_staff	truelore:spellstaff		nomeado
+tensura:high_magisteel_great_sword	epicfight:greatsword	high_magisteel	forma great_sword
+tensura:high_magisteel_katana	epicfight:uchigatana	high_magisteel	forma katana
+tensura:high_magisteel_kodachi	epicfight:sword	high_magisteel	forma kodachi
+tensura:high_magisteel_long_sword	epicfight:longsword	high_magisteel	forma long_sword
+tensura:high_magisteel_odachi	wom:evil_tachi	high_magisteel	forma odachi
+tensura:high_magisteel_scythe	wom:moonless	high_magisteel	forma scythe
+tensura:high_magisteel_short_sword	epicfight:sword	high_magisteel	forma short_sword
+tensura:high_magisteel_sickle	epicfight:dagger	high_magisteel	forma sickle
+tensura:high_magisteel_spear	epicfight:trident	high_magisteel	forma spear
+tensura:high_magisteel_sword	epicfight:sword	high_magisteel	forma sword
+tensura:high_magisteel_tachi	epicfight:tachi	high_magisteel	forma tachi
+tensura:hihiirokane_great_sword	epicfight:greatsword	hihiirokane	forma great_sword
+tensura:hihiirokane_katana	epicfight:uchigatana	hihiirokane	forma katana
+tensura:hihiirokane_kodachi	epicfight:sword	hihiirokane	forma kodachi
+tensura:hihiirokane_long_sword	epicfight:longsword	hihiirokane	forma long_sword
+tensura:hihiirokane_odachi	wom:evil_tachi	hihiirokane	forma odachi
+tensura:hihiirokane_scythe	wom:moonless	hihiirokane	forma scythe
+tensura:hihiirokane_short_sword	epicfight:sword	hihiirokane	forma short_sword
+tensura:hihiirokane_sickle	epicfight:dagger	hihiirokane	forma sickle
+tensura:hihiirokane_spear	epicfight:trident	hihiirokane	forma spear
+tensura:hihiirokane_sword	epicfight:sword	hihiirokane	forma sword
+tensura:hihiirokane_tachi	epicfight:tachi	hihiirokane	forma tachi
+tensura:ice_blade	truelore:ability_sword		nomeado
+tensura:iron_great_sword	epicfight:greatsword	iron	forma great_sword
+tensura:iron_katana	epicfight:uchigatana	iron	forma katana
+tensura:iron_kodachi	epicfight:sword	iron	forma kodachi
+tensura:iron_long_sword	epicfight:longsword	iron	forma long_sword
+tensura:iron_odachi	wom:evil_tachi	iron	forma odachi
+tensura:iron_scythe	wom:moonless	iron	forma scythe
+tensura:iron_short_sword	epicfight:sword	iron	forma short_sword
+tensura:iron_sickle	epicfight:dagger	iron	forma sickle
+tensura:iron_spear	epicfight:trident	iron	forma spear
+tensura:iron_tachi	epicfight:tachi	iron	forma tachi
+tensura:kunai	epicfight:dagger		nomeado
+tensura:long_bow	epicfight:bow		nomeado
+tensura:long_spider_bow	epicfight:bow		nomeado
+tensura:low_magic_staff	truelore:spellstaff		nomeado
+tensura:low_magisteel_great_sword	epicfight:greatsword	low_magisteel	forma great_sword
+tensura:low_magisteel_katana	epicfight:uchigatana	low_magisteel	forma katana
+tensura:low_magisteel_kodachi	epicfight:sword	low_magisteel	forma kodachi
+tensura:low_magisteel_long_sword	epicfight:longsword	low_magisteel	forma long_sword
+tensura:low_magisteel_odachi	wom:evil_tachi	low_magisteel	forma odachi
+tensura:low_magisteel_scythe	wom:moonless	low_magisteel	forma scythe
+tensura:low_magisteel_short_sword	epicfight:sword	low_magisteel	forma short_sword
+tensura:low_magisteel_sickle	epicfight:dagger	low_magisteel	forma sickle
+tensura:low_magisteel_spear	epicfight:trident	low_magisteel	forma spear
+tensura:low_magisteel_sword	epicfight:sword	low_magisteel	forma sword
+tensura:low_magisteel_tachi	epicfight:tachi	low_magisteel	forma tachi
+tensura:meat_crusher	truelore:ability_greatsword		nomeado
+tensura:medium_magic_staff	truelore:spellstaff		nomeado
+tensura:mithril_great_sword	epicfight:greatsword	mithril	forma great_sword
+tensura:mithril_katana	epicfight:uchigatana	mithril	forma katana
+tensura:mithril_kodachi	epicfight:sword	mithril	forma kodachi
+tensura:mithril_long_sword	epicfight:longsword	mithril	forma long_sword
+tensura:mithril_odachi	wom:evil_tachi	mithril	forma odachi
+tensura:mithril_scythe	wom:moonless	mithril	forma scythe
+tensura:mithril_short_sword	epicfight:sword	mithril	forma short_sword
+tensura:mithril_sickle	epicfight:dagger	mithril	forma sickle
+tensura:mithril_spear	epicfight:trident	mithril	forma spear
+tensura:mithril_sword	epicfight:sword	mithril	forma sword
+tensura:mithril_tachi	epicfight:tachi	mithril	forma tachi
+tensura:moonlight	epicfight:longsword		nomeado
+tensura:netherite_great_sword	epicfight:greatsword	netherite	forma great_sword
+tensura:netherite_katana	epicfight:uchigatana	netherite	forma katana
+tensura:netherite_kodachi	epicfight:sword	netherite	forma kodachi
+tensura:netherite_long_sword	epicfight:longsword	netherite	forma long_sword
+tensura:netherite_odachi	wom:evil_tachi	netherite	forma odachi
+tensura:netherite_scythe	wom:moonless	netherite	forma scythe
+tensura:netherite_short_sword	epicfight:sword	netherite	forma short_sword
+tensura:netherite_sickle	epicfight:dagger	netherite	forma sickle
+tensura:netherite_spear	epicfight:trident	netherite	forma spear
+tensura:netherite_tachi	epicfight:tachi	netherite	forma tachi
+tensura:orichalcum_great_sword	epicfight:greatsword	orichalcum	forma great_sword
+tensura:orichalcum_katana	epicfight:uchigatana	orichalcum	forma katana
+tensura:orichalcum_kodachi	epicfight:sword	orichalcum	forma kodachi
+tensura:orichalcum_long_sword	epicfight:longsword	orichalcum	forma long_sword
+tensura:orichalcum_odachi	wom:evil_tachi	orichalcum	forma odachi
+tensura:orichalcum_scythe	wom:moonless	orichalcum	forma scythe
+tensura:orichalcum_short_sword	epicfight:sword	orichalcum	forma short_sword
+tensura:orichalcum_sickle	epicfight:dagger	orichalcum	forma sickle
+tensura:orichalcum_spear	epicfight:trident	orichalcum	forma spear
+tensura:orichalcum_sword	epicfight:sword	orichalcum	forma sword
+tensura:orichalcum_tachi	epicfight:tachi	orichalcum	forma tachi
+tensura:pure_magisteel_great_sword	epicfight:greatsword	pure_magisteel	forma great_sword
+tensura:pure_magisteel_katana	epicfight:uchigatana	pure_magisteel	forma katana
+tensura:pure_magisteel_kodachi	epicfight:sword	pure_magisteel	forma kodachi
+tensura:pure_magisteel_kunai	epicfight:dagger		nomeado
+tensura:pure_magisteel_long_sword	epicfight:longsword	pure_magisteel	forma long_sword
+tensura:pure_magisteel_odachi	wom:evil_tachi	pure_magisteel	forma odachi
+tensura:pure_magisteel_scythe	wom:moonless	pure_magisteel	forma scythe
+tensura:pure_magisteel_short_sword	epicfight:sword	pure_magisteel	forma short_sword
+tensura:pure_magisteel_sickle	epicfight:dagger	pure_magisteel	forma sickle
+tensura:pure_magisteel_spear	epicfight:trident	pure_magisteel	forma spear
+tensura:pure_magisteel_sword	epicfight:sword	pure_magisteel	forma sword
+tensura:pure_magisteel_tachi	epicfight:tachi	pure_magisteel	forma tachi
+tensura:severer_blade	epicfight:sword		nomeado
+tensura:short_bow	epicfight:bow		nomeado
+tensura:short_spider_bow	epicfight:bow		nomeado
+tensura:silver_great_sword	epicfight:greatsword	silver	forma great_sword
+tensura:silver_katana	epicfight:uchigatana	silver	forma katana
+tensura:silver_kodachi	epicfight:sword	silver	forma kodachi
+tensura:silver_long_sword	epicfight:longsword	silver	forma long_sword
+tensura:silver_odachi	wom:evil_tachi	silver	forma odachi
+tensura:silver_scythe	wom:moonless	silver	forma scythe
+tensura:silver_short_sword	epicfight:sword	silver	forma short_sword
+tensura:silver_sickle	epicfight:dagger	silver	forma sickle
+tensura:silver_spear	epicfight:trident	silver	forma spear
+tensura:silver_sword	epicfight:sword	silver	forma sword
+tensura:silver_tachi	epicfight:tachi	silver	forma tachi
+tensura:slime_staff	truelore:spellstaff		nomeado
+tensura:spatial_blade	truelore:ability_sword		nomeado
+tensura:spider_bow	epicfight:bow		nomeado
+tensura:spider_dagger	epicfight:dagger		nomeado
+tensura:stone_great_sword	epicfight:greatsword	stone	forma great_sword
+tensura:stone_katana	epicfight:uchigatana	stone	forma katana
+tensura:stone_kodachi	epicfight:sword	stone	forma kodachi
+tensura:stone_long_sword	epicfight:longsword	stone	forma long_sword
+tensura:stone_odachi	wom:evil_tachi	stone	forma odachi
+tensura:stone_scythe	wom:moonless	stone	forma scythe
+tensura:stone_short_sword	epicfight:sword	stone	forma short_sword
+tensura:stone_sickle	epicfight:dagger	stone	forma sickle
+tensura:stone_spear	epicfight:trident	stone	forma spear
+tensura:stone_tachi	epicfight:tachi	stone	forma tachi
+tensura:tempest_scale_knife	epicfight:dagger		nomeado
+tensura:tempest_scale_sword	epicfight:sword		nomeado
+tensura:unicorn_horn_spear	epicfight:trident		nomeado
+tensura:vortex_spear	epicfight:trident		nomeado
+tensura:war_bow	epicfight:bow		nomeado
+tensura:war_spider_bow	epicfight:bow		nomeado
+tensura:wooden_great_sword	epicfight:greatsword	wooden	forma great_sword
+tensura:wooden_katana	epicfight:uchigatana	wooden	forma katana
+tensura:wooden_kodachi	epicfight:sword	wooden	forma kodachi
+tensura:wooden_long_sword	epicfight:longsword	wooden	forma long_sword
+tensura:wooden_odachi	wom:evil_tachi	wooden	forma odachi
+tensura:wooden_scythe	wom:moonless	wooden	forma scythe
+tensura:wooden_short_sword	epicfight:sword	wooden	forma short_sword
+tensura:wooden_sickle	epicfight:dagger	wooden	forma sickle
+tensura:wooden_spear	epicfight:trident	wooden	forma spear
+tensura:wooden_tachi	epicfight:tachi	wooden	forma tachi
+tensura_minecolonies:masterwork_great_sword	epicfight:greatsword		masterwork great_sword
+tensura_minecolonies:masterwork_katana	epicfight:uchigatana		masterwork katana
+tensura_minecolonies:masterwork_kodachi	epicfight:sword		masterwork kodachi
+tensura_minecolonies:masterwork_long_sword	epicfight:longsword		masterwork long_sword
+tensura_minecolonies:masterwork_odachi	wom:evil_tachi		masterwork odachi
+tensura_minecolonies:masterwork_scythe	wom:moonless		masterwork scythe
+tensura_minecolonies:masterwork_short_sword	epicfight:sword		masterwork short_sword
+tensura_minecolonies:masterwork_sickle	epicfight:dagger		masterwork sickle
+tensura_minecolonies:masterwork_spear	epicfight:spear		masterwork spear
+tensura_minecolonies:masterwork_sword	epicfight:sword		masterwork sword
+tensura_minecolonies:masterwork_tachi	epicfight:tachi		masterwork tachi
+tensura_neb:white_tiger_azure_dragon_halberd	epicfight:spear		nomeado
+tensuramoreskills:extermination_blade	epicfight:sword		nomeado
+the_bumblezone:stinger_spear	epicfight:trident		nomeado
+trarcane:calamity_staff	truelore:spellstaff		nomeado
+trnightmare:bakuya	epicfight:sword		nomeado
+trnightmare:blood_daggers	epicfight:dagger		nomeado
+trnightmare:blood_scythe	wom:antitheus		nomeado
+trnightmare:chaos_saber	epicfight:sword		nomeado
+trnightmare:crescent_rose	wom:antitheus		nomeado
+trnightmare:darrenheart	epicfight:trident		nomeado
+trnightmare:double_bow_herritt	epicfight:bow		nomeado
+trnightmare:dreadmaw_greatblade	epicfight:greatsword		nomeado
+trnightmare:emberheart_hammer	wom:torment		nomeado
+trnightmare:fern_staff	truelore:spellstaff		nomeado
+trnightmare:frieren_staff	truelore:spellstaff		nomeado
+trnightmare:frozen_gauntlets	epicfight:fist		nomeado
+trnightmare:frozen_scythe	wom:moonless		nomeado
+trnightmare:hellforged_battleaxe	epicfight:greatsword		série nightmares
+trnightmare:hellforged_scythe	wom:moonless		série nightmares
+trnightmare:hellforged_warhammer	wom:torment		série nightmares
+trnightmare:herritt	epicfight:bow		nomeado
+trnightmare:ironbound_battleaxe	epicfight:greatsword		série nightmares
+trnightmare:ironbound_scythe	wom:moonless		série nightmares
+trnightmare:ironbound_warhammer	wom:torment		série nightmares
+trnightmare:kanshou	epicfight:sword		nomeado
+trnightmare:megumin_staff	truelore:spellstaff		nomeado
+trnightmare:moonsilver_battleaxe	epicfight:greatsword		série nightmares
+trnightmare:moonsilver_scythe	wom:moonless		série nightmares
+trnightmare:moonsilver_warhammer	wom:torment		série nightmares
+trnightmare:morning_star_aldan	epicfight:axe		nomeado
+trnightmare:quietwood_cane_sword	epicfight:uchigatana		nomeado
+trnightmare:runeforged_battleaxe	epicfight:greatsword		série nightmares
+trnightmare:runeforged_scythe	wom:moonless		série nightmares
+trnightmare:runeforged_warhammer	wom:torment		série nightmares
+trnightmare:seraphic_battleaxe	epicfight:greatsword		série nightmares
+trnightmare:seraphic_scythe	wom:moonless		série nightmares
+trnightmare:seraphic_warhammer	wom:torment		série nightmares
+trnightmare:skyrider_lance	epicfight:spear		nomeado
+trnightmare:staff_of_ainz_ooal_gown	truelore:spellstaff		nomeado
+trnightmare:threadshade_kodachi	epicfight:sword		nomeado
+trnightmare:voidsteel_battleaxe	epicfight:greatsword		série nightmares
+trnightmare:voidsteel_scythe	wom:moonless		série nightmares
+trnightmare:voidsteel_warhammer	wom:torment		série nightmares
+trnightmare:vortex_vanquisher	epicfight:spear		nomeado
+trnightmare:war_hammer_gideon	wom:torment		nomeado
+twilightdelight:fiery_knife	epicfight:dagger		nomeado
+twilightdelight:ice_knife	epicfight:dagger		nomeado
+twilightdelight:ironwood_knife	epicfight:dagger		nomeado
+twilightdelight:knightmetal_knife	epicfight:dagger		nomeado
+twilightdelight:steeleaf_knife	epicfight:dagger		nomeado

@@ -1,0 +1,11 @@
+{
+  "type": "born_in_chaos_v1:barrel_zombie",
+  "abilities": [
+    "tensura:physical_attack_resistance"
+  ],
+  "min_magicule": 510,
+  "max_magicule": 690,
+  "min_aura": 1190,
+  "max_aura": 1610,
+  "spiritualHealth": 60
+}
